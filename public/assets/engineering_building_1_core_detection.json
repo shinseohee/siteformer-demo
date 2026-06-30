@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0",
+  "phase": "6A",
+  "target_area_id": "engineering_building_1",
+  "no_geometry_generated": true,
+  "core_detection_method": {
+    "stair_core_cues": [
+      "edge entrances",
+      "wide end zones outside bay field",
+      "dense repeated vertical column evidence near side facades"
+    ],
+    "service_core_cues": [
+      "central or rear entrance clusters",
+      "bay-field interruptions",
+      "non-classroom rear facade evidence"
+    ],
+    "corridor_zone_cues": [
+      "long continuous row clusters and rear/side facade repetition"
+    ],
+    "classroom_zone_cues": [
+      "front-facing repeated bay rhythm and sustained window-column support"
+    ]
+  },
+  "stair_core_zones": {
+    "front": [
+      {
+        "zone_id": "front_stair_core_01",
+        "facade_orientation": "front",
+        "zone_type": "stair_core",
+        "start_m": 1.671,
+        "end_m": 13.146,
+        "center_m": 7.409,
+        "width_m": 11.475,
+        "confidence": 0.598,
+        "reason": "2 entrance cluster(s) grouped within repeated-bay tolerance",
+        "source_evidence_refs": [
+          "front_entrance_door_001",
+          "front_entrance_door_004"
+        ]
+      },
+      {
+        "zone_id": "front_stair_core_02",
+        "facade_orientation": "front",
+        "zone_type": "stair_core",
+        "start_m": 82.702,
+        "end_m": 94.177,
+        "center_m": 88.44,
+        "width_m": 11.475,
+        "confidence": 0.593,
+        "reason": "2 entrance cluster(s) grouped within repeated-bay tolerance",
+        "source_evidence_refs": [
+          "front_entrance_door_003",
+          "front_entrance_door_002"
+        ]
+      }
+    ],
+    "rear": [],
+    "left": [],
+    "right": [
+      {
+        "zone_id": "right_stair_core_02",
+        "facade_orientation": "right",
+        "zone_type": "stair_core",
+        "start_m": 0.0,
+        "end_m": 4.494,
+        "center_m": 2.247,
+        "width_m": 4.494,
+        "confidence": 0.62,
+        "reason": "right facade has the only entrance candidate above 0.5 and strong near-edge column/window repetition; 1 entrance cluster(s) grouped within repeated-bay tolerance",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "right_entrance_door_001"
+        ]
+      }
+    ]
+  },
+  "service_core_zones": {
+    "front": [],
+    "rear": [
+      {
+        "zone_id": "rear_service_core_01",
+        "facade_orientation": "rear",
+        "zone_type": "service_core",
+        "start_m": 0.0,
+        "end_m": 9.517,
+        "center_m": 4.759,
+        "width_m": 9.517,
+        "confidence": 0.588,
+        "reason": "end zone outside repeated bay field",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      {
+        "zone_id": "rear_service_core_03",
+        "facade_orientation": "rear",
+        "zone_type": "service_core",
+        "start_m": 36.475,
+        "end_m": 47.147,
+        "center_m": 41.811,
+        "width_m": 10.672,
+        "confidence": 0.535,
+        "reason": "1 entrance cluster(s) grouped within repeated-bay tolerance",
+        "source_evidence_refs": [
+          "rear_entrance_door_001"
+        ]
+      },
+      {
+        "zone_id": "rear_service_core_04",
+        "facade_orientation": "rear",
+        "zone_type": "service_core",
+        "start_m": 49.03,
+        "end_m": 59.702,
+        "center_m": 54.366,
+        "width_m": 10.672,
+        "confidence": 0.514,
+        "reason": "1 entrance cluster(s) grouped within repeated-bay tolerance",
+        "source_evidence_refs": [
+          "rear_entrance_door_002"
+        ]
+      },
+      {
+        "zone_id": "rear_service_core_05",
+        "facade_orientation": "rear",
+        "zone_type": "service_core",
+        "start_m": 60.164,
+        "end_m": 70.836,
+        "center_m": 65.5,
+        "width_m": 10.672,
+        "confidence": 0.499,
+        "reason": "1 entrance cluster(s) grouped within repeated-bay tolerance",
+        "source_evidence_refs": [
+          "rear_entrance_door_003"
+        ]
+      },
+      {
+        "zone_id": "rear_service_core_02",
+        "facade_orientation": "rear",
+        "zone_type": "service_core",
+        "start_m": 87.133,
+        "end_m": 96.65,
+        "center_m": 91.892,
+        "width_m": 9.517,
+        "confidence": 0.588,
+        "reason": "end zone outside repeated bay field",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      }
+    ],
+    "left": [],
+    "right": []
+  },
+  "corridor_zone_locations": {
+    "front": [],
+    "rear": [
+      {
+        "zone_id": "rear_corridor_window_zone_01",
+        "facade_orientation": "rear",
+        "zone_type": "corridor_window_zone",
+        "start_m": 9.517,
+        "end_m": 36.475,
+        "center_m": 22.996,
+        "width_m": 26.958,
+        "confidence": 0.846,
+        "reason": "rear/side repeated row evidence interpreted as corridor-window rhythm",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      {
+        "zone_id": "rear_corridor_window_zone_02",
+        "facade_orientation": "rear",
+        "zone_type": "corridor_window_zone",
+        "start_m": 70.836,
+        "end_m": 87.133,
+        "center_m": 78.984,
+        "width_m": 16.297,
+        "confidence": 0.846,
+        "reason": "rear/side repeated row evidence interpreted as corridor-window rhythm",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      }
+    ],
+    "left": [
+      {
+        "zone_id": "left_corridor_window_zone_01",
+        "facade_orientation": "left",
+        "zone_type": "corridor_window_zone",
+        "start_m": 0.424,
+        "end_m": 20.142,
+        "center_m": 10.283,
+        "width_m": 19.719,
+        "confidence": 0.798,
+        "reason": "rear/side repeated row evidence interpreted as corridor-window rhythm",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      }
+    ],
+    "right": [
+      {
+        "zone_id": "right_corridor_window_zone_01",
+        "facade_orientation": "right",
+        "zone_type": "corridor_window_zone",
+        "start_m": 4.494,
+        "end_m": 20.3,
+        "center_m": 12.397,
+        "width_m": 15.806,
+        "confidence": 0.677,
+        "reason": "rear/side repeated row evidence interpreted as corridor-window rhythm",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      }
+    ]
+  },
+  "classroom_zone_locations": {
+    "front": [
+      {
+        "zone_id": "front_classroom_window_zone_01",
+        "facade_orientation": "front",
+        "zone_type": "classroom_window_zone",
+        "start_m": 13.146,
+        "end_m": 82.702,
+        "center_m": 47.924,
+        "width_m": 69.556,
+        "confidence": 0.85,
+        "reason": "front-facing repeated bay field interpreted as classroom-window rhythm",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      }
+    ],
+    "rear": [],
+    "left": [],
+    "right": []
+  },
+  "summary": {
+    "stair_core_locations": {
+      "front": [
+        {
+          "start_m": 1.671,
+          "end_m": 13.146,
+          "center_m": 7.409,
+          "confidence": 0.598
+        },
+        {
+          "start_m": 82.702,
+          "end_m": 94.177,
+          "center_m": 88.44,
+          "confidence": 0.593
+        }
+      ],
+      "rear": [],
+      "left": [],
+      "right": [
+        {
+          "start_m": 0.0,
+          "end_m": 4.494,
+          "center_m": 2.247,
+          "confidence": 0.62
+        }
+      ]
+    },
+    "service_core_locations": {
+      "front": [],
+      "rear": [
+        {
+          "start_m": 0.0,
+          "end_m": 9.517,
+          "center_m": 4.759,
+          "confidence": 0.588
+        },
+        {
+          "start_m": 36.475,
+          "end_m": 47.147,
+          "center_m": 41.811,
+          "confidence": 0.535
+        },
+        {
+          "start_m": 49.03,
+          "end_m": 59.702,
+          "center_m": 54.366,
+          "confidence": 0.514
+        },
+        {
+          "start_m": 60.164,
+          "end_m": 70.836,
+          "center_m": 65.5,
+          "confidence": 0.499
+        },
+        {
+          "start_m": 87.133,
+          "end_m": 96.65,
+          "center_m": 91.892,
+          "confidence": 0.588
+        }
+      ],
+      "left": [],
+      "right": []
+    },
+    "corridor_zone_locations": {
+      "front": [],
+      "rear": [
+        {
+          "start_m": 9.517,
+          "end_m": 36.475,
+          "center_m": 22.996,
+          "confidence": 0.846
+        },
+        {
+          "start_m": 70.836,
+          "end_m": 87.133,
+          "center_m": 78.984,
+          "confidence": 0.846
+        }
+      ],
+      "left": [
+        {
+          "start_m": 0.424,
+          "end_m": 20.142,
+          "center_m": 10.283,
+          "confidence": 0.798
+        }
+      ],
+      "right": [
+        {
+          "start_m": 4.494,
+          "end_m": 20.3,
+          "center_m": 12.397,
+          "confidence": 0.677
+        }
+      ]
+    },
+    "classroom_zone_locations": {
+      "front": [
+        {
+          "start_m": 13.146,
+          "end_m": 82.702,
+          "center_m": 47.924,
+          "confidence": 0.85
+        }
+      ],
+      "rear": [],
+      "left": [],
+      "right": []
+    }
+  }
+}

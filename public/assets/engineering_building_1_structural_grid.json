@@ -1,0 +1,725 @@
+{
+  "schema_version": "1.0",
+  "phase": "6A",
+  "target_area_id": "engineering_building_1",
+  "target_scope": "Engineering Building 1 local facade evidence only",
+  "purpose": "Recover structural rhythm before any facade geometry generation.",
+  "no_geometry_generated": true,
+  "no_dae_generated": true,
+  "no_fbx_generated": true,
+  "primary_source_policy": {
+    "individual_window_detections_primary": false,
+    "primary_structure": "architectural repetition from calibrated facade grid and aggregate window/column clusters",
+    "isolated_window_outliers_removed": true,
+    "windows_inside_modules_second": true
+  },
+  "global_dimensions": {
+    "true_building_width_m": {
+      "value_m": 96.65,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis long extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "true_building_depth_m": {
+      "value_m": 20.566,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis short extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "true_building_height_m": {
+      "value_m": 15.45,
+      "confidence": 0.88,
+      "derived_from": "GIS_HEIGHT_ATTRIBUTE",
+      "method": "GIS A16 height attribute where available; not derived from footprint geometry.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    }
+  },
+  "global_floor_grid": {
+    "floor_count": 5,
+    "floor_height_m": 3.09,
+    "floor_lines_height_m": [
+      0.0,
+      3.09,
+      6.18,
+      9.27,
+      12.36,
+      15.45
+    ]
+  },
+  "facades": {
+    "front": {
+      "facade_orientation": "front",
+      "facade_length_m": 96.65,
+      "detected_bay_count": 9,
+      "structural_grid_spacing_m": 10.432,
+      "bay_centerlines_m": [
+        6.597,
+        17.029,
+        27.461,
+        37.893,
+        48.325,
+        58.757,
+        69.189,
+        79.621,
+        90.053
+      ],
+      "bay_boundary_lines_m": [
+        1.381,
+        11.813,
+        22.245,
+        32.677,
+        43.109,
+        53.541,
+        63.973,
+        74.405,
+        84.837,
+        95.269
+      ],
+      "structural_column_lines_m": [
+        {
+          "line_id": "front_grid_line_01",
+          "x_along_facade_m": 1.381,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "front_facade_column_001",
+            "x_along_facade_m": 1.595,
+            "confidence": 0.564,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.214
+          },
+          "confidence": 0.687
+        },
+        {
+          "line_id": "front_grid_line_02",
+          "x_along_facade_m": 11.813,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.81
+        },
+        {
+          "line_id": "front_grid_line_03",
+          "x_along_facade_m": 22.245,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "front_facade_column_005",
+            "x_along_facade_m": 21.601,
+            "confidence": 0.644,
+            "member_count": 4,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 0.644
+          },
+          "confidence": 0.727
+        },
+        {
+          "line_id": "front_grid_line_04",
+          "x_along_facade_m": 32.677,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "front_facade_column_008",
+            "x_along_facade_m": 30.106,
+            "confidence": 0.644,
+            "member_count": 4,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 2.571
+          },
+          "confidence": 0.727
+        },
+        {
+          "line_id": "front_grid_line_05",
+          "x_along_facade_m": 43.109,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.81
+        },
+        {
+          "line_id": "front_grid_line_06",
+          "x_along_facade_m": 53.541,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "front_facade_column_003",
+            "x_along_facade_m": 54.066,
+            "confidence": 0.565,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.525
+          },
+          "confidence": 0.688
+        },
+        {
+          "line_id": "front_grid_line_07",
+          "x_along_facade_m": 63.973,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.81
+        },
+        {
+          "line_id": "front_grid_line_08",
+          "x_along_facade_m": 74.405,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.81
+        },
+        {
+          "line_id": "front_grid_line_09",
+          "x_along_facade_m": 84.837,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.81
+        },
+        {
+          "line_id": "front_grid_line_10",
+          "x_along_facade_m": 95.269,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.81
+        }
+      ],
+      "floor_grid": {
+        "floor_count": 5,
+        "equal_floor_height_m": 3.09,
+        "floor_lines_height_m": [
+          0.0,
+          3.09,
+          6.18,
+          9.27,
+          12.36,
+          15.45
+        ],
+        "confidence": 0.628,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "regularity_score": 0.797,
+      "confidence": 0.81,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "rear": {
+      "facade_orientation": "rear",
+      "facade_length_m": 96.65,
+      "detected_bay_count": 8,
+      "structural_grid_spacing_m": 9.702,
+      "bay_centerlines_m": [
+        14.368,
+        24.07,
+        33.772,
+        43.474,
+        53.176,
+        62.878,
+        72.58,
+        82.282
+      ],
+      "bay_boundary_lines_m": [
+        9.517,
+        19.219,
+        28.921,
+        38.623,
+        48.325,
+        58.027,
+        67.729,
+        77.431,
+        87.133
+      ],
+      "structural_column_lines_m": [
+        {
+          "line_id": "rear_grid_line_01",
+          "x_along_facade_m": 9.517,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "rear_facade_column_007",
+            "x_along_facade_m": 8.583,
+            "confidence": 0.658,
+            "member_count": 4,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 0.934
+          },
+          "confidence": 0.737
+        },
+        {
+          "line_id": "rear_grid_line_02",
+          "x_along_facade_m": 19.219,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "line_id": "rear_grid_line_03",
+          "x_along_facade_m": 28.921,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "line_id": "rear_grid_line_04",
+          "x_along_facade_m": 38.623,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "line_id": "rear_grid_line_05",
+          "x_along_facade_m": 48.325,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "rear_facade_column_003",
+            "x_along_facade_m": 50.625,
+            "confidence": 0.661,
+            "member_count": 4,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 2.3
+          },
+          "confidence": 0.738
+        },
+        {
+          "line_id": "rear_grid_line_06",
+          "x_along_facade_m": 58.027,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "line_id": "rear_grid_line_07",
+          "x_along_facade_m": 67.729,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "line_id": "rear_grid_line_08",
+          "x_along_facade_m": 77.431,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "line_id": "rear_grid_line_09",
+          "x_along_facade_m": 87.133,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.816
+        }
+      ],
+      "floor_grid": {
+        "floor_count": 5,
+        "equal_floor_height_m": 3.09,
+        "floor_lines_height_m": [
+          0.0,
+          3.09,
+          6.18,
+          9.27,
+          12.36,
+          15.45
+        ],
+        "confidence": 0.628,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "regularity_score": 0.878,
+      "confidence": 0.816,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "left": {
+      "facade_orientation": "left",
+      "facade_length_m": 20.566,
+      "detected_bay_count": 9,
+      "structural_grid_spacing_m": 2.191,
+      "bay_centerlines_m": [
+        1.519,
+        3.71,
+        5.901,
+        8.092,
+        10.283,
+        12.474,
+        14.665,
+        16.856,
+        19.047
+      ],
+      "bay_boundary_lines_m": [
+        0.424,
+        2.615,
+        4.806,
+        6.996,
+        9.188,
+        11.378,
+        13.569,
+        15.761,
+        17.951,
+        20.142
+      ],
+      "structural_column_lines_m": [
+        {
+          "line_id": "left_grid_line_01",
+          "x_along_facade_m": 0.424,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        },
+        {
+          "line_id": "left_grid_line_02",
+          "x_along_facade_m": 2.615,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "left_facade_column_007",
+            "x_along_facade_m": 1.892,
+            "confidence": 0.577,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.722
+          },
+          "confidence": 0.688
+        },
+        {
+          "line_id": "left_grid_line_03",
+          "x_along_facade_m": 4.806,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        },
+        {
+          "line_id": "left_grid_line_04",
+          "x_along_facade_m": 6.996,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "left_facade_column_005",
+            "x_along_facade_m": 7.428,
+            "confidence": 0.677,
+            "member_count": 4,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 0.432
+          },
+          "confidence": 0.738
+        },
+        {
+          "line_id": "left_grid_line_05",
+          "x_along_facade_m": 9.188,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        },
+        {
+          "line_id": "left_grid_line_06",
+          "x_along_facade_m": 11.378,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        },
+        {
+          "line_id": "left_grid_line_07",
+          "x_along_facade_m": 13.569,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        },
+        {
+          "line_id": "left_grid_line_08",
+          "x_along_facade_m": 15.761,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        },
+        {
+          "line_id": "left_grid_line_09",
+          "x_along_facade_m": 17.951,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        },
+        {
+          "line_id": "left_grid_line_10",
+          "x_along_facade_m": 20.142,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.798
+        }
+      ],
+      "floor_grid": {
+        "floor_count": 5,
+        "equal_floor_height_m": 3.09,
+        "floor_lines_height_m": [
+          0.0,
+          3.09,
+          6.18,
+          9.27,
+          12.36,
+          15.45
+        ],
+        "confidence": 0.628,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "regularity_score": 0.767,
+      "confidence": 0.798,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "right": {
+      "facade_orientation": "right",
+      "facade_length_m": 20.566,
+      "detected_bay_count": 9,
+      "structural_grid_spacing_m": 2.226,
+      "bay_centerlines_m": [
+        1.379,
+        3.605,
+        5.831,
+        8.057,
+        10.283,
+        12.509,
+        14.735,
+        16.961,
+        19.187
+      ],
+      "bay_boundary_lines_m": [
+        0.266,
+        2.492,
+        4.718,
+        6.944,
+        9.17,
+        11.396,
+        13.622,
+        15.848,
+        18.074,
+        20.3
+      ],
+      "structural_column_lines_m": [
+        {
+          "line_id": "right_grid_line_01",
+          "x_along_facade_m": 0.266,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "right_facade_column_009",
+            "x_along_facade_m": 0.847,
+            "confidence": 0.647,
+            "member_count": 7,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.581
+          },
+          "confidence": 0.662
+        },
+        {
+          "line_id": "right_grid_line_02",
+          "x_along_facade_m": 2.492,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "right_facade_column_005",
+            "x_along_facade_m": 2.7,
+            "confidence": 0.504,
+            "member_count": 3,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 0.208
+          },
+          "confidence": 0.591
+        },
+        {
+          "line_id": "right_grid_line_03",
+          "x_along_facade_m": 4.718,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "right_facade_column_008",
+            "x_along_facade_m": 5.415,
+            "confidence": 0.585,
+            "member_count": 4,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.697
+          },
+          "confidence": 0.631
+        },
+        {
+          "line_id": "right_grid_line_04",
+          "x_along_facade_m": 6.944,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "line_id": "right_grid_line_05",
+          "x_along_facade_m": 9.17,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "line_id": "right_grid_line_06",
+          "x_along_facade_m": 11.396,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "line_id": "right_grid_line_07",
+          "x_along_facade_m": 13.622,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "right_facade_column_001",
+            "x_along_facade_m": 14.254,
+            "confidence": 0.71,
+            "member_count": 6,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 0.632
+          },
+          "confidence": 0.694
+        },
+        {
+          "line_id": "right_grid_line_08",
+          "x_along_facade_m": 15.848,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": {
+            "cluster_id": "right_facade_column_003",
+            "x_along_facade_m": 15.422,
+            "confidence": 0.565,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.426
+          },
+          "confidence": 0.621
+        },
+        {
+          "line_id": "right_grid_line_09",
+          "x_along_facade_m": 18.074,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "line_id": "right_grid_line_10",
+          "x_along_facade_m": 20.3,
+          "line_role": "bay_boundary",
+          "supporting_column_cluster": null,
+          "confidence": 0.677
+        }
+      ],
+      "floor_grid": {
+        "floor_count": 5,
+        "equal_floor_height_m": 3.09,
+        "floor_lines_height_m": [
+          0.0,
+          3.09,
+          6.18,
+          9.27,
+          12.36,
+          15.45
+        ],
+        "confidence": 0.628,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "regularity_score": 0.744,
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    }
+  },
+  "supporting_phase5c_lowdetail_summary": {
+    "module_counts": {
+      "high_confidence_facade_column": 10,
+      "horizontal_window_strip": 50,
+      "interfloor_band": 16,
+      "main_entrance_with_canopy": 1
+    },
+    "facades": {
+      "front": {
+        "facade_length_m": 96.65,
+        "floor_count": 5,
+        "floor_height_m": 3.09,
+        "strip_groups_per_floor": 3,
+        "window_strip_segments_generated": 20,
+        "high_confidence_columns_generated": 3,
+        "raw_window_grid_prior": {
+          "columns": 9,
+          "rows": 5
+        },
+        "raw_column_candidates_above_0_5": 7,
+        "column_confidence_threshold_used": 0.6
+      },
+      "rear": {
+        "facade_length_m": 96.65,
+        "floor_count": 5,
+        "floor_height_m": 3.09,
+        "strip_groups_per_floor": 3,
+        "window_strip_segments_generated": 20,
+        "high_confidence_columns_generated": 3,
+        "raw_window_grid_prior": {
+          "columns": 8,
+          "rows": 5
+        },
+        "raw_column_candidates_above_0_5": 6,
+        "column_confidence_threshold_used": 0.6
+      },
+      "left": {
+        "facade_length_m": 20.566,
+        "floor_count": 5,
+        "floor_height_m": 3.09,
+        "strip_groups_per_floor": 1,
+        "window_strip_segments_generated": 5,
+        "high_confidence_columns_generated": 2,
+        "raw_window_grid_prior": {
+          "columns": 9,
+          "rows": 3
+        },
+        "raw_column_candidates_above_0_5": 4,
+        "column_confidence_threshold_used": 0.6
+      },
+      "right": {
+        "facade_length_m": 20.566,
+        "floor_count": 5,
+        "floor_height_m": 3.09,
+        "strip_groups_per_floor": 1,
+        "window_strip_segments_generated": 5,
+        "high_confidence_columns_generated": 2,
+        "raw_window_grid_prior": {
+          "columns": 9,
+          "rows": 5
+        },
+        "raw_column_candidates_above_0_5": 6,
+        "column_confidence_threshold_used": 0.6
+      }
+    }
+  },
+  "supporting_phase3b_estimates": {
+    "estimated_window_count": {
+      "value": 155,
+      "confidence": 0.653
+    },
+    "estimated_column_count": {
+      "value": 38,
+      "confidence": 0.529
+    },
+    "estimated_floor_count": {
+      "value": 5,
+      "confidence": 0.561
+    },
+    "estimated_entrance_count": {
+      "value": 8,
+      "confidence": 0.391
+    }
+  }
+}

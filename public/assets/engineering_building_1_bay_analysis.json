@@ -1,0 +1,742 @@
+{
+  "schema_version": "1.0",
+  "phase": "6A",
+  "target_area_id": "engineering_building_1",
+  "no_geometry_generated": true,
+  "method": {
+    "primary_unit": "repeating architectural bay",
+    "individual_window_detections_primary": false,
+    "clustered_window_columns_used_as_supporting_evidence_only": true,
+    "outlier_policy": "window-column clusters below 0.5 confidence or too far from a regularized bay center are removed from bay support",
+    "symmetry_policy": "bay centerlines are equalized where aggregate spacing has regular support"
+  },
+  "facades": {
+    "front": {
+      "facade_orientation": "front",
+      "detected_bay_count": 9,
+      "structural_grid_spacing_m": 10.432,
+      "regularity_score": 0.797,
+      "symmetry_policy": {
+        "forced_equal_bay_spacing": true,
+        "end_core_symmetry_supported": true,
+        "confidence": 0.877
+      },
+      "removed_isolated_window_outliers": [
+        {
+          "cluster_id": "front_window_column_003",
+          "x_along_facade_m": 64.591,
+          "confidence": 0.613,
+          "distance_to_nearest_regular_bay_m": 4.598,
+          "reason": "low confidence or not aligned to repeated bay rhythm"
+        }
+      ],
+      "bay_modules": [
+        {
+          "bay_id": "front_bay_01",
+          "index": 1,
+          "start_m": 1.381,
+          "end_m": 11.813,
+          "center_m": 6.597,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_006",
+            "x_along_facade_m": 7.606,
+            "confidence": 0.788,
+            "member_count": 6,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 1.009
+          },
+          "confidence": 0.799
+        },
+        {
+          "bay_id": "front_bay_02",
+          "index": 2,
+          "start_m": 11.813,
+          "end_m": 22.245,
+          "center_m": 17.029,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_008",
+            "x_along_facade_m": 19.523,
+            "confidence": 0.765,
+            "member_count": 5,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 2.494
+          },
+          "confidence": 0.788
+        },
+        {
+          "bay_id": "front_bay_03",
+          "index": 3,
+          "start_m": 22.245,
+          "end_m": 32.677,
+          "center_m": 27.461,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_005",
+            "x_along_facade_m": 28.831,
+            "confidence": 0.52,
+            "member_count": 2,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 1.37
+          },
+          "confidence": 0.665
+        },
+        {
+          "bay_id": "front_bay_04",
+          "index": 4,
+          "start_m": 32.677,
+          "end_m": 43.109,
+          "center_m": 37.893,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_007",
+            "x_along_facade_m": 41.898,
+            "confidence": 0.673,
+            "member_count": 4,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 4.005
+          },
+          "confidence": 0.742
+        },
+        {
+          "bay_id": "front_bay_05",
+          "index": 5,
+          "start_m": 43.109,
+          "end_m": 53.541,
+          "center_m": 48.325,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_004",
+            "x_along_facade_m": 51.031,
+            "confidence": 0.651,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 2.706
+          },
+          "confidence": 0.731
+        },
+        {
+          "bay_id": "front_bay_06",
+          "index": 6,
+          "start_m": 53.541,
+          "end_m": 63.973,
+          "center_m": 58.757,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.81
+        },
+        {
+          "bay_id": "front_bay_07",
+          "index": 7,
+          "start_m": 63.973,
+          "end_m": 74.405,
+          "center_m": 69.189,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_003",
+            "x_along_facade_m": 64.591,
+            "confidence": 0.613,
+            "member_count": 4,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 4.598
+          },
+          "confidence": 0.712
+        },
+        {
+          "bay_id": "front_bay_08",
+          "index": 8,
+          "start_m": 74.405,
+          "end_m": 84.837,
+          "center_m": 79.621,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_009",
+            "x_along_facade_m": 83.941,
+            "confidence": 0.644,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 4.32
+          },
+          "confidence": 0.727
+        },
+        {
+          "bay_id": "front_bay_09",
+          "index": 9,
+          "start_m": 84.837,
+          "end_m": 95.269,
+          "center_m": 90.053,
+          "width_m": 10.432,
+          "module_type": "classroom_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "front_window_column_002",
+            "x_along_facade_m": 91.064,
+            "confidence": 0.803,
+            "member_count": 6,
+            "unique_panorama_count": 5,
+            "distance_to_module_center_m": 1.011
+          },
+          "confidence": 0.806
+        }
+      ],
+      "confidence": 0.81,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "rear": {
+      "facade_orientation": "rear",
+      "detected_bay_count": 8,
+      "structural_grid_spacing_m": 9.702,
+      "regularity_score": 0.878,
+      "symmetry_policy": {
+        "forced_equal_bay_spacing": true,
+        "end_core_symmetry_supported": false,
+        "confidence": 0.878
+      },
+      "removed_isolated_window_outliers": [
+        {
+          "cluster_id": "rear_window_column_004",
+          "x_along_facade_m": 5.944,
+          "confidence": 0.797,
+          "distance_to_nearest_regular_bay_m": 8.424,
+          "reason": "low confidence or not aligned to repeated bay rhythm"
+        },
+        {
+          "cluster_id": "rear_window_column_002",
+          "x_along_facade_m": 38.128,
+          "confidence": 0.509,
+          "distance_to_nearest_regular_bay_m": 4.356,
+          "reason": "low confidence or not aligned to repeated bay rhythm"
+        },
+        {
+          "cluster_id": "rear_window_column_003",
+          "x_along_facade_m": 48.103,
+          "confidence": 0.536,
+          "distance_to_nearest_regular_bay_m": 4.629,
+          "reason": "low confidence or not aligned to repeated bay rhythm"
+        }
+      ],
+      "bay_modules": [
+        {
+          "bay_id": "rear_bay_01",
+          "index": 1,
+          "start_m": 9.517,
+          "end_m": 19.219,
+          "center_m": 14.368,
+          "width_m": 9.702,
+          "module_type": "corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "rear_window_column_006",
+            "x_along_facade_m": 17.9,
+            "confidence": 0.694,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 3.532
+          },
+          "confidence": 0.755
+        },
+        {
+          "bay_id": "rear_bay_02",
+          "index": 2,
+          "start_m": 19.219,
+          "end_m": 28.921,
+          "center_m": 24.07,
+          "width_m": 9.702,
+          "module_type": "corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "rear_window_column_001",
+            "x_along_facade_m": 27.874,
+            "confidence": 0.684,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 3.804
+          },
+          "confidence": 0.75
+        },
+        {
+          "bay_id": "rear_bay_03",
+          "index": 3,
+          "start_m": 28.921,
+          "end_m": 38.623,
+          "center_m": 33.772,
+          "width_m": 9.702,
+          "module_type": "corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "rear_window_column_002",
+            "x_along_facade_m": 38.128,
+            "confidence": 0.509,
+            "member_count": 1,
+            "unique_panorama_count": 1,
+            "distance_to_module_center_m": 4.356
+          },
+          "confidence": 0.662
+        },
+        {
+          "bay_id": "rear_bay_04",
+          "index": 4,
+          "start_m": 38.623,
+          "end_m": 48.325,
+          "center_m": 43.474,
+          "width_m": 9.702,
+          "module_type": "corridor_or_service_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "bay_id": "rear_bay_05",
+          "index": 5,
+          "start_m": 48.325,
+          "end_m": 58.027,
+          "center_m": 53.176,
+          "width_m": 9.702,
+          "module_type": "corridor_or_service_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "rear_window_column_005",
+            "x_along_facade_m": 56.318,
+            "confidence": 0.573,
+            "member_count": 2,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 3.142
+          },
+          "confidence": 0.694
+        },
+        {
+          "bay_id": "rear_bay_06",
+          "index": 6,
+          "start_m": 58.027,
+          "end_m": 67.729,
+          "center_m": 62.878,
+          "width_m": 9.702,
+          "module_type": "corridor_or_service_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.816
+        },
+        {
+          "bay_id": "rear_bay_07",
+          "index": 7,
+          "start_m": 67.729,
+          "end_m": 77.431,
+          "center_m": 72.58,
+          "width_m": 9.702,
+          "module_type": "corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "rear_window_column_008",
+            "x_along_facade_m": 73.86,
+            "confidence": 0.564,
+            "member_count": 2,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 1.28
+          },
+          "confidence": 0.69
+        },
+        {
+          "bay_id": "rear_bay_08",
+          "index": 8,
+          "start_m": 77.431,
+          "end_m": 87.133,
+          "center_m": 82.282,
+          "width_m": 9.702,
+          "module_type": "corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.816
+        }
+      ],
+      "confidence": 0.816,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "left": {
+      "facade_orientation": "left",
+      "detected_bay_count": 9,
+      "structural_grid_spacing_m": 2.191,
+      "regularity_score": 0.767,
+      "symmetry_policy": {
+        "forced_equal_bay_spacing": true,
+        "end_core_symmetry_supported": false,
+        "confidence": 0.767
+      },
+      "removed_isolated_window_outliers": [],
+      "bay_modules": [
+        {
+          "bay_id": "left_bay_01",
+          "index": 1,
+          "start_m": 0.424,
+          "end_m": 2.615,
+          "center_m": 1.519,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_005",
+            "x_along_facade_m": 1.117,
+            "confidence": 0.78,
+            "member_count": 4,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 0.402
+          },
+          "confidence": 0.789
+        },
+        {
+          "bay_id": "left_bay_02",
+          "index": 2,
+          "start_m": 2.615,
+          "end_m": 4.806,
+          "center_m": 3.71,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_009",
+            "x_along_facade_m": 3.432,
+            "confidence": 0.681,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.278
+          },
+          "confidence": 0.74
+        },
+        {
+          "bay_id": "left_bay_03",
+          "index": 3,
+          "start_m": 4.806,
+          "end_m": 6.996,
+          "center_m": 5.901,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_002",
+            "x_along_facade_m": 6.369,
+            "confidence": 0.68,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.468
+          },
+          "confidence": 0.739
+        },
+        {
+          "bay_id": "left_bay_04",
+          "index": 4,
+          "start_m": 6.996,
+          "end_m": 9.188,
+          "center_m": 8.092,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_008",
+            "x_along_facade_m": 8.977,
+            "confidence": 0.657,
+            "member_count": 3,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.885
+          },
+          "confidence": 0.728
+        },
+        {
+          "bay_id": "left_bay_05",
+          "index": 5,
+          "start_m": 9.188,
+          "end_m": 11.378,
+          "center_m": 10.283,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_003",
+            "x_along_facade_m": 11.414,
+            "confidence": 0.784,
+            "member_count": 5,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 1.131
+          },
+          "confidence": 0.791
+        },
+        {
+          "bay_id": "left_bay_06",
+          "index": 6,
+          "start_m": 11.378,
+          "end_m": 13.569,
+          "center_m": 12.474,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_003",
+            "x_along_facade_m": 11.414,
+            "confidence": 0.784,
+            "member_count": 5,
+            "unique_panorama_count": 4,
+            "distance_to_module_center_m": 1.06
+          },
+          "confidence": 0.791
+        },
+        {
+          "bay_id": "left_bay_07",
+          "index": 7,
+          "start_m": 13.569,
+          "end_m": 15.761,
+          "center_m": 14.665,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_007",
+            "x_along_facade_m": 14.199,
+            "confidence": 0.61,
+            "member_count": 3,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 0.466
+          },
+          "confidence": 0.704
+        },
+        {
+          "bay_id": "left_bay_08",
+          "index": 8,
+          "start_m": 15.761,
+          "end_m": 17.951,
+          "center_m": 16.856,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_004",
+            "x_along_facade_m": 15.959,
+            "confidence": 0.575,
+            "member_count": 2,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 0.897
+          },
+          "confidence": 0.686
+        },
+        {
+          "bay_id": "left_bay_09",
+          "index": 9,
+          "start_m": 17.951,
+          "end_m": 20.142,
+          "center_m": 19.047,
+          "width_m": 2.191,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "left_window_column_001",
+            "x_along_facade_m": 18.643,
+            "confidence": 0.597,
+            "member_count": 2,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 0.404
+          },
+          "confidence": 0.698
+        }
+      ],
+      "confidence": 0.798,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "right": {
+      "facade_orientation": "right",
+      "detected_bay_count": 9,
+      "structural_grid_spacing_m": 2.226,
+      "regularity_score": 0.744,
+      "symmetry_policy": {
+        "forced_equal_bay_spacing": true,
+        "end_core_symmetry_supported": false,
+        "confidence": 0.744
+      },
+      "removed_isolated_window_outliers": [],
+      "bay_modules": [
+        {
+          "bay_id": "right_bay_01",
+          "index": 1,
+          "start_m": 0.266,
+          "end_m": 2.492,
+          "center_m": 1.379,
+          "width_m": 2.226,
+          "module_type": "stair_core_edge_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "right_window_column_007",
+            "x_along_facade_m": 1.462,
+            "confidence": 0.745,
+            "member_count": 7,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.083
+          },
+          "confidence": 0.711
+        },
+        {
+          "bay_id": "right_bay_02",
+          "index": 2,
+          "start_m": 2.492,
+          "end_m": 4.718,
+          "center_m": 3.605,
+          "width_m": 2.226,
+          "module_type": "stair_core_edge_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "right_window_column_001",
+            "x_along_facade_m": 3.971,
+            "confidence": 0.769,
+            "member_count": 8,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.366
+          },
+          "confidence": 0.723
+        },
+        {
+          "bay_id": "right_bay_03",
+          "index": 3,
+          "start_m": 4.718,
+          "end_m": 6.944,
+          "center_m": 5.831,
+          "width_m": 2.226,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "bay_id": "right_bay_04",
+          "index": 4,
+          "start_m": 6.944,
+          "end_m": 9.17,
+          "center_m": 8.057,
+          "width_m": 2.226,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "bay_id": "right_bay_05",
+          "index": 5,
+          "start_m": 9.17,
+          "end_m": 11.396,
+          "center_m": 10.283,
+          "width_m": 2.226,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "bay_id": "right_bay_06",
+          "index": 6,
+          "start_m": 11.396,
+          "end_m": 13.622,
+          "center_m": 12.509,
+          "width_m": 2.226,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "bay_id": "right_bay_07",
+          "index": 7,
+          "start_m": 13.622,
+          "end_m": 15.848,
+          "center_m": 14.735,
+          "width_m": 2.226,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "right_window_column_005",
+            "x_along_facade_m": 13.765,
+            "confidence": 0.735,
+            "member_count": 7,
+            "unique_panorama_count": 3,
+            "distance_to_module_center_m": 0.97
+          },
+          "confidence": 0.706
+        },
+        {
+          "bay_id": "right_bay_08",
+          "index": 8,
+          "start_m": 15.848,
+          "end_m": 18.074,
+          "center_m": 16.961,
+          "width_m": 2.226,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": null,
+          "confidence": 0.677
+        },
+        {
+          "bay_id": "right_bay_09",
+          "index": 9,
+          "start_m": 18.074,
+          "end_m": 20.3,
+          "center_m": 19.187,
+          "width_m": 2.226,
+          "module_type": "side_corridor_window_bay",
+          "window_module_strategy": "windows_to_be_generated_inside_bay_module_after_structural_grid",
+          "supporting_window_column_cluster": {
+            "cluster_id": "right_window_column_009",
+            "x_along_facade_m": 19.272,
+            "confidence": 0.614,
+            "member_count": 4,
+            "unique_panorama_count": 2,
+            "distance_to_module_center_m": 0.085
+          },
+          "confidence": 0.645
+        }
+      ],
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns",
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    }
+  },
+  "summary": {
+    "detected_bay_count": {
+      "front": 9,
+      "rear": 8,
+      "left": 9,
+      "right": 9
+    },
+    "structural_grid_spacing_m": {
+      "front": 10.432,
+      "rear": 9.702,
+      "left": 2.191,
+      "right": 2.226
+    },
+    "mean_confidence": 0.775
+  }
+}

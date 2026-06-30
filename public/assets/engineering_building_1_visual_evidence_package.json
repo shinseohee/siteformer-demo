@@ -1,0 +1,4480 @@
+{
+  "schema_version": "1.0",
+  "phase": "6B",
+  "target_area_id": "engineering_building_1",
+  "target_scope": "Engineering Building 1 facade visual evidence only",
+  "purpose": "Organize strongest real-world panorama evidence for reconstruction; no facade assumptions or geometry generation.",
+  "no_geometry_generated": true,
+  "no_dae_generated": true,
+  "no_fbx_generated": true,
+  "selection_policy": {
+    "top_n_per_orientation": 20,
+    "primary_sources": {
+      "front": "data/processed/target_engineering_building_1/engineering_building_1_best_front_views.json",
+      "rear": "data/processed/target_engineering_building_1/engineering_building_1_best_side_views.json",
+      "left": "data/processed/target_engineering_building_1/engineering_building_1_best_side_views.json",
+      "right": "data/processed/target_engineering_building_1/engineering_building_1_best_side_views.json",
+      "corner": "data/processed/target_engineering_building_1/engineering_building_1_best_corner_views.json"
+    },
+    "image_export_method": "Naver 512/M cubemap face stitched at 1024x1024, selected to face Engineering Building 1 centroid; existing Phase 3A crops are reused when available.",
+    "offline_mode": false,
+    "phase6a_structural_context_used_for_organization": true,
+    "no_new_facade_assumptions": true
+  },
+  "phase6a_context": {
+    "structural_grid": "data/processed/target_engineering_building_1/engineering_building_1_structural_grid.json",
+    "bay_analysis": "data/processed/target_engineering_building_1/engineering_building_1_bay_analysis.json",
+    "core_detection": "data/processed/target_engineering_building_1/engineering_building_1_core_detection.json",
+    "detected_bay_count": {
+      "front": 9,
+      "rear": 8,
+      "left": 9,
+      "right": 9
+    },
+    "structural_grid_spacing_m": {
+      "front": 10.432,
+      "rear": 9.702,
+      "left": 2.191,
+      "right": 2.226
+    },
+    "core_summary": {
+      "stair_core_locations": {
+        "front": [
+          {
+            "start_m": 1.671,
+            "end_m": 13.146,
+            "center_m": 7.409,
+            "confidence": 0.598
+          },
+          {
+            "start_m": 82.702,
+            "end_m": 94.177,
+            "center_m": 88.44,
+            "confidence": 0.593
+          }
+        ],
+        "rear": [],
+        "left": [],
+        "right": [
+          {
+            "start_m": 0.0,
+            "end_m": 4.494,
+            "center_m": 2.247,
+            "confidence": 0.62
+          }
+        ]
+      },
+      "service_core_locations": {
+        "front": [],
+        "rear": [
+          {
+            "start_m": 0.0,
+            "end_m": 9.517,
+            "center_m": 4.759,
+            "confidence": 0.588
+          },
+          {
+            "start_m": 36.475,
+            "end_m": 47.147,
+            "center_m": 41.811,
+            "confidence": 0.535
+          },
+          {
+            "start_m": 49.03,
+            "end_m": 59.702,
+            "center_m": 54.366,
+            "confidence": 0.514
+          },
+          {
+            "start_m": 60.164,
+            "end_m": 70.836,
+            "center_m": 65.5,
+            "confidence": 0.499
+          },
+          {
+            "start_m": 87.133,
+            "end_m": 96.65,
+            "center_m": 91.892,
+            "confidence": 0.588
+          }
+        ],
+        "left": [],
+        "right": []
+      },
+      "corridor_zone_locations": {
+        "front": [],
+        "rear": [
+          {
+            "start_m": 9.517,
+            "end_m": 36.475,
+            "center_m": 22.996,
+            "confidence": 0.846
+          },
+          {
+            "start_m": 70.836,
+            "end_m": 87.133,
+            "center_m": 78.984,
+            "confidence": 0.846
+          }
+        ],
+        "left": [
+          {
+            "start_m": 0.424,
+            "end_m": 20.142,
+            "center_m": 10.283,
+            "confidence": 0.798
+          }
+        ],
+        "right": [
+          {
+            "start_m": 4.494,
+            "end_m": 20.3,
+            "center_m": 12.397,
+            "confidence": 0.677
+          }
+        ]
+      },
+      "classroom_zone_locations": {
+        "front": [
+          {
+            "start_m": 13.146,
+            "end_m": 82.702,
+            "center_m": 47.924,
+            "confidence": 0.85
+          }
+        ],
+        "rear": [],
+        "left": [],
+        "right": []
+      }
+    }
+  },
+  "contact_sheets": {
+    "front": "data/processed/target_engineering_building_1/engineering_building_1_front_contact_sheet.png",
+    "rear": "data/processed/target_engineering_building_1/engineering_building_1_rear_contact_sheet.png",
+    "left": "data/processed/target_engineering_building_1/engineering_building_1_left_contact_sheet.png",
+    "right": "data/processed/target_engineering_building_1/engineering_building_1_right_contact_sheet.png",
+    "corner": "data/processed/target_engineering_building_1/engineering_building_1_corner_contact_sheet.png"
+  },
+  "crop_root": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops",
+  "facades": {
+    "front": {
+      "facade_orientation": "front",
+      "source_ranking_file": "data/processed/target_engineering_building_1/engineering_building_1_best_front_views.json",
+      "source_ranking_key": "best_front_views",
+      "selected_top_panorama_count": 20,
+      "exported_actual_crop_count": 20,
+      "contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_front_contact_sheet.png",
+      "selected_panoramas": [
+        {
+          "rank": 1,
+          "panorama_id": "lj3pxC8axl3sFwG7Y2hdIw",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2025-04-04 12:20:03.0",
+          "gps": {
+            "latitude": 33.4573063,
+            "longitude": 126.5655166
+          },
+          "distance_to_facade_m": 16.487,
+          "distance_to_centroid_m": 25.781,
+          "viewing_angle": {
+            "heading_deg": 176.87,
+            "bearing_to_target_centroid_deg": 170.295,
+            "relative_target_angle_deg": 353.425,
+            "building_angular_span_deg": 146.11
+          },
+          "visibility_score": {
+            "overall_evidence_score": 98.76,
+            "orientation_score": 98.78,
+            "corner_score": null,
+            "selected_visibility_score": 98.78,
+            "estimated_visible_percent": 99.48,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1795.65,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655166,33.4573063,17,0,0,0,dh&panoid=lj3pxC8axl3sFwG7Y2hdIw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 175010
+          }
+        },
+        {
+          "rank": 2,
+          "panorama_id": "CyUrLg9zUqMf96h1IQjiVA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2025-04-04 12:20:01.0",
+          "gps": {
+            "latitude": 33.4573899,
+            "longitude": 126.5655207
+          },
+          "distance_to_facade_m": 25.78,
+          "distance_to_centroid_m": 35.072,
+          "viewing_angle": {
+            "heading_deg": 182.87,
+            "bearing_to_target_centroid_deg": 173.498,
+            "relative_target_angle_deg": 350.628,
+            "building_angular_span_deg": 129.02
+          },
+          "visibility_score": {
+            "overall_evidence_score": 98.28,
+            "orientation_score": 98.34,
+            "corner_score": null,
+            "selected_visibility_score": 98.34,
+            "estimated_visible_percent": 99.63,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1798.37,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655207,33.4573899,17,0,0,0,dh&panoid=CyUrLg9zUqMf96h1IQjiVA",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 182399
+          }
+        },
+        {
+          "rank": 3,
+          "panorama_id": "VYGx4NogsBqdGsrkA8-6uA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2025-04-04 12:15:08.0",
+          "gps": {
+            "latitude": 33.4574606,
+            "longitude": 126.5654792
+          },
+          "distance_to_facade_m": 33.669,
+          "distance_to_centroid_m": 42.813,
+          "viewing_angle": {
+            "heading_deg": 74.47,
+            "bearing_to_target_centroid_deg": 169.594,
+            "relative_target_angle_deg": 95.124,
+            "building_angular_span_deg": 116.3
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.97,
+            "orientation_score": 98.08,
+            "corner_score": null,
+            "selected_visibility_score": 98.08,
+            "estimated_visible_percent": 99.98,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1804.62,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654792,33.4574606,17,0,0,0,dh&panoid=VYGx4NogsBqdGsrkA8-6uA",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 177279
+          }
+        },
+        {
+          "rank": 4,
+          "panorama_id": "CZ6uKqjeWpeRWow48QJLNw",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2022-07-16 12:42:25.0",
+          "gps": {
+            "latitude": 33.4572673,
+            "longitude": 126.5655255
+          },
+          "distance_to_facade_m": 12.144,
+          "distance_to_centroid_m": 21.587,
+          "viewing_angle": {
+            "heading_deg": 149.71,
+            "bearing_to_target_centroid_deg": 170.519,
+            "relative_target_angle_deg": 20.809,
+            "building_angular_span_deg": 154.66
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.46,
+            "orientation_score": 97.61,
+            "corner_score": null,
+            "selected_visibility_score": 97.61,
+            "estimated_visible_percent": 98.72,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1781.86,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655255,33.4572673,17,0,0,0,dh&panoid=CZ6uKqjeWpeRWow48QJLNw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/04_CZ6uKqjeWpeRWow48QJLNw_front_f_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/04_CZ6uKqjeWpeRWow48QJLNw_front_f_M.jpg",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 218367
+          }
+        },
+        {
+          "rank": 5,
+          "panorama_id": "r6v8Qblln5FAqci-NBR7og",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2022-07-16 12:42:21.0",
+          "gps": {
+            "latitude": 33.4574227,
+            "longitude": 126.5654948
+          },
+          "distance_to_facade_m": 29.444,
+          "distance_to_centroid_m": 38.595,
+          "viewing_angle": {
+            "heading_deg": 149.67,
+            "bearing_to_target_centroid_deg": 170.574,
+            "relative_target_angle_deg": 20.904,
+            "building_angular_span_deg": 122.98
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.03,
+            "orientation_score": 97.33,
+            "corner_score": null,
+            "selected_visibility_score": 97.33,
+            "estimated_visible_percent": 99.99,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1804.76,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654948,33.4574227,17,0,0,0,dh&panoid=r6v8Qblln5FAqci-NBR7og",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/05_r6v8Qblln5FAqci-NBR7og_front_f_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/05_r6v8Qblln5FAqci-NBR7og_front_f_M.jpg",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 197310
+          }
+        },
+        {
+          "rank": 6,
+          "panorama_id": "CrwM-EQk2A8kb_PMCW63kA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2022-07-16 11:47:39.0",
+          "gps": {
+            "latitude": 33.4574782,
+            "longitude": 126.5655052
+          },
+          "distance_to_facade_m": 35.608,
+          "distance_to_centroid_m": 44.789,
+          "viewing_angle": {
+            "heading_deg": 251.04,
+            "bearing_to_target_centroid_deg": 173.092,
+            "relative_target_angle_deg": 282.052,
+            "building_angular_span_deg": 113.37
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.63,
+            "orientation_score": 96.95,
+            "corner_score": null,
+            "selected_visibility_score": 96.95,
+            "estimated_visible_percent": 99.94,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1803.88,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655052,33.4574782,17,0,0,0,dh&panoid=CrwM-EQk2A8kb_PMCW63kA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/06_CrwM-EQk2A8kb_PMCW63kA_front_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 241950
+          }
+        },
+        {
+          "rank": 7,
+          "panorama_id": "ttNKI0YWPrD4Tylz4KUDBA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2020-06-05 15:52:51.0",
+          "gps": {
+            "latitude": 33.4573672,
+            "longitude": 126.5655295
+          },
+          "distance_to_facade_m": 23.25,
+          "distance_to_centroid_m": 32.643,
+          "viewing_angle": {
+            "heading_deg": 174.76,
+            "bearing_to_target_centroid_deg": 174.434,
+            "relative_target_angle_deg": 359.674,
+            "building_angular_span_deg": 133.4
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.27,
+            "orientation_score": 96.64,
+            "corner_score": null,
+            "selected_visibility_score": 96.64,
+            "estimated_visible_percent": 99.31,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1792.61,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655295,33.4573672,17,0,0,0,dh&panoid=ttNKI0YWPrD4Tylz4KUDBA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/07_ttNKI0YWPrD4Tylz4KUDBA_front_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 193446
+          }
+        },
+        {
+          "rank": 8,
+          "panorama_id": "2xndVyvLVSSKHeamBG-SIA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2025-04-04 12:15:06.0",
+          "gps": {
+            "latitude": 33.4574455,
+            "longitude": 126.5653801
+          },
+          "distance_to_facade_m": 32.057,
+          "distance_to_centroid_m": 42.335,
+          "viewing_angle": {
+            "heading_deg": 85.02,
+            "bearing_to_target_centroid_deg": 157.363,
+            "relative_target_angle_deg": 72.343,
+            "building_angular_span_deg": 117.51
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.7,
+            "orientation_score": 96.61,
+            "corner_score": null,
+            "selected_visibility_score": 96.61,
+            "estimated_visible_percent": 97.14,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1753.43,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5653801,33.4574455,17,0,0,0,dh&panoid=2xndVyvLVSSKHeamBG-SIA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/08_2xndVyvLVSSKHeamBG-SIA_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 350904
+          }
+        },
+        {
+          "rank": 9,
+          "panorama_id": "XKb1UiqmrWSq0aMB-gpWEA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2020-06-05 15:52:53.0",
+          "gps": {
+            "latitude": 33.457284,
+            "longitude": 126.5655395
+          },
+          "distance_to_facade_m": 13.992,
+          "distance_to_centroid_m": 23.648,
+          "viewing_angle": {
+            "heading_deg": 164.86,
+            "bearing_to_target_centroid_deg": 174.5,
+            "relative_target_angle_deg": 9.64,
+            "building_angular_span_deg": 150.87
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.19,
+            "orientation_score": 96.42,
+            "corner_score": null,
+            "selected_visibility_score": 96.42,
+            "estimated_visible_percent": 97.97,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1768.31,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655395,33.457284,17,0,0,0,dh&panoid=XKb1UiqmrWSq0aMB-gpWEA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/09_XKb1UiqmrWSq0aMB-gpWEA_front_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 187635
+          }
+        },
+        {
+          "rank": 10,
+          "panorama_id": "wuq4uffphAdVJYmwgiZ3AA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2020-06-05 15:53:11.0",
+          "gps": {
+            "latitude": 33.4574736,
+            "longitude": 126.5654891
+          },
+          "distance_to_facade_m": 35.108,
+          "distance_to_centroid_m": 44.251,
+          "viewing_angle": {
+            "heading_deg": 252.48,
+            "bearing_to_target_centroid_deg": 171.097,
+            "relative_target_angle_deg": 278.617,
+            "building_angular_span_deg": 114.14
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.89,
+            "orientation_score": 96.34,
+            "corner_score": null,
+            "selected_visibility_score": 96.34,
+            "estimated_visible_percent": 100.0,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1804.97,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654891,33.4574736,17,0,0,0,dh&panoid=wuq4uffphAdVJYmwgiZ3AA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/10_wuq4uffphAdVJYmwgiZ3AA_front_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 172770
+          }
+        },
+        {
+          "rank": 11,
+          "panorama_id": "dGGX-IWfsUon3mmMrHPaGQ",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2022-07-16 11:47:41.0",
+          "gps": {
+            "latitude": 33.4574562,
+            "longitude": 126.5654048
+          },
+          "distance_to_facade_m": 33.23,
+          "distance_to_centroid_m": 43.02,
+          "viewing_angle": {
+            "heading_deg": 261.51,
+            "bearing_to_target_centroid_deg": 160.684,
+            "relative_target_angle_deg": 259.174,
+            "building_angular_span_deg": 116.22
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.02,
+            "orientation_score": 96.21,
+            "corner_score": null,
+            "selected_visibility_score": 96.21,
+            "estimated_visible_percent": 98.36,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1775.42,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654048,33.4574562,17,0,0,0,dh&panoid=dGGX-IWfsUon3mmMrHPaGQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/11_dGGX-IWfsUon3mmMrHPaGQ_front_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 323126
+          }
+        },
+        {
+          "rank": 12,
+          "panorama_id": "6sU8RmHyyQ7bVyRRkbWXuQ",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2019-03-26 10:54:24.0",
+          "gps": {
+            "latitude": 33.4574632,
+            "longitude": 126.5654867
+          },
+          "distance_to_facade_m": 33.953,
+          "distance_to_centroid_m": 43.094,
+          "viewing_angle": {
+            "heading_deg": 76.99,
+            "bearing_to_target_centroid_deg": 170.569,
+            "relative_target_angle_deg": 93.579,
+            "building_angular_span_deg": 115.88
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.56,
+            "orientation_score": 96.08,
+            "corner_score": null,
+            "selected_visibility_score": 96.08,
+            "estimated_visible_percent": 100.0,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1804.96,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654867,33.4574632,17,0,0,0,dh&panoid=6sU8RmHyyQ7bVyRRkbWXuQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/12_6sU8RmHyyQ7bVyRRkbWXuQ_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 195152
+          }
+        },
+        {
+          "rank": 13,
+          "panorama_id": "vT0EQjuusUAjd3R6xBbnZw",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2025-04-04 12:20:05.0",
+          "gps": {
+            "latitude": 33.457238,
+            "longitude": 126.5655647
+          },
+          "distance_to_facade_m": 8.86,
+          "distance_to_centroid_m": 19.392,
+          "viewing_angle": {
+            "heading_deg": 110.77,
+            "bearing_to_target_centroid_deg": 180.475,
+            "relative_target_angle_deg": 69.705,
+            "building_angular_span_deg": 161.14
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.16,
+            "orientation_score": 95.7,
+            "corner_score": null,
+            "selected_visibility_score": 95.7,
+            "estimated_visible_percent": 93.1,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1680.36,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655647,33.457238,17,0,0,0,dh&panoid=vT0EQjuusUAjd3R6xBbnZw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/13_vT0EQjuusUAjd3R6xBbnZw_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 186111
+          }
+        },
+        {
+          "rank": 14,
+          "panorama_id": "zs3Knr1_nuyI9SmXHytDuw",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2020-06-05 15:53:12.0",
+          "gps": {
+            "latitude": 33.4574602,
+            "longitude": 126.5654113
+          },
+          "distance_to_facade_m": 33.67,
+          "distance_to_centroid_m": 43.354,
+          "viewing_angle": {
+            "heading_deg": 263.53,
+            "bearing_to_target_centroid_deg": 161.604,
+            "relative_target_angle_deg": 258.074,
+            "building_angular_span_deg": 115.66
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.32,
+            "orientation_score": 95.67,
+            "corner_score": null,
+            "selected_visibility_score": 95.67,
+            "estimated_visible_percent": 98.63,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1780.25,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654113,33.4574602,17,0,0,0,dh&panoid=zs3Knr1_nuyI9SmXHytDuw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/14_zs3Knr1_nuyI9SmXHytDuw_front_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 358000
+          }
+        },
+        {
+          "rank": 15,
+          "panorama_id": "PKo2DDNtuPwFV9BAfvFlug",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2017-01-01 12:26:40.0",
+          "gps": {
+            "latitude": 33.4574517,
+            "longitude": 126.5654621
+          },
+          "distance_to_facade_m": 32.691,
+          "distance_to_centroid_m": 41.886,
+          "viewing_angle": {
+            "heading_deg": 78.31,
+            "bearing_to_target_centroid_deg": 167.246,
+            "relative_target_angle_deg": 88.936,
+            "building_angular_span_deg": 117.74
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.76,
+            "orientation_score": 95.39,
+            "corner_score": null,
+            "selected_visibility_score": 95.39,
+            "estimated_visible_percent": 99.83,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1801.92,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654621,33.4574517,17,0,0,0,dh&panoid=PKo2DDNtuPwFV9BAfvFlug",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/15_PKo2DDNtuPwFV9BAfvFlug_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 169251
+          }
+        },
+        {
+          "rank": 16,
+          "panorama_id": "wkuMSBIma03Rv0GM-dbbAg",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2019-03-26 10:54:22.0",
+          "gps": {
+            "latitude": 33.4574525,
+            "longitude": 126.5653789
+          },
+          "distance_to_facade_m": 32.836,
+          "distance_to_centroid_m": 43.118,
+          "viewing_angle": {
+            "heading_deg": 86.33,
+            "bearing_to_target_centroid_deg": 157.614,
+            "relative_target_angle_deg": 71.284,
+            "building_angular_span_deg": 116.27
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.28,
+            "orientation_score": 94.59,
+            "corner_score": null,
+            "selected_visibility_score": 94.59,
+            "estimated_visible_percent": 97.19,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1754.18,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5653789,33.4574525,17,0,0,0,dh&panoid=wkuMSBIma03Rv0GM-dbbAg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/16_wkuMSBIma03Rv0GM-dbbAg_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 334205
+          }
+        },
+        {
+          "rank": 17,
+          "panorama_id": "Lp_A511iHf8DHi1xwgsk2Q",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2025-04-04 12:15:09.0",
+          "gps": {
+            "latitude": 33.4574934,
+            "longitude": 126.5655788
+          },
+          "distance_to_facade_m": 37.249,
+          "distance_to_centroid_m": 47.204,
+          "viewing_angle": {
+            "heading_deg": 64.43,
+            "bearing_to_target_centroid_deg": 181.809,
+            "relative_target_angle_deg": 117.379,
+            "building_angular_span_deg": 110.13
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.75,
+            "orientation_score": 94.43,
+            "corner_score": null,
+            "selected_visibility_score": 94.43,
+            "estimated_visible_percent": 93.72,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1691.66,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655788,33.4574934,17,0,0,0,dh&panoid=Lp_A511iHf8DHi1xwgsk2Q",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/17_Lp_A511iHf8DHi1xwgsk2Q_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 181732
+          }
+        },
+        {
+          "rank": 18,
+          "panorama_id": "UsWZqe_-_OmK6oHHwUpqQA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2014-06-10 14:27:45.0",
+          "gps": {
+            "latitude": 33.4574933,
+            "longitude": 126.5654553
+          },
+          "distance_to_facade_m": 37.321,
+          "distance_to_centroid_m": 46.542,
+          "viewing_angle": {
+            "heading_deg": -111.76,
+            "bearing_to_target_centroid_deg": 167.74,
+            "relative_target_angle_deg": 279.5,
+            "building_angular_span_deg": 110.8
+          },
+          "visibility_score": {
+            "overall_evidence_score": 93.26,
+            "orientation_score": 94.1,
+            "corner_score": null,
+            "selected_visibility_score": 94.1,
+            "estimated_visible_percent": 99.78,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1801.05,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654553,33.4574933,17,0,0,0,dh&panoid=UsWZqe_-_OmK6oHHwUpqQA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/18_UsWZqe_-_OmK6oHHwUpqQA_front_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 177963
+          }
+        },
+        {
+          "rank": 19,
+          "panorama_id": "W3KCXPcyGVQWsygwwW2xwg",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2013-04-10 14:16:27.0",
+          "gps": {
+            "latitude": 33.4574773,
+            "longitude": 126.5654134
+          },
+          "distance_to_facade_m": 35.57,
+          "distance_to_centroid_m": 45.2,
+          "viewing_angle": {
+            "heading_deg": 83.4,
+            "bearing_to_target_centroid_deg": 162.574,
+            "relative_target_angle_deg": 79.174,
+            "building_angular_span_deg": 112.85
+          },
+          "visibility_score": {
+            "overall_evidence_score": 92.49,
+            "orientation_score": 93.33,
+            "corner_score": null,
+            "selected_visibility_score": 93.33,
+            "estimated_visible_percent": 98.81,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1783.47,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654134,33.4574773,17,0,0,0,dh&panoid=W3KCXPcyGVQWsygwwW2xwg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/19_W3KCXPcyGVQWsygwwW2xwg_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 286670
+          }
+        },
+        {
+          "rank": 20,
+          "panorama_id": "m4o7TSM2Yx_RUjOqnQWMGA",
+          "provider": "naver",
+          "facade_orientation": "front",
+          "source_facade_label": "front",
+          "capture_date": "2017-01-01 12:26:38.0",
+          "gps": {
+            "latitude": 33.4574438,
+            "longitude": 126.5653498
+          },
+          "distance_to_facade_m": 31.888,
+          "distance_to_centroid_m": 42.908,
+          "viewing_angle": {
+            "heading_deg": 87.9,
+            "bearing_to_target_centroid_deg": 153.972,
+            "relative_target_angle_deg": 66.072,
+            "building_angular_span_deg": 116.93
+          },
+          "visibility_score": {
+            "overall_evidence_score": 92.68,
+            "orientation_score": 93.0,
+            "corner_score": null,
+            "selected_visibility_score": 93.0,
+            "estimated_visible_percent": 95.41,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1722.05,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5653498,33.4574438,17,0,0,0,dh&panoid=m4o7TSM2Yx_RUjOqnQWMGA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/20_m4o7TSM2Yx_RUjOqnQWMGA_front_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 295402
+          }
+        }
+      ]
+    },
+    "rear": {
+      "facade_orientation": "rear",
+      "source_ranking_file": "data/processed/target_engineering_building_1/engineering_building_1_best_side_views.json",
+      "source_ranking_key": "best_rear_views",
+      "selected_top_panorama_count": 20,
+      "exported_actual_crop_count": 20,
+      "contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_rear_contact_sheet.png",
+      "selected_panoramas": [
+        {
+          "rank": 1,
+          "panorama_id": "LkUXLzlHRdt4GUdDy-lbUg",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2025-04-04 12:19:28.0",
+          "gps": {
+            "latitude": 33.4568153,
+            "longitude": 126.56545
+          },
+          "distance_to_facade_m": 20.093,
+          "distance_to_centroid_m": 29.167,
+          "viewing_angle": {
+            "heading_deg": 291.24,
+            "bearing_to_target_centroid_deg": 19.669,
+            "relative_target_angle_deg": 88.429,
+            "building_angular_span_deg": 141.9
+          },
+          "visibility_score": {
+            "overall_evidence_score": 98.43,
+            "orientation_score": 98.45,
+            "corner_score": null,
+            "selected_visibility_score": 98.45,
+            "estimated_visible_percent": 99.25,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1791.48,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.56545,33.4568153,17,0,0,0,dh&panoid=LkUXLzlHRdt4GUdDy-lbUg",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/01_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/06_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 167847
+          }
+        },
+        {
+          "rank": 2,
+          "panorama_id": "BqniVTHOxnrhfXubSLpWYw",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2025-04-04 12:19:26.0",
+          "gps": {
+            "latitude": 33.4568038,
+            "longitude": 126.5655467
+          },
+          "distance_to_facade_m": 21.451,
+          "distance_to_centroid_m": 30.708,
+          "viewing_angle": {
+            "heading_deg": 278.62,
+            "bearing_to_target_centroid_deg": 2.847,
+            "relative_target_angle_deg": 84.227,
+            "building_angular_span_deg": 139.42
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.96,
+            "orientation_score": 97.93,
+            "corner_score": null,
+            "selected_visibility_score": 97.93,
+            "estimated_visible_percent": 98.44,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1776.74,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655467,33.4568038,17,0,0,0,dh&panoid=BqniVTHOxnrhfXubSLpWYw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/02_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/07_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 179386
+          }
+        },
+        {
+          "rank": 3,
+          "panorama_id": "ulzlhPD7YHWrqTP701_a3A",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2022-07-16 11:51:20.0",
+          "gps": {
+            "latitude": 33.4568845,
+            "longitude": 126.5654618
+          },
+          "distance_to_facade_m": 12.408,
+          "distance_to_centroid_m": 21.397,
+          "viewing_angle": {
+            "heading_deg": 100.91,
+            "bearing_to_target_centroid_deg": 23.455,
+            "relative_target_angle_deg": 282.545,
+            "building_angular_span_deg": 155.97
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.73,
+            "orientation_score": 97.93,
+            "corner_score": null,
+            "selected_visibility_score": 97.93,
+            "estimated_visible_percent": 99.33,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1792.95,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654618,33.4568845,17,0,0,0,dh&panoid=ulzlhPD7YHWrqTP701_a3A",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/03_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/08_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 320520
+          }
+        },
+        {
+          "rank": 4,
+          "panorama_id": "ianVIBLgE5RJ45UgQ6ckMQ",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2025-04-04 12:19:18.0",
+          "gps": {
+            "latitude": 33.4566702,
+            "longitude": 126.5655253
+          },
+          "distance_to_facade_m": 36.289,
+          "distance_to_centroid_m": 45.213,
+          "viewing_angle": {
+            "heading_deg": 75.46,
+            "bearing_to_target_centroid_deg": 4.41,
+            "relative_target_angle_deg": 288.95,
+            "building_angular_span_deg": 116.21
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.68,
+            "orientation_score": 97.78,
+            "corner_score": null,
+            "selected_visibility_score": 97.78,
+            "estimated_visible_percent": 99.71,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1799.79,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655253,33.4566702,17,0,0,0,dh&panoid=ianVIBLgE5RJ45UgQ6ckMQ",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/04_ianVIBLgE5RJ45UgQ6ckMQ_rear_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/09_ianVIBLgE5RJ45UgQ6ckMQ_rear_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 179557
+          }
+        },
+        {
+          "rank": 5,
+          "panorama_id": "U6J1IHRtDVDMKsS7TL5qwg",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2025-04-04 12:19:16.0",
+          "gps": {
+            "latitude": 33.4566614,
+            "longitude": 126.5654067
+          },
+          "distance_to_facade_m": 37.169,
+          "distance_to_centroid_m": 46.681,
+          "viewing_angle": {
+            "heading_deg": 86.17,
+            "bearing_to_target_centroid_deg": 17.342,
+            "relative_target_angle_deg": 291.172,
+            "building_angular_span_deg": 114.36
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.13,
+            "orientation_score": 97.16,
+            "corner_score": null,
+            "selected_visibility_score": 97.16,
+            "estimated_visible_percent": 98.67,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1781.04,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654067,33.4566614,17,0,0,0,dh&panoid=U6J1IHRtDVDMKsS7TL5qwg",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/05_U6J1IHRtDVDMKsS7TL5qwg_rear_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/10_U6J1IHRtDVDMKsS7TL5qwg_rear_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 186117
+          }
+        },
+        {
+          "rank": 6,
+          "panorama_id": "UGHAwtvMv29LTy4jZZfDXA",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2019-03-26 10:58:17.0",
+          "gps": {
+            "latitude": 33.4568743,
+            "longitude": 126.5654704
+          },
+          "distance_to_facade_m": 13.549,
+          "distance_to_centroid_m": 22.451,
+          "viewing_angle": {
+            "heading_deg": 96.63,
+            "bearing_to_target_centroid_deg": 20.671,
+            "relative_target_angle_deg": 284.041,
+            "building_angular_span_deg": 153.86
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.65,
+            "orientation_score": 97.08,
+            "corner_score": null,
+            "selected_visibility_score": 97.08,
+            "estimated_visible_percent": 99.72,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1799.99,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654704,33.4568743,17,0,0,0,dh&panoid=UGHAwtvMv29LTy4jZZfDXA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/06_UGHAwtvMv29LTy4jZZfDXA_rear_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 204076
+          }
+        },
+        {
+          "rank": 7,
+          "panorama_id": "S1ZwVfSIzzw-C7auFWlvow",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2022-07-16 11:51:29.0",
+          "gps": {
+            "latitude": 33.4566837,
+            "longitude": 126.5654833
+          },
+          "distance_to_facade_m": 34.753,
+          "distance_to_centroid_m": 43.585,
+          "viewing_angle": {
+            "heading_deg": 261.9,
+            "bearing_to_target_centroid_deg": 9.555,
+            "relative_target_angle_deg": 107.655,
+            "building_angular_span_deg": 118.49
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.71,
+            "orientation_score": 97.03,
+            "corner_score": null,
+            "selected_visibility_score": 97.03,
+            "estimated_visible_percent": 99.99,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1804.87,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654833,33.4566837,17,0,0,0,dh&panoid=S1ZwVfSIzzw-C7auFWlvow",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/07_S1ZwVfSIzzw-C7auFWlvow_rear_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 199771
+          }
+        },
+        {
+          "rank": 8,
+          "panorama_id": "lQB-1hBlSlfjqZ_x_cqCZw",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2020-06-08 11:53:25.0",
+          "gps": {
+            "latitude": 33.4566695,
+            "longitude": 126.5654862
+          },
+          "distance_to_facade_m": 36.334,
+          "distance_to_centroid_m": 45.162,
+          "viewing_angle": {
+            "heading_deg": 80.84,
+            "bearing_to_target_centroid_deg": 8.9,
+            "relative_target_angle_deg": 288.06,
+            "building_angular_span_deg": 116.23
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.82,
+            "orientation_score": 96.27,
+            "corner_score": null,
+            "selected_visibility_score": 96.27,
+            "estimated_visible_percent": 100.0,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1804.96,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654862,33.4566695,17,0,0,0,dh&panoid=lQB-1hBlSlfjqZ_x_cqCZw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/08_lQB-1hBlSlfjqZ_x_cqCZw_rear_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 177499
+          }
+        },
+        {
+          "rank": 9,
+          "panorama_id": "agVCyeu_X-qUfLePb6RfzQ",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2020-06-08 11:50:22.0",
+          "gps": {
+            "latitude": 33.4567861,
+            "longitude": 126.5654271
+          },
+          "distance_to_facade_m": 23.32,
+          "distance_to_centroid_m": 32.694,
+          "viewing_angle": {
+            "heading_deg": 9.92,
+            "bearing_to_target_centroid_deg": 21.157,
+            "relative_target_angle_deg": 11.237,
+            "building_angular_span_deg": 136.11
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.87,
+            "orientation_score": 96.18,
+            "corner_score": null,
+            "selected_visibility_score": 96.18,
+            "estimated_visible_percent": 98.48,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1777.48,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654271,33.4567861,17,0,0,0,dh&panoid=agVCyeu_X-qUfLePb6RfzQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/09_agVCyeu_X-qUfLePb6RfzQ_rear_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 201342
+          }
+        },
+        {
+          "rank": 10,
+          "panorama_id": "B4lB8acBUn3QOiCBO1CqJg",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2019-03-26 11:07:58.0",
+          "gps": {
+            "latitude": 33.4566921,
+            "longitude": 126.565523
+          },
+          "distance_to_facade_m": 33.852,
+          "distance_to_centroid_m": 42.769,
+          "viewing_angle": {
+            "heading_deg": 247.27,
+            "bearing_to_target_centroid_deg": 4.941,
+            "relative_target_angle_deg": 117.671,
+            "building_angular_span_deg": 119.73
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.43,
+            "orientation_score": 95.93,
+            "corner_score": null,
+            "selected_visibility_score": 95.93,
+            "estimated_visible_percent": 99.72,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1799.88,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.565523,33.4566921,17,0,0,0,dh&panoid=B4lB8acBUn3QOiCBO1CqJg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/10_B4lB8acBUn3QOiCBO1CqJg_rear_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 192556
+          }
+        },
+        {
+          "rank": 11,
+          "panorama_id": "U4kYhG4gDKFaIWi7Mum_3A",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2022-07-16 11:51:31.0",
+          "gps": {
+            "latitude": 33.4566847,
+            "longitude": 126.565388
+          },
+          "distance_to_facade_m": 34.563,
+          "distance_to_centroid_m": 44.457,
+          "viewing_angle": {
+            "heading_deg": 270.16,
+            "bearing_to_target_centroid_deg": 20.316,
+            "relative_target_angle_deg": 110.156,
+            "building_angular_span_deg": 117.73
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.66,
+            "orientation_score": 95.82,
+            "corner_score": null,
+            "selected_visibility_score": 95.82,
+            "estimated_visible_percent": 97.78,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1764.93,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.565388,33.4566847,17,0,0,0,dh&panoid=U4kYhG4gDKFaIWi7Mum_3A",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/11_U4kYhG4gDKFaIWi7Mum_3A_rear_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 238581
+          }
+        },
+        {
+          "rank": 12,
+          "panorama_id": "fDqBSBKsNho6SF5U8kpjcQ",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2022-07-16 11:51:25.0",
+          "gps": {
+            "latitude": 33.4567777,
+            "longitude": 126.5655827
+          },
+          "distance_to_facade_m": 24.383,
+          "distance_to_centroid_m": 34.266,
+          "viewing_angle": {
+            "heading_deg": 175.2,
+            "bearing_to_target_centroid_deg": 356.9,
+            "relative_target_angle_deg": 181.7,
+            "building_angular_span_deg": 133.96
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.74,
+            "orientation_score": 95.79,
+            "corner_score": null,
+            "selected_visibility_score": 95.79,
+            "estimated_visible_percent": 96.68,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1745.13,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655827,33.4567777,17,0,0,0,dh&panoid=fDqBSBKsNho6SF5U8kpjcQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/12_fDqBSBKsNho6SF5U8kpjcQ_rear_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 211274
+          }
+        },
+        {
+          "rank": 13,
+          "panorama_id": "tm7CSmT1ZI0yuYRj58lj5w",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2019-03-26 10:58:19.0",
+          "gps": {
+            "latitude": 33.4568508,
+            "longitude": 126.565557
+          },
+          "distance_to_facade_m": 16.234,
+          "distance_to_centroid_m": 25.799,
+          "viewing_angle": {
+            "heading_deg": 115.57,
+            "bearing_to_target_centroid_deg": 1.28,
+            "relative_target_angle_deg": 245.71,
+            "building_angular_span_deg": 148.64
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.14,
+            "orientation_score": 95.38,
+            "corner_score": null,
+            "selected_visibility_score": 95.38,
+            "estimated_visible_percent": 96.91,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1749.17,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.565557,33.4568508,17,0,0,0,dh&panoid=tm7CSmT1ZI0yuYRj58lj5w",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/13_tm7CSmT1ZI0yuYRj58lj5w_rear_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 234181
+          }
+        },
+        {
+          "rank": 14,
+          "panorama_id": "55O5BwK36rxDDdwaEIvFuA",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2019-03-26 11:08:00.0",
+          "gps": {
+            "latitude": 33.4566775,
+            "longitude": 126.5654136
+          },
+          "distance_to_facade_m": 35.385,
+          "distance_to_centroid_m": 44.812,
+          "viewing_angle": {
+            "heading_deg": 264.17,
+            "bearing_to_target_centroid_deg": 17.247,
+            "relative_target_angle_deg": 113.077,
+            "building_angular_span_deg": 116.99
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.9,
+            "orientation_score": 95.33,
+            "corner_score": null,
+            "selected_visibility_score": 95.33,
+            "estimated_visible_percent": 98.79,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1783.21,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654136,33.4566775,17,0,0,0,dh&panoid=55O5BwK36rxDDdwaEIvFuA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/14_55O5BwK36rxDDdwaEIvFuA_rear_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 195650
+          }
+        },
+        {
+          "rank": 15,
+          "panorama_id": "G870AOcc_4Q-D1zrXxX5fA",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2020-06-08 11:53:24.0",
+          "gps": {
+            "latitude": 33.4566662,
+            "longitude": 126.5653917
+          },
+          "distance_to_facade_m": 36.623,
+          "distance_to_centroid_m": 46.403,
+          "viewing_angle": {
+            "heading_deg": 88.14,
+            "bearing_to_target_centroid_deg": 19.095,
+            "relative_target_angle_deg": 290.955,
+            "building_angular_span_deg": 114.86
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.9,
+            "orientation_score": 95.22,
+            "corner_score": null,
+            "selected_visibility_score": 95.22,
+            "estimated_visible_percent": 98.11,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1770.94,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5653917,33.4566662,17,0,0,0,dh&panoid=G870AOcc_4Q-D1zrXxX5fA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/15_G870AOcc_4Q-D1zrXxX5fA_rear_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 197207
+          }
+        },
+        {
+          "rank": 16,
+          "panorama_id": "mp3yYYQUzcYt1Fx4HeW4wA",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2017-01-01 12:33:11.0",
+          "gps": {
+            "latitude": 33.4566793,
+            "longitude": 126.5655256
+          },
+          "distance_to_facade_m": 35.277,
+          "distance_to_centroid_m": 44.207,
+          "viewing_angle": {
+            "heading_deg": 249.11,
+            "bearing_to_target_centroid_deg": 4.475,
+            "relative_target_angle_deg": 115.365,
+            "building_angular_span_deg": 117.65
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.53,
+            "orientation_score": 95.16,
+            "corner_score": null,
+            "selected_visibility_score": 95.16,
+            "estimated_visible_percent": 99.69,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1799.46,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655256,33.4566793,17,0,0,0,dh&panoid=mp3yYYQUzcYt1Fx4HeW4wA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/16_mp3yYYQUzcYt1Fx4HeW4wA_rear_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 138384
+          }
+        },
+        {
+          "rank": 17,
+          "panorama_id": "iPnvUOj7cW1-QtpSYCYEDw",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2017-01-01 12:33:14.0",
+          "gps": {
+            "latitude": 33.4566766,
+            "longitude": 126.5654105
+          },
+          "distance_to_facade_m": 35.482,
+          "distance_to_centroid_m": 44.956,
+          "viewing_angle": {
+            "heading_deg": 268.88,
+            "bearing_to_target_centroid_deg": 17.546,
+            "relative_target_angle_deg": 108.666,
+            "building_angular_span_deg": 116.81
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.05,
+            "orientation_score": 94.61,
+            "corner_score": null,
+            "selected_visibility_score": 94.61,
+            "estimated_visible_percent": 98.7,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1781.51,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5654105,33.4566766,17,0,0,0,dh&panoid=iPnvUOj7cW1-QtpSYCYEDw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/17_iPnvUOj7cW1-QtpSYCYEDw_rear_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 162879
+          }
+        },
+        {
+          "rank": 18,
+          "panorama_id": "VrjSmX3X2i1Cmat6OlWPtg",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2025-04-04 12:19:15.0",
+          "gps": {
+            "latitude": 33.4566557,
+            "longitude": 126.5652975
+          },
+          "distance_to_facade_m": 37.712,
+          "distance_to_centroid_m": 49.941,
+          "viewing_angle": {
+            "heading_deg": 87.65,
+            "bearing_to_target_centroid_deg": 27.615,
+            "relative_target_angle_deg": 299.965,
+            "building_angular_span_deg": 110.64
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.62,
+            "orientation_score": 94.29,
+            "corner_score": null,
+            "selected_visibility_score": 94.29,
+            "estimated_visible_percent": 93.5,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1687.69,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5652975,33.4566557,17,0,0,0,dh&panoid=VrjSmX3X2i1Cmat6OlWPtg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/18_VrjSmX3X2i1Cmat6OlWPtg_rear_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 281306
+          }
+        },
+        {
+          "rank": 19,
+          "panorama_id": "1MHFL696DJuRcPvvvSVsYA",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2020-06-08 11:53:29.0",
+          "gps": {
+            "latitude": 33.4567782,
+            "longitude": 126.5656047
+          },
+          "distance_to_facade_m": 24.346,
+          "distance_to_centroid_m": 34.79,
+          "viewing_angle": {
+            "heading_deg": 4.06,
+            "bearing_to_target_centroid_deg": 353.429,
+            "relative_target_angle_deg": 349.369,
+            "building_angular_span_deg": 133.62
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.17,
+            "orientation_score": 94.24,
+            "corner_score": null,
+            "selected_visibility_score": 94.24,
+            "estimated_visible_percent": 95.07,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1715.95,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5656047,33.4567782,17,0,0,0,dh&panoid=1MHFL696DJuRcPvvvSVsYA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/19_1MHFL696DJuRcPvvvSVsYA_rear_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 205020
+          }
+        },
+        {
+          "rank": 20,
+          "panorama_id": "beM24jqMnsbScZ1S3LSGww",
+          "provider": "naver",
+          "facade_orientation": "rear",
+          "source_facade_label": "rear",
+          "capture_date": "2013-04-10 14:43:39.0",
+          "gps": {
+            "latitude": 33.4566853,
+            "longitude": 126.5655306
+          },
+          "distance_to_facade_m": 34.614,
+          "distance_to_centroid_m": 43.581,
+          "viewing_angle": {
+            "heading_deg": -111.12,
+            "bearing_to_target_centroid_deg": 3.939,
+            "relative_target_angle_deg": 115.059,
+            "building_angular_span_deg": 118.57
+          },
+          "visibility_score": {
+            "overall_evidence_score": 92.93,
+            "orientation_score": 93.82,
+            "corner_score": null,
+            "selected_visibility_score": 93.82,
+            "estimated_visible_percent": 99.6,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 1797.67,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5655306,33.4566853,17,0,0,0,dh&panoid=beM24jqMnsbScZ1S3LSGww",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/20_beM24jqMnsbScZ1S3LSGww_rear_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 209703
+          }
+        }
+      ]
+    },
+    "left": {
+      "facade_orientation": "left",
+      "source_ranking_file": "data/processed/target_engineering_building_1/engineering_building_1_best_side_views.json",
+      "source_ranking_key": "best_left_views",
+      "selected_top_panorama_count": 20,
+      "exported_actual_crop_count": 20,
+      "contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_left_contact_sheet.png",
+      "selected_panoramas": [
+        {
+          "rank": 1,
+          "panorama_id": "6MQC1UOssZjQETDFBJHZ_Q",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2025-04-04 12:16:40.0",
+          "gps": {
+            "latitude": 33.4570666,
+            "longitude": 126.5647451
+          },
+          "distance_to_facade_m": 10.693,
+          "distance_to_centroid_m": 68.963,
+          "viewing_angle": {
+            "heading_deg": 179.4,
+            "bearing_to_target_centroid_deg": 88.931,
+            "relative_target_angle_deg": 269.531,
+            "building_angular_span_deg": 71.08
+          },
+          "visibility_score": {
+            "overall_evidence_score": 99.35,
+            "orientation_score": 99.39,
+            "corner_score": null,
+            "selected_visibility_score": 99.39,
+            "estimated_visible_percent": 99.99,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 291.67,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647451,33.4570666,17,0,0,0,dh&panoid=6MQC1UOssZjQETDFBJHZ_Q",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/01_6MQC1UOssZjQETDFBJHZ_Q_left_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/11_6MQC1UOssZjQETDFBJHZ_Q_left_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 302646
+          }
+        },
+        {
+          "rank": 2,
+          "panorama_id": "X8S1mLkr6FNhuGYTIAsatA",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2025-04-04 12:16:38.0",
+          "gps": {
+            "latitude": 33.4571572,
+            "longitude": 126.5647443
+          },
+          "distance_to_facade_m": 13.315,
+          "distance_to_centroid_m": 69.623,
+          "viewing_angle": {
+            "heading_deg": 179.86,
+            "bearing_to_target_centroid_deg": 96.502,
+            "relative_target_angle_deg": 276.642,
+            "building_angular_span_deg": 59.95
+          },
+          "visibility_score": {
+            "overall_evidence_score": 98.79,
+            "orientation_score": 98.78,
+            "corner_score": null,
+            "selected_visibility_score": 98.78,
+            "estimated_visible_percent": 99.15,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 289.22,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647443,33.4571572,17,0,0,0,dh&panoid=X8S1mLkr6FNhuGYTIAsatA",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/02_X8S1mLkr6FNhuGYTIAsatA_left_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/12_X8S1mLkr6FNhuGYTIAsatA_left_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 365710
+          }
+        },
+        {
+          "rank": 3,
+          "panorama_id": "X3sL2_W-MDrPwFrHE6X85Q",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2025-04-04 12:16:41.0",
+          "gps": {
+            "latitude": 33.4569809,
+            "longitude": 126.5647484
+          },
+          "distance_to_facade_m": 10.435,
+          "distance_to_centroid_m": 69.453,
+          "viewing_angle": {
+            "heading_deg": 178.37,
+            "bearing_to_target_centroid_deg": 81.76,
+            "relative_target_angle_deg": 263.39,
+            "building_angular_span_deg": 51.73
+          },
+          "visibility_score": {
+            "overall_evidence_score": 98.82,
+            "orientation_score": 98.77,
+            "corner_score": null,
+            "selected_visibility_score": 98.77,
+            "estimated_visible_percent": 98.84,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 288.33,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647484,33.4569809,17,0,0,0,dh&panoid=X3sL2_W-MDrPwFrHE6X85Q",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/03_X3sL2_W-MDrPwFrHE6X85Q_left_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/13_X3sL2_W-MDrPwFrHE6X85Q_left_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 340615
+          }
+        },
+        {
+          "rank": 4,
+          "panorama_id": "TbtmY_kPlF7kK49X92mfgg",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2022-07-16 11:50:30.0",
+          "gps": {
+            "latitude": 33.4570523,
+            "longitude": 126.5647645
+          },
+          "distance_to_facade_m": 8.889,
+          "distance_to_centroid_m": 67.206,
+          "viewing_angle": {
+            "heading_deg": 180.23,
+            "bearing_to_target_centroid_deg": 87.676,
+            "relative_target_angle_deg": 267.446,
+            "building_angular_span_deg": 77.98
+          },
+          "visibility_score": {
+            "overall_evidence_score": 98.23,
+            "orientation_score": 98.46,
+            "corner_score": null,
+            "selected_visibility_score": 98.46,
+            "estimated_visible_percent": 99.93,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 291.48,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647645,33.4570523,17,0,0,0,dh&panoid=TbtmY_kPlF7kK49X92mfgg",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/04_TbtmY_kPlF7kK49X92mfgg_left_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/14_TbtmY_kPlF7kK49X92mfgg_left_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 324012
+          }
+        },
+        {
+          "rank": 5,
+          "panorama_id": "1n5TACo5i7bibwEHxqZ-Lw",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2022-07-16 11:50:29.0",
+          "gps": {
+            "latitude": 33.4571312,
+            "longitude": 126.564764
+          },
+          "distance_to_facade_m": 10.216,
+          "distance_to_centroid_m": 67.486,
+          "viewing_angle": {
+            "heading_deg": 180.23,
+            "bearing_to_target_centroid_deg": 94.448,
+            "relative_target_angle_deg": 274.218,
+            "building_angular_span_deg": 71.12
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.99,
+            "orientation_score": 98.19,
+            "corner_score": null,
+            "selected_visibility_score": 98.19,
+            "estimated_visible_percent": 99.58,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 290.48,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.564764,33.4571312,17,0,0,0,dh&panoid=1n5TACo5i7bibwEHxqZ-Lw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/05_1n5TACo5i7bibwEHxqZ-Lw_left_l_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/15_1n5TACo5i7bibwEHxqZ-Lw_left_l_M.jpg",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 383247
+          }
+        },
+        {
+          "rank": 6,
+          "panorama_id": "8BM-zuiSiPXSaHTSusZArA",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2020-06-08 11:51:24.0",
+          "gps": {
+            "latitude": 33.4570723,
+            "longitude": 126.5647553
+          },
+          "distance_to_facade_m": 9.748,
+          "distance_to_centroid_m": 68.011,
+          "viewing_angle": {
+            "heading_deg": 180.94,
+            "bearing_to_target_centroid_deg": 89.402,
+            "relative_target_angle_deg": 268.462,
+            "building_angular_span_deg": 75.72
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.42,
+            "orientation_score": 97.78,
+            "corner_score": null,
+            "selected_visibility_score": 97.78,
+            "estimated_visible_percent": 100.0,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 291.7,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647553,33.4570723,17,0,0,0,dh&panoid=8BM-zuiSiPXSaHTSusZArA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/06_8BM-zuiSiPXSaHTSusZArA_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 259628
+          }
+        },
+        {
+          "rank": 7,
+          "panorama_id": "3Thpywij5vqoZrpzVOl5bQ",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2022-07-16 11:50:32.0",
+          "gps": {
+            "latitude": 33.4569734,
+            "longitude": 126.564765
+          },
+          "distance_to_facade_m": 9.056,
+          "distance_to_centroid_m": 68.066,
+          "viewing_angle": {
+            "heading_deg": 180.23,
+            "bearing_to_target_centroid_deg": 80.961,
+            "relative_target_angle_deg": 260.731,
+            "building_angular_span_deg": 55.47
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.58,
+            "orientation_score": 97.72,
+            "corner_score": null,
+            "selected_visibility_score": 97.72,
+            "estimated_visible_percent": 98.6,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 287.6,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.564765,33.4569734,17,0,0,0,dh&panoid=3Thpywij5vqoZrpzVOl5bQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/07_3Thpywij5vqoZrpzVOl5bQ_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 339201
+          }
+        },
+        {
+          "rank": 8,
+          "panorama_id": "mvnMxmna3ZvA4QBYs2N1Bw",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2019-03-26 10:56:48.0",
+          "gps": {
+            "latitude": 33.4570349,
+            "longitude": 126.5647648
+          },
+          "distance_to_facade_m": 8.857,
+          "distance_to_centroid_m": 67.281,
+          "viewing_angle": {
+            "heading_deg": 178.49,
+            "bearing_to_target_centroid_deg": 86.183,
+            "relative_target_angle_deg": 267.693,
+            "building_angular_span_deg": 73.84
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.96,
+            "orientation_score": 97.37,
+            "corner_score": null,
+            "selected_visibility_score": 97.37,
+            "estimated_visible_percent": 99.77,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 291.04,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647648,33.4570349,17,0,0,0,dh&panoid=mvnMxmna3ZvA4QBYs2N1Bw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/08_mvnMxmna3ZvA4QBYs2N1Bw_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 228570
+          }
+        },
+        {
+          "rank": 9,
+          "panorama_id": "J9SB-0qwk8gNZoVARn33-g",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2020-06-08 11:51:26.0",
+          "gps": {
+            "latitude": 33.4569898,
+            "longitude": 126.5647532
+          },
+          "distance_to_facade_m": 9.923,
+          "distance_to_centroid_m": 68.869,
+          "viewing_angle": {
+            "heading_deg": 180.46,
+            "bearing_to_target_centroid_deg": 82.452,
+            "relative_target_angle_deg": 261.992,
+            "building_angular_span_deg": 51.57
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.94,
+            "orientation_score": 97.24,
+            "corner_score": null,
+            "selected_visibility_score": 97.24,
+            "estimated_visible_percent": 99.03,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 288.89,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647532,33.4569898,17,0,0,0,dh&panoid=J9SB-0qwk8gNZoVARn33-g",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/09_J9SB-0qwk8gNZoVARn33-g_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 322507
+          }
+        },
+        {
+          "rank": 10,
+          "panorama_id": "794RaBrN7hdK3qBsuDMYEg",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2019-03-26 10:56:45.0",
+          "gps": {
+            "latitude": 33.457126,
+            "longitude": 126.5647595
+          },
+          "distance_to_facade_m": 10.326,
+          "distance_to_centroid_m": 67.851,
+          "viewing_angle": {
+            "heading_deg": 177.77,
+            "bearing_to_target_centroid_deg": 93.981,
+            "relative_target_angle_deg": 276.211,
+            "building_angular_span_deg": 71.01
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.82,
+            "orientation_score": 97.23,
+            "corner_score": null,
+            "selected_visibility_score": 97.23,
+            "estimated_visible_percent": 99.66,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 290.71,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647595,33.457126,17,0,0,0,dh&panoid=794RaBrN7hdK3qBsuDMYEg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/10_794RaBrN7hdK3qBsuDMYEg_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 273655
+          }
+        },
+        {
+          "rank": 11,
+          "panorama_id": "7XxyA2aJ4ba7aljfohsXAQ",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2020-06-08 11:51:22.0",
+          "gps": {
+            "latitude": 33.4571603,
+            "longitude": 126.5647547
+          },
+          "distance_to_facade_m": 12.765,
+          "distance_to_centroid_m": 68.713,
+          "viewing_angle": {
+            "heading_deg": 180.16,
+            "bearing_to_target_centroid_deg": 96.845,
+            "relative_target_angle_deg": 276.685,
+            "building_angular_span_deg": 62.51
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.78,
+            "orientation_score": 97.09,
+            "corner_score": null,
+            "selected_visibility_score": 97.09,
+            "estimated_visible_percent": 99.06,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 288.95,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647547,33.4571603,17,0,0,0,dh&panoid=7XxyA2aJ4ba7aljfohsXAQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/11_7XxyA2aJ4ba7aljfohsXAQ_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 336148
+          }
+        },
+        {
+          "rank": 12,
+          "panorama_id": "UqP8lOaeMLYVHe8wv91n8w",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2025-04-04 12:16:37.0",
+          "gps": {
+            "latitude": 33.4572432,
+            "longitude": 126.5647427
+          },
+          "distance_to_facade_m": 18.13,
+          "distance_to_centroid_m": 71.644,
+          "viewing_angle": {
+            "heading_deg": 180.19,
+            "bearing_to_target_centroid_deg": 103.463,
+            "relative_target_angle_deg": 283.273,
+            "building_angular_span_deg": 64.51
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.26,
+            "orientation_score": 97.08,
+            "corner_score": null,
+            "selected_visibility_score": 97.08,
+            "estimated_visible_percent": 96.56,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 281.67,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647427,33.4572432,17,0,0,0,dh&panoid=UqP8lOaeMLYVHe8wv91n8w",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/12_UqP8lOaeMLYVHe8wv91n8w_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 358661
+          }
+        },
+        {
+          "rank": 13,
+          "panorama_id": "6Cwahfi744wVO5ssTNpuog",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2025-04-04 12:16:42.0",
+          "gps": {
+            "latitude": 33.4568968,
+            "longitude": 126.5647527
+          },
+          "distance_to_facade_m": 14.509,
+          "distance_to_centroid_m": 71.089,
+          "viewing_angle": {
+            "heading_deg": 178.64,
+            "bearing_to_target_centroid_deg": 74.892,
+            "relative_target_angle_deg": 256.252,
+            "building_angular_span_deg": 59.47
+          },
+          "visibility_score": {
+            "overall_evidence_score": 97.21,
+            "orientation_score": 96.98,
+            "corner_score": null,
+            "selected_visibility_score": 96.98,
+            "estimated_visible_percent": 96.01,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 280.06,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647527,33.4568968,17,0,0,0,dh&panoid=6Cwahfi744wVO5ssTNpuog",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/13_6Cwahfi744wVO5ssTNpuog_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 250915
+          }
+        },
+        {
+          "rank": 14,
+          "panorama_id": "oyDJJnP3O7ceter461xP6A",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2022-07-16 11:50:27.0",
+          "gps": {
+            "latitude": 33.4572101,
+            "longitude": 126.5647636
+          },
+          "distance_to_facade_m": 14.64,
+          "distance_to_centroid_m": 68.882,
+          "viewing_angle": {
+            "heading_deg": 180.23,
+            "bearing_to_target_centroid_deg": 101.091,
+            "relative_target_angle_deg": 280.861,
+            "building_angular_span_deg": 67.22
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.78,
+            "orientation_score": 96.86,
+            "corner_score": null,
+            "selected_visibility_score": 96.86,
+            "estimated_visible_percent": 97.62,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 284.75,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647636,33.4572101,17,0,0,0,dh&panoid=oyDJJnP3O7ceter461xP6A",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/14_oyDJJnP3O7ceter461xP6A_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 398385
+          }
+        },
+        {
+          "rank": 15,
+          "panorama_id": "HWSEJmpJVZOJ3Ppv3aUy7Q",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2017-01-01 12:32:20.0",
+          "gps": {
+            "latitude": 33.457096,
+            "longitude": 126.5647505
+          },
+          "distance_to_facade_m": 10.248,
+          "distance_to_centroid_m": 68.492,
+          "viewing_angle": {
+            "heading_deg": 178.89,
+            "bearing_to_target_centroid_deg": 91.408,
+            "relative_target_angle_deg": 272.518,
+            "building_angular_span_deg": 72.91
+          },
+          "visibility_score": {
+            "overall_evidence_score": 96.16,
+            "orientation_score": 96.72,
+            "corner_score": null,
+            "selected_visibility_score": 96.72,
+            "estimated_visible_percent": 99.95,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 291.54,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647505,33.457096,17,0,0,0,dh&panoid=HWSEJmpJVZOJ3Ppv3aUy7Q",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/15_HWSEJmpJVZOJ3Ppv3aUy7Q_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 265584
+          }
+        },
+        {
+          "rank": 16,
+          "panorama_id": "Fdp1vWo-WUXXEo298NvNOg",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2017-01-01 12:32:22.0",
+          "gps": {
+            "latitude": 33.4569998,
+            "longitude": 126.5647537
+          },
+          "distance_to_facade_m": 9.877,
+          "distance_to_centroid_m": 68.678,
+          "viewing_angle": {
+            "heading_deg": 178.89,
+            "bearing_to_target_centroid_deg": 83.283,
+            "relative_target_angle_deg": 264.393,
+            "building_angular_span_deg": 55.74
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.84,
+            "orientation_score": 96.36,
+            "corner_score": null,
+            "selected_visibility_score": 96.36,
+            "estimated_visible_percent": 99.24,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 289.49,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647537,33.4569998,17,0,0,0,dh&panoid=Fdp1vWo-WUXXEo298NvNOg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/16_Fdp1vWo-WUXXEo298NvNOg_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 319969
+          }
+        },
+        {
+          "rank": 17,
+          "panorama_id": "iDfH1-hfTTsxRQhSVNPttQ",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2019-03-26 10:56:50.0",
+          "gps": {
+            "latitude": 33.4569408,
+            "longitude": 126.5647673
+          },
+          "distance_to_facade_m": 10.301,
+          "distance_to_centroid_m": 68.556,
+          "viewing_angle": {
+            "heading_deg": 179.73,
+            "bearing_to_target_centroid_deg": 78.214,
+            "relative_target_angle_deg": 258.484,
+            "building_angular_span_deg": 58.93
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.82,
+            "orientation_score": 96.09,
+            "corner_score": null,
+            "selected_visibility_score": 96.09,
+            "estimated_visible_percent": 97.58,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 284.64,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647673,33.4569408,17,0,0,0,dh&panoid=iDfH1-hfTTsxRQhSVNPttQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/17_iDfH1-hfTTsxRQhSVNPttQ_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 311044
+          }
+        },
+        {
+          "rank": 18,
+          "panorama_id": "4Bb2IzPp0t5R8NPhN5Tcxg",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2022-07-16 11:50:34.0",
+          "gps": {
+            "latitude": 33.4568946,
+            "longitude": 126.5647654
+          },
+          "distance_to_facade_m": 13.915,
+          "distance_to_centroid_m": 70.029,
+          "viewing_angle": {
+            "heading_deg": 180.23,
+            "bearing_to_target_centroid_deg": 74.487,
+            "relative_target_angle_deg": 254.257,
+            "building_angular_span_deg": 62.21
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.94,
+            "orientation_score": 95.89,
+            "corner_score": null,
+            "selected_visibility_score": 95.89,
+            "estimated_visible_percent": 95.78,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 279.39,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647654,33.4568946,17,0,0,0,dh&panoid=4Bb2IzPp0t5R8NPhN5Tcxg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/18_4Bb2IzPp0t5R8NPhN5Tcxg_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 280388
+          }
+        },
+        {
+          "rank": 19,
+          "panorama_id": "6WrRw8Q3Lhmy-l6qtfvcTg",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2019-03-26 10:56:42.0",
+          "gps": {
+            "latitude": 33.4572147,
+            "longitude": 126.5647545
+          },
+          "distance_to_facade_m": 15.621,
+          "distance_to_centroid_m": 69.818,
+          "viewing_angle": {
+            "heading_deg": 179.4,
+            "bearing_to_target_centroid_deg": 101.345,
+            "relative_target_angle_deg": 281.945,
+            "building_angular_span_deg": 65.67
+          },
+          "visibility_score": {
+            "overall_evidence_score": 95.47,
+            "orientation_score": 95.75,
+            "corner_score": null,
+            "selected_visibility_score": 95.75,
+            "estimated_visible_percent": 97.52,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 284.46,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647545,33.4572147,17,0,0,0,dh&panoid=6WrRw8Q3Lhmy-l6qtfvcTg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/19_6WrRw8Q3Lhmy-l6qtfvcTg_left_l_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "l",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 286687
+          }
+        },
+        {
+          "rank": 20,
+          "panorama_id": "AyRZHhuaa0F-Sb5-g9hynQ",
+          "provider": "naver",
+          "facade_orientation": "left",
+          "source_facade_label": "left",
+          "capture_date": "2014-06-10 14:26:41.0",
+          "gps": {
+            "latitude": 33.4570603,
+            "longitude": 126.5647439
+          },
+          "distance_to_facade_m": 10.803,
+          "distance_to_centroid_m": 69.088,
+          "viewing_angle": {
+            "heading_deg": 0.22,
+            "bearing_to_target_centroid_deg": 88.405,
+            "relative_target_angle_deg": 88.185,
+            "building_angular_span_deg": 70.03
+          },
+          "visibility_score": {
+            "overall_evidence_score": 94.94,
+            "orientation_score": 95.71,
+            "corner_score": null,
+            "selected_visibility_score": 95.71,
+            "estimated_visible_percent": 99.97,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 291.61,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5647439,33.4570603,17,0,0,0,dh&panoid=AyRZHhuaa0F-Sb5-g9hynQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/20_AyRZHhuaa0F-Sb5-g9hynQ_left_r_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 263423
+          }
+        }
+      ]
+    },
+    "right": {
+      "facade_orientation": "right",
+      "source_ranking_file": "data/processed/target_engineering_building_1/engineering_building_1_best_side_views.json",
+      "source_ranking_key": "best_right_views",
+      "selected_top_panorama_count": 20,
+      "exported_actual_crop_count": 20,
+      "contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_right_contact_sheet.png",
+      "selected_panoramas": [
+        {
+          "rank": 1,
+          "panorama_id": "jfWbN2_nftztQAeOLhmRVw",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2025-04-04 12:52:02.0",
+          "gps": {
+            "latitude": 33.4567174,
+            "longitude": 126.5659713
+          },
+          "distance_to_facade_m": 31.41,
+          "distance_to_centroid_m": 59.95,
+          "viewing_angle": {
+            "heading_deg": 314.9,
+            "bearing_to_target_centroid_deg": 316.744,
+            "relative_target_angle_deg": 1.844,
+            "building_angular_span_deg": 97.07
+          },
+          "visibility_score": {
+            "overall_evidence_score": 85.99,
+            "orientation_score": 84.32,
+            "corner_score": null,
+            "selected_visibility_score": 84.32,
+            "estimated_visible_percent": 74.73,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 217.99,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5659713,33.4567174,17,0,0,0,dh&panoid=jfWbN2_nftztQAeOLhmRVw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/01_jfWbN2_nftztQAeOLhmRVw_right_f_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/16_jfWbN2_nftztQAeOLhmRVw_right_f_M.jpg",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 163102
+          }
+        },
+        {
+          "rank": 2,
+          "panorama_id": "pvtSNtXEQb3tUEXXK6hFFg",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2025-04-04 12:52:03.0",
+          "gps": {
+            "latitude": 33.4567702,
+            "longitude": 126.5658772
+          },
+          "distance_to_facade_m": 25.461,
+          "distance_to_centroid_m": 49.545,
+          "viewing_angle": {
+            "heading_deg": 294.44,
+            "bearing_to_target_centroid_deg": 319.713,
+            "relative_target_angle_deg": 25.273,
+            "building_angular_span_deg": 116.58
+          },
+          "visibility_score": {
+            "overall_evidence_score": 85.42,
+            "orientation_score": 83.6,
+            "corner_score": null,
+            "selected_visibility_score": 83.6,
+            "estimated_visible_percent": 72.81,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 212.38,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658772,33.4567702,17,0,0,0,dh&panoid=pvtSNtXEQb3tUEXXK6hFFg",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/02_pvtSNtXEQb3tUEXXK6hFFg_right_f_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/17_pvtSNtXEQb3tUEXXK6hFFg_right_f_M.jpg",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 179911
+          }
+        },
+        {
+          "rank": 3,
+          "panorama_id": "hoFdSyxLm9nNTYxnJBWd0w",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2022-07-16 12:42:29.0",
+          "gps": {
+            "latitude": 33.4572353,
+            "longitude": 126.5656858
+          },
+          "distance_to_facade_m": 8.478,
+          "distance_to_centroid_m": 25.507,
+          "viewing_angle": {
+            "heading_deg": 45.59,
+            "bearing_to_target_centroid_deg": 213.275,
+            "relative_target_angle_deg": 167.685,
+            "building_angular_span_deg": 160.09
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.76,
+            "orientation_score": 83.01,
+            "corner_score": null,
+            "selected_visibility_score": 83.01,
+            "estimated_visible_percent": 71.8,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 209.45,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5656858,33.4572353,17,0,0,0,dh&panoid=hoFdSyxLm9nNTYxnJBWd0w",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/03_hoFdSyxLm9nNTYxnJBWd0w_right_b_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/18_hoFdSyxLm9nNTYxnJBWd0w_right_b_M.jpg",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 218434
+          }
+        },
+        {
+          "rank": 4,
+          "panorama_id": "cFS3iJQB67dWHGZj8l32hw",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2020-06-05 15:52:58.0",
+          "gps": {
+            "latitude": 33.4572255,
+            "longitude": 126.5656775
+          },
+          "distance_to_facade_m": 7.394,
+          "distance_to_centroid_m": 24.197,
+          "viewing_angle": {
+            "heading_deg": 83.14,
+            "bearing_to_target_centroid_deg": 213.14,
+            "relative_target_angle_deg": 130.0,
+            "building_angular_span_deg": 162.75
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.36,
+            "orientation_score": 82.8,
+            "corner_score": null,
+            "selected_visibility_score": 82.8,
+            "estimated_visible_percent": 72.51,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 211.51,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5656775,33.4572255,17,0,0,0,dh&panoid=cFS3iJQB67dWHGZj8l32hw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/04_cFS3iJQB67dWHGZj8l32hw_right_r_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/19_cFS3iJQB67dWHGZj8l32hw_right_b_M.jpg",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 176549
+          }
+        },
+        {
+          "rank": 5,
+          "panorama_id": "9RI-oOk1MnvFMZfodZyT0A",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2025-04-04 12:52:00.0",
+          "gps": {
+            "latitude": 33.4566445,
+            "longitude": 126.5660304
+          },
+          "distance_to_facade_m": 39.565,
+          "distance_to_centroid_m": 69.476,
+          "viewing_angle": {
+            "heading_deg": 335.87,
+            "bearing_to_target_centroid_deg": 318.122,
+            "relative_target_angle_deg": 342.252,
+            "building_angular_span_deg": 82.2
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.37,
+            "orientation_score": 82.57,
+            "corner_score": null,
+            "selected_visibility_score": 82.57,
+            "estimated_visible_percent": 72.38,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 211.13,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5660304,33.4566445,17,0,0,0,dh&panoid=9RI-oOk1MnvFMZfodZyT0A",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/05_9RI-oOk1MnvFMZfodZyT0A_right_f_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/20_9RI-oOk1MnvFMZfodZyT0A_right_f_M.jpg",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 237690
+          }
+        },
+        {
+          "rank": 6,
+          "panorama_id": "rveuweU8ibwA3H1G4sH-pQ",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2025-04-04 12:20:07.0",
+          "gps": {
+            "latitude": 33.4572334,
+            "longitude": 126.5656657
+          },
+          "distance_to_facade_m": 8.281,
+          "distance_to_centroid_m": 24.048,
+          "viewing_angle": {
+            "heading_deg": 62.97,
+            "bearing_to_target_centroid_deg": 209.052,
+            "relative_target_angle_deg": 146.082,
+            "building_angular_span_deg": 160.98
+          },
+          "visibility_score": {
+            "overall_evidence_score": 86.51,
+            "orientation_score": 82.16,
+            "corner_score": null,
+            "selected_visibility_score": 82.16,
+            "estimated_visible_percent": 68.41,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 199.54,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5656657,33.4572334,17,0,0,0,dh&panoid=rveuweU8ibwA3H1G4sH-pQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/06_rveuweU8ibwA3H1G4sH-pQ_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 190712
+          }
+        },
+        {
+          "rank": 7,
+          "panorama_id": "irO3Ej5R81ipj-402MBCoQ",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2022-07-16 12:41:39.0",
+          "gps": {
+            "latitude": 33.4567392,
+            "longitude": 126.5659015
+          },
+          "distance_to_facade_m": 28.928,
+          "distance_to_centroid_m": 53.558,
+          "viewing_angle": {
+            "heading_deg": 302.28,
+            "bearing_to_target_centroid_deg": 320.307,
+            "relative_target_angle_deg": 18.027,
+            "building_angular_span_deg": 108.58
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.41,
+            "orientation_score": 81.72,
+            "corner_score": null,
+            "selected_visibility_score": 81.72,
+            "estimated_visible_percent": 71.56,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 208.74,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5659015,33.4567392,17,0,0,0,dh&panoid=irO3Ej5R81ipj-402MBCoQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/07_irO3Ej5R81ipj-402MBCoQ_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 195357
+          }
+        },
+        {
+          "rank": 8,
+          "panorama_id": "uX14u0NTRzvWS1njFTNqjg",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2020-06-08 11:54:06.0",
+          "gps": {
+            "latitude": 33.4567223,
+            "longitude": 126.56594
+          },
+          "distance_to_facade_m": 30.839,
+          "distance_to_centroid_m": 57.438,
+          "viewing_angle": {
+            "heading_deg": 123.89,
+            "bearing_to_target_centroid_deg": 318.63,
+            "relative_target_angle_deg": 194.74,
+            "building_angular_span_deg": 101.6
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.16,
+            "orientation_score": 81.7,
+            "corner_score": null,
+            "selected_visibility_score": 81.7,
+            "estimated_visible_percent": 72.94,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 212.78,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.56594,33.4567223,17,0,0,0,dh&panoid=uX14u0NTRzvWS1njFTNqjg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/08_uX14u0NTRzvWS1njFTNqjg_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 187295
+          }
+        },
+        {
+          "rank": 9,
+          "panorama_id": "16tJK5SnJ7sV9ehZpPaqyg",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2022-07-16 12:41:37.0",
+          "gps": {
+            "latitude": 33.4566872,
+            "longitude": 126.565971
+          },
+          "distance_to_facade_m": 34.768,
+          "distance_to_centroid_m": 62.212,
+          "viewing_angle": {
+            "heading_deg": 324.23,
+            "bearing_to_target_centroid_deg": 319.048,
+            "relative_target_angle_deg": 354.818,
+            "building_angular_span_deg": 93.35
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.26,
+            "orientation_score": 81.61,
+            "corner_score": null,
+            "selected_visibility_score": 81.61,
+            "estimated_visible_percent": 71.97,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 209.94,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.565971,33.4566872,17,0,0,0,dh&panoid=16tJK5SnJ7sV9ehZpPaqyg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/09_16tJK5SnJ7sV9ehZpPaqyg_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 208285
+          }
+        },
+        {
+          "rank": 10,
+          "panorama_id": "b8j8OY6XcvQs1l7HSZXwqw",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2020-06-08 11:54:08.0",
+          "gps": {
+            "latitude": 33.4566625,
+            "longitude": 126.5660195
+          },
+          "distance_to_facade_m": 37.554,
+          "distance_to_centroid_m": 67.367,
+          "viewing_angle": {
+            "heading_deg": 143.96,
+            "bearing_to_target_centroid_deg": 317.589,
+            "relative_target_angle_deg": 173.629,
+            "building_angular_span_deg": 85.05
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.85,
+            "orientation_score": 81.43,
+            "corner_score": null,
+            "selected_visibility_score": 81.43,
+            "estimated_visible_percent": 73.14,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 213.36,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5660195,33.4566625,17,0,0,0,dh&panoid=b8j8OY6XcvQs1l7HSZXwqw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/10_b8j8OY6XcvQs1l7HSZXwqw_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 217278
+          }
+        },
+        {
+          "rank": 11,
+          "panorama_id": "mflMkH5IP1bRsPDbw4j1Fg",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2017-01-01 12:35:16.0",
+          "gps": {
+            "latitude": 33.4566996,
+            "longitude": 126.5659893
+          },
+          "distance_to_facade_m": 33.404,
+          "distance_to_centroid_m": 62.514,
+          "viewing_angle": {
+            "heading_deg": 139.18,
+            "bearing_to_target_centroid_deg": 316.882,
+            "relative_target_angle_deg": 177.702,
+            "building_angular_span_deg": 92.59
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.48,
+            "orientation_score": 81.33,
+            "corner_score": null,
+            "selected_visibility_score": 81.33,
+            "estimated_visible_percent": 74.34,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 216.84,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5659893,33.4566996,17,0,0,0,dh&panoid=mflMkH5IP1bRsPDbw4j1Fg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/11_mflMkH5IP1bRsPDbw4j1Fg_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 199137
+          }
+        },
+        {
+          "rank": 12,
+          "panorama_id": "pqodsQ5-YajAcyDFK-mxFA",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2019-03-26 10:58:29.0",
+          "gps": {
+            "latitude": 33.456712,
+            "longitude": 126.5659455
+          },
+          "distance_to_facade_m": 31.989,
+          "distance_to_centroid_m": 58.596,
+          "viewing_angle": {
+            "heading_deg": 138.99,
+            "bearing_to_target_centroid_deg": 319.026,
+            "relative_target_angle_deg": 180.036,
+            "building_angular_span_deg": 99.5
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.42,
+            "orientation_score": 80.99,
+            "corner_score": null,
+            "selected_visibility_score": 80.99,
+            "estimated_visible_percent": 72.37,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 211.12,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5659455,33.456712,17,0,0,0,dh&panoid=pqodsQ5-YajAcyDFK-mxFA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/12_pqodsQ5-YajAcyDFK-mxFA_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 189148
+          }
+        },
+        {
+          "rank": 13,
+          "panorama_id": "AFSKnq8NS--AQAH9keCt-Q",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2019-03-26 10:58:27.0",
+          "gps": {
+            "latitude": 33.4567674,
+            "longitude": 126.5658673
+          },
+          "distance_to_facade_m": 25.764,
+          "distance_to_centroid_m": 49.097,
+          "viewing_angle": {
+            "heading_deg": 118.39,
+            "bearing_to_target_centroid_deg": 320.869,
+            "relative_target_angle_deg": 202.479,
+            "building_angular_span_deg": 117.06
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.42,
+            "orientation_score": 80.92,
+            "corner_score": null,
+            "selected_visibility_score": 80.92,
+            "estimated_visible_percent": 71.6,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 208.86,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658673,33.4567674,17,0,0,0,dh&panoid=AFSKnq8NS--AQAH9keCt-Q",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/13_AFSKnq8NS--AQAH9keCt-Q_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 192030
+          }
+        },
+        {
+          "rank": 14,
+          "panorama_id": "dIUWFclvwZtX2JEDUAK-9A",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2017-01-01 12:35:14.0",
+          "gps": {
+            "latitude": 33.4567554,
+            "longitude": 126.5658966
+          },
+          "distance_to_facade_m": 27.123,
+          "distance_to_centroid_m": 51.984,
+          "viewing_angle": {
+            "heading_deg": 118.34,
+            "bearing_to_target_centroid_deg": 319.341,
+            "relative_target_angle_deg": 201.001,
+            "building_angular_span_deg": 111.85
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.14,
+            "orientation_score": 80.86,
+            "corner_score": null,
+            "selected_visibility_score": 80.86,
+            "estimated_visible_percent": 72.85,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 212.51,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658966,33.4567554,17,0,0,0,dh&panoid=dIUWFclvwZtX2JEDUAK-9A",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/14_dIUWFclvwZtX2JEDUAK-9A_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 173447
+          }
+        },
+        {
+          "rank": 15,
+          "panorama_id": "tAsftnEUDp_U4W_8Jlt-VQ",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2014-06-10 14:26:02.0",
+          "gps": {
+            "latitude": 33.4567107,
+            "longitude": 126.5659731
+          },
+          "distance_to_facade_m": 32.156,
+          "distance_to_centroid_m": 60.572,
+          "viewing_angle": {
+            "heading_deg": -41.74,
+            "bearing_to_target_centroid_deg": 317.142,
+            "relative_target_angle_deg": 358.882,
+            "building_angular_span_deg": 95.98
+          },
+          "visibility_score": {
+            "overall_evidence_score": 81.31,
+            "orientation_score": 80.34,
+            "corner_score": null,
+            "selected_visibility_score": 80.34,
+            "estimated_visible_percent": 74.24,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 216.56,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5659731,33.4567107,17,0,0,0,dh&panoid=tAsftnEUDp_U4W_8Jlt-VQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/15_tAsftnEUDp_U4W_8Jlt-VQ_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 204945
+          }
+        },
+        {
+          "rank": 16,
+          "panorama_id": "GCNFleggBND6s91TFlQrZA",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2020-06-05 15:53:01.0",
+          "gps": {
+            "latitude": 33.4572873,
+            "longitude": 126.5657234
+          },
+          "distance_to_facade_m": 14.235,
+          "distance_to_centroid_m": 32.082,
+          "viewing_angle": {
+            "heading_deg": 9.37,
+            "bearing_to_target_centroid_deg": 212.742,
+            "relative_target_angle_deg": 203.372,
+            "building_angular_span_deg": 145.74
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.36,
+            "orientation_score": 79.91,
+            "corner_score": null,
+            "selected_visibility_score": 79.91,
+            "estimated_visible_percent": 67.96,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 198.24,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5657234,33.4572873,17,0,0,0,dh&panoid=GCNFleggBND6s91TFlQrZA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/16_GCNFleggBND6s91TFlQrZA_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 175432
+          }
+        },
+        {
+          "rank": 17,
+          "panorama_id": "Iw9xZyvKQmecN046x03WYA",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2025-04-04 12:51:59.0",
+          "gps": {
+            "latitude": 33.4565661,
+            "longitude": 126.5660541
+          },
+          "distance_to_facade_m": 48.301,
+          "distance_to_centroid_m": 77.231,
+          "viewing_angle": {
+            "heading_deg": 352.52,
+            "bearing_to_target_centroid_deg": 321.405,
+            "relative_target_angle_deg": 328.885,
+            "building_angular_span_deg": 74.01
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.31,
+            "orientation_score": 79.64,
+            "corner_score": null,
+            "selected_visibility_score": 79.64,
+            "estimated_visible_percent": 67.96,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 198.23,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5660541,33.4565661,17,0,0,0,dh&panoid=Iw9xZyvKQmecN046x03WYA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/17_Iw9xZyvKQmecN046x03WYA_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 227510
+          }
+        },
+        {
+          "rank": 18,
+          "panorama_id": "moIS3g5_-m8s-ua3drIcrg",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2020-06-08 11:54:05.0",
+          "gps": {
+            "latitude": 33.4567573,
+            "longitude": 126.5658478
+          },
+          "distance_to_facade_m": 26.871,
+          "distance_to_centroid_m": 48.63,
+          "viewing_angle": {
+            "heading_deg": 107.77,
+            "bearing_to_target_centroid_deg": 323.59,
+            "relative_target_angle_deg": 215.82,
+            "building_angular_span_deg": 117.05
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.33,
+            "orientation_score": 79.52,
+            "corner_score": null,
+            "selected_visibility_score": 79.52,
+            "estimated_visible_percent": 68.57,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 200.01,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658478,33.4567573,17,0,0,0,dh&panoid=moIS3g5_-m8s-ua3drIcrg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/18_moIS3g5_-m8s-ua3drIcrg_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 194256
+          }
+        },
+        {
+          "rank": 19,
+          "panorama_id": "b7mIhB82rPf8ic3TanSXtg",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2019-03-26 10:58:31.0",
+          "gps": {
+            "latitude": 33.4566401,
+            "longitude": 126.5660018
+          },
+          "distance_to_facade_m": 40.03,
+          "distance_to_centroid_m": 67.928,
+          "viewing_angle": {
+            "heading_deg": 158.16,
+            "bearing_to_target_centroid_deg": 320.197,
+            "relative_target_angle_deg": 162.037,
+            "building_angular_span_deg": 84.96
+          },
+          "visibility_score": {
+            "overall_evidence_score": 81.42,
+            "orientation_score": 79.3,
+            "corner_score": null,
+            "selected_visibility_score": 79.3,
+            "estimated_visible_percent": 70.12,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 204.54,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5660018,33.4566401,17,0,0,0,dh&panoid=b7mIhB82rPf8ic3TanSXtg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/19_b7mIhB82rPf8ic3TanSXtg_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 220858
+          }
+        },
+        {
+          "rank": 20,
+          "panorama_id": "9W2pJqilxL3lbxRSQaO6ZQ",
+          "provider": "naver",
+          "facade_orientation": "right",
+          "source_facade_label": "right",
+          "capture_date": "2022-07-16 12:41:36.0",
+          "gps": {
+            "latitude": 33.4565997,
+            "longitude": 126.5660237
+          },
+          "distance_to_facade_m": 44.54,
+          "distance_to_centroid_m": 72.576,
+          "viewing_angle": {
+            "heading_deg": 342.81,
+            "bearing_to_target_centroid_deg": 321.299,
+            "relative_target_angle_deg": 338.489,
+            "building_angular_span_deg": 79.27
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.13,
+            "orientation_score": 79.11,
+            "corner_score": null,
+            "selected_visibility_score": 79.11,
+            "estimated_visible_percent": 68.43,
+            "estimated_visible_percent_pair": null,
+            "estimated_visible_area_m2": 199.61,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5660237,33.4565997,17,0,0,0,dh&panoid=9W2pJqilxL3lbxRSQaO6ZQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/20_9W2pJqilxL3lbxRSQaO6ZQ_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 268966
+          }
+        }
+      ]
+    },
+    "corner": {
+      "facade_orientation": "corner",
+      "source_ranking_file": "data/processed/target_engineering_building_1/engineering_building_1_best_corner_views.json",
+      "source_ranking_key": "best_corner_views",
+      "selected_top_panorama_count": 20,
+      "exported_actual_crop_count": 20,
+      "contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_corner_contact_sheet.png",
+      "selected_panoramas": [
+        {
+          "rank": 1,
+          "panorama_id": "hoFdSyxLm9nNTYxnJBWd0w",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_front_right",
+          "capture_date": "2022-07-16 12:42:29.0",
+          "gps": {
+            "latitude": 33.4572353,
+            "longitude": 126.5656858
+          },
+          "distance_to_facade_m": 8.478,
+          "distance_to_centroid_m": 25.507,
+          "viewing_angle": {
+            "heading_deg": 45.59,
+            "bearing_to_target_centroid_deg": 213.275,
+            "relative_target_angle_deg": 167.685,
+            "building_angular_span_deg": 160.09
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.76,
+            "orientation_score": null,
+            "corner_score": 81.18,
+            "selected_visibility_score": 81.18,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "front": 69.6,
+              "right": 71.8
+            },
+            "estimated_visible_area_m2": 1465.71,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5656858,33.4572353,17,0,0,0,dh&panoid=hoFdSyxLm9nNTYxnJBWd0w",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/01_hoFdSyxLm9nNTYxnJBWd0w_corner_front_right_b_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/21_hoFdSyxLm9nNTYxnJBWd0w_corner_front_right_b_M.jpg",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 218434
+          }
+        },
+        {
+          "rank": 2,
+          "panorama_id": "SHikSfqaoRn3EjobAEN03Q",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_left",
+          "capture_date": "2025-04-04 12:19:31.0",
+          "gps": {
+            "latitude": 33.4568854,
+            "longitude": 126.5652579
+          },
+          "distance_to_facade_m": 12.139,
+          "distance_to_centroid_m": 30.078,
+          "viewing_angle": {
+            "heading_deg": 278.71,
+            "bearing_to_target_centroid_deg": 52.708,
+            "relative_target_angle_deg": 133.998,
+            "building_angular_span_deg": 153.12
+          },
+          "visibility_score": {
+            "overall_evidence_score": 85.39,
+            "orientation_score": null,
+            "corner_score": 81.12,
+            "selected_visibility_score": 81.12,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 70.33,
+              "left": 71.09
+            },
+            "estimated_visible_area_m2": 1476.82,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5652579,33.4568854,17,0,0,0,dh&panoid=SHikSfqaoRn3EjobAEN03Q",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/02_SHikSfqaoRn3EjobAEN03Q_corner_rear_left_r_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/22_SHikSfqaoRn3EjobAEN03Q_corner_rear_left_r_M.jpg",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 209568
+          }
+        },
+        {
+          "rank": 3,
+          "panorama_id": "cFS3iJQB67dWHGZj8l32hw",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_front_right",
+          "capture_date": "2020-06-05 15:52:58.0",
+          "gps": {
+            "latitude": 33.4572255,
+            "longitude": 126.5656775
+          },
+          "distance_to_facade_m": 7.394,
+          "distance_to_centroid_m": 24.197,
+          "viewing_angle": {
+            "heading_deg": 83.14,
+            "bearing_to_target_centroid_deg": 213.14,
+            "relative_target_angle_deg": 130.0,
+            "building_angular_span_deg": 162.75
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.36,
+            "orientation_score": null,
+            "corner_score": 81.09,
+            "selected_visibility_score": 81.09,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "front": 68.86,
+              "right": 72.51
+            },
+            "estimated_visible_area_m2": 1454.5,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5656775,33.4572255,17,0,0,0,dh&panoid=cFS3iJQB67dWHGZj8l32hw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/03_cFS3iJQB67dWHGZj8l32hw_corner_front_right_r_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/23_cFS3iJQB67dWHGZj8l32hw_corner_front_right_b_M.jpg",
+            "cubemap_face": "r",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 176549
+          }
+        },
+        {
+          "rank": 4,
+          "panorama_id": "rveuweU8ibwA3H1G4sH-pQ",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_front_right",
+          "capture_date": "2025-04-04 12:20:07.0",
+          "gps": {
+            "latitude": 33.4572334,
+            "longitude": 126.5656657
+          },
+          "distance_to_facade_m": 8.281,
+          "distance_to_centroid_m": 24.048,
+          "viewing_angle": {
+            "heading_deg": 62.97,
+            "bearing_to_target_centroid_deg": 209.052,
+            "relative_target_angle_deg": 146.082,
+            "building_angular_span_deg": 160.98
+          },
+          "visibility_score": {
+            "overall_evidence_score": 86.51,
+            "orientation_score": null,
+            "corner_score": 80.96,
+            "selected_visibility_score": 80.96,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "front": 72.94,
+              "right": 68.41
+            },
+            "estimated_visible_area_m2": 1516.15,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5656657,33.4572334,17,0,0,0,dh&panoid=rveuweU8ibwA3H1G4sH-pQ",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/04_rveuweU8ibwA3H1G4sH-pQ_corner_front_right_b_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/24_rveuweU8ibwA3H1G4sH-pQ_corner_front_right_b_M.jpg",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 190712
+          }
+        },
+        {
+          "rank": 5,
+          "panorama_id": "1mrcz2AMIpxqpSdUqplnvw",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_left",
+          "capture_date": "2014-06-10 14:26:18.0",
+          "gps": {
+            "latitude": 33.456883,
+            "longitude": 126.5652648
+          },
+          "distance_to_facade_m": 12.412,
+          "distance_to_centroid_m": 29.818,
+          "viewing_angle": {
+            "heading_deg": -92.15,
+            "bearing_to_target_centroid_deg": 51.733,
+            "relative_target_angle_deg": 143.883,
+            "building_angular_span_deg": 152.77
+          },
+          "visibility_score": {
+            "overall_evidence_score": 81.34,
+            "orientation_score": null,
+            "corner_score": 80.96,
+            "selected_visibility_score": 80.96,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 71.84,
+              "left": 69.56
+            },
+            "estimated_visible_area_m2": 1499.62,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5652648,33.456883,17,0,0,0,dh&panoid=1mrcz2AMIpxqpSdUqplnvw",
+          "crop": {
+            "status": "reused_existing",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/05_1mrcz2AMIpxqpSdUqplnvw_corner_rear_left_b_M.jpg",
+            "source": "data/processed/target_engineering_building_1/phase3a_facade_images/25_1mrcz2AMIpxqpSdUqplnvw_corner_rear_left_b_M.jpg",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 178734
+          }
+        },
+        {
+          "rank": 6,
+          "panorama_id": "TzW1g6kftyOysf19cfeO3g",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_left",
+          "capture_date": "2019-03-26 10:58:13.0",
+          "gps": {
+            "latitude": 33.4568682,
+            "longitude": 126.5652466
+          },
+          "distance_to_facade_m": 14.042,
+          "distance_to_centroid_m": 32.175,
+          "viewing_angle": {
+            "heading_deg": 92.2,
+            "bearing_to_target_centroid_deg": 51.357,
+            "relative_target_angle_deg": 319.157,
+            "building_angular_span_deg": 148.72
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.17,
+            "orientation_score": null,
+            "corner_score": 80.9,
+            "selected_visibility_score": 80.9,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 71.69,
+              "left": 69.71
+            },
+            "estimated_visible_area_m2": 1497.39,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5652466,33.4568682,17,0,0,0,dh&panoid=TzW1g6kftyOysf19cfeO3g",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/06_TzW1g6kftyOysf19cfeO3g_corner_rear_left_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 193035
+          }
+        },
+        {
+          "rank": 7,
+          "panorama_id": "dvXOZexBmpUU0x35BY3d8w",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_left",
+          "capture_date": "2022-07-16 11:51:17.0",
+          "gps": {
+            "latitude": 33.4568882,
+            "longitude": 126.565243
+          },
+          "distance_to_facade_m": 11.815,
+          "distance_to_centroid_m": 30.865,
+          "viewing_angle": {
+            "heading_deg": 88.46,
+            "bearing_to_target_centroid_deg": 54.411,
+            "relative_target_angle_deg": 325.951,
+            "building_angular_span_deg": 153.29
+          },
+          "visibility_score": {
+            "overall_evidence_score": 85.5,
+            "orientation_score": null,
+            "corner_score": 80.59,
+            "selected_visibility_score": 80.59,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 67.53,
+              "left": 73.76
+            },
+            "estimated_visible_area_m2": 1434.04,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.565243,33.4568882,17,0,0,0,dh&panoid=dvXOZexBmpUU0x35BY3d8w",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/07_dvXOZexBmpUU0x35BY3d8w_corner_rear_left_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 199317
+          }
+        },
+        {
+          "rank": 8,
+          "panorama_id": "GCNFleggBND6s91TFlQrZA",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_front_right",
+          "capture_date": "2020-06-05 15:53:01.0",
+          "gps": {
+            "latitude": 33.4572873,
+            "longitude": 126.5657234
+          },
+          "distance_to_facade_m": 14.235,
+          "distance_to_centroid_m": 32.082,
+          "viewing_angle": {
+            "heading_deg": 9.37,
+            "bearing_to_target_centroid_deg": 212.742,
+            "relative_target_angle_deg": 203.372,
+            "building_angular_span_deg": 145.74
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.36,
+            "orientation_score": null,
+            "corner_score": 80.55,
+            "selected_visibility_score": 80.55,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "front": 73.36,
+              "right": 67.96
+            },
+            "estimated_visible_area_m2": 1522.33,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5657234,33.4572873,17,0,0,0,dh&panoid=GCNFleggBND6s91TFlQrZA",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/08_GCNFleggBND6s91TFlQrZA_corner_front_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 175432
+          }
+        },
+        {
+          "rank": 9,
+          "panorama_id": "hjNegwwhjRyjKAn3e_IF7A",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_right",
+          "capture_date": "2014-06-10 14:26:04.0",
+          "gps": {
+            "latitude": 33.4567795,
+            "longitude": 126.565847
+          },
+          "distance_to_facade_m": 24.402,
+          "distance_to_centroid_m": 46.811,
+          "viewing_angle": {
+            "heading_deg": -71.44,
+            "bearing_to_target_centroid_deg": 321.694,
+            "relative_target_angle_deg": 33.134,
+            "building_angular_span_deg": 121.29
+          },
+          "visibility_score": {
+            "overall_evidence_score": 80.25,
+            "orientation_score": null,
+            "corner_score": 80.47,
+            "selected_visibility_score": 80.47,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 70.35,
+              "right": 71.07
+            },
+            "estimated_visible_area_m2": 1477.06,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.565847,33.4567795,17,0,0,0,dh&panoid=hjNegwwhjRyjKAn3e_IF7A",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/09_hjNegwwhjRyjKAn3e_IF7A_corner_rear_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 186737
+          }
+        },
+        {
+          "rank": 10,
+          "panorama_id": "oysPJw5n1NVecWq26v59Fw",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_left",
+          "capture_date": "2017-01-01 12:33:00.0",
+          "gps": {
+            "latitude": 33.456885,
+            "longitude": 126.5652826
+          },
+          "distance_to_facade_m": 12.204,
+          "distance_to_centroid_m": 28.528,
+          "viewing_angle": {
+            "heading_deg": 90.52,
+            "bearing_to_target_centroid_deg": 50.296,
+            "relative_target_angle_deg": 319.776,
+            "building_angular_span_deg": 153.74
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.74,
+            "orientation_score": null,
+            "corner_score": 80.44,
+            "selected_visibility_score": 80.44,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 74.31,
+              "left": 66.92
+            },
+            "estimated_visible_area_m2": 1536.47,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5652826,33.456885,17,0,0,0,dh&panoid=oysPJw5n1NVecWq26v59Fw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/10_oysPJw5n1NVecWq26v59Fw_corner_rear_left_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 197007
+          }
+        },
+        {
+          "rank": 11,
+          "panorama_id": "AFSKnq8NS--AQAH9keCt-Q",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_right",
+          "capture_date": "2019-03-26 10:58:27.0",
+          "gps": {
+            "latitude": 33.4567674,
+            "longitude": 126.5658673
+          },
+          "distance_to_facade_m": 25.764,
+          "distance_to_centroid_m": 49.097,
+          "viewing_angle": {
+            "heading_deg": 118.39,
+            "bearing_to_target_centroid_deg": 320.869,
+            "relative_target_angle_deg": 202.479,
+            "building_angular_span_deg": 117.06
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.42,
+            "orientation_score": null,
+            "corner_score": 80.3,
+            "selected_visibility_score": 80.3,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 69.81,
+              "right": 71.6
+            },
+            "estimated_visible_area_m2": 1468.93,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658673,33.4567674,17,0,0,0,dh&panoid=AFSKnq8NS--AQAH9keCt-Q",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/11_AFSKnq8NS--AQAH9keCt-Q_corner_rear_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 192030
+          }
+        },
+        {
+          "rank": 12,
+          "panorama_id": "wbioLphAXfSdXOfiDWCDdw",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_left",
+          "capture_date": "2020-06-08 11:53:35.0",
+          "gps": {
+            "latitude": 33.4569027,
+            "longitude": 126.5653102
+          },
+          "distance_to_facade_m": 10.259,
+          "distance_to_centroid_m": 25.359,
+          "viewing_angle": {
+            "heading_deg": 264.53,
+            "bearing_to_target_centroid_deg": 50.068,
+            "relative_target_angle_deg": 145.538,
+            "building_angular_span_deg": 158.4
+          },
+          "visibility_score": {
+            "overall_evidence_score": 85.78,
+            "orientation_score": null,
+            "corner_score": 80.18,
+            "selected_visibility_score": 80.18,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 75.83,
+              "left": 65.19
+            },
+            "estimated_visible_area_m2": 1558.94,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5653102,33.4569027,17,0,0,0,dh&panoid=wbioLphAXfSdXOfiDWCDdw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/12_wbioLphAXfSdXOfiDWCDdw_corner_rear_left_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 191596
+          }
+        },
+        {
+          "rank": 13,
+          "panorama_id": "NseYmYIEOdGEH7onomXKQg",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_left",
+          "capture_date": "2013-04-10 14:20:15.0",
+          "gps": {
+            "latitude": 33.4568631,
+            "longitude": 126.5652634
+          },
+          "distance_to_facade_m": 14.623,
+          "distance_to_centroid_m": 31.531,
+          "viewing_angle": {
+            "heading_deg": 90.0,
+            "bearing_to_target_centroid_deg": 49.149,
+            "relative_target_angle_deg": 319.149,
+            "building_angular_span_deg": 148.17
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.3,
+            "orientation_score": null,
+            "corner_score": 80.16,
+            "selected_visibility_score": 80.16,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 74.95,
+              "left": 66.2
+            },
+            "estimated_visible_area_m2": 1546.0,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5652634,33.4568631,17,0,0,0,dh&panoid=NseYmYIEOdGEH7onomXKQg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/13_NseYmYIEOdGEH7onomXKQg_corner_rear_left_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 207522
+          }
+        },
+        {
+          "rank": 14,
+          "panorama_id": "irO3Ej5R81ipj-402MBCoQ",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_right",
+          "capture_date": "2022-07-16 12:41:39.0",
+          "gps": {
+            "latitude": 33.4567392,
+            "longitude": 126.5659015
+          },
+          "distance_to_facade_m": 28.928,
+          "distance_to_centroid_m": 53.558,
+          "viewing_angle": {
+            "heading_deg": 302.28,
+            "bearing_to_target_centroid_deg": 320.307,
+            "relative_target_angle_deg": 18.027,
+            "building_angular_span_deg": 108.58
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.41,
+            "orientation_score": null,
+            "corner_score": 80.14,
+            "selected_visibility_score": 80.14,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 69.85,
+              "right": 71.56
+            },
+            "estimated_visible_area_m2": 1469.54,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5659015,33.4567392,17,0,0,0,dh&panoid=irO3Ej5R81ipj-402MBCoQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/14_irO3Ej5R81ipj-402MBCoQ_corner_rear_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 195357
+          }
+        },
+        {
+          "rank": 15,
+          "panorama_id": "pvtSNtXEQb3tUEXXK6hFFg",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_right",
+          "capture_date": "2025-04-04 12:52:03.0",
+          "gps": {
+            "latitude": 33.4567702,
+            "longitude": 126.5658772
+          },
+          "distance_to_facade_m": 25.461,
+          "distance_to_centroid_m": 49.545,
+          "viewing_angle": {
+            "heading_deg": 294.44,
+            "bearing_to_target_centroid_deg": 319.713,
+            "relative_target_angle_deg": 25.273,
+            "building_angular_span_deg": 116.58
+          },
+          "visibility_score": {
+            "overall_evidence_score": 85.42,
+            "orientation_score": null,
+            "corner_score": 80.07,
+            "selected_visibility_score": 80.07,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 68.55,
+              "right": 72.81
+            },
+            "estimated_visible_area_m2": 1449.72,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658772,33.4567702,17,0,0,0,dh&panoid=pvtSNtXEQb3tUEXXK6hFFg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/15_pvtSNtXEQb3tUEXXK6hFFg_corner_rear_right_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 179911
+          }
+        },
+        {
+          "rank": 16,
+          "panorama_id": "moIS3g5_-m8s-ua3drIcrg",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_right",
+          "capture_date": "2020-06-08 11:54:05.0",
+          "gps": {
+            "latitude": 33.4567573,
+            "longitude": 126.5658478
+          },
+          "distance_to_facade_m": 26.871,
+          "distance_to_centroid_m": 48.63,
+          "viewing_angle": {
+            "heading_deg": 107.77,
+            "bearing_to_target_centroid_deg": 323.59,
+            "relative_target_angle_deg": 215.82,
+            "building_angular_span_deg": 117.05
+          },
+          "visibility_score": {
+            "overall_evidence_score": 83.33,
+            "orientation_score": null,
+            "corner_score": 80.0,
+            "selected_visibility_score": 80.0,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 72.79,
+              "right": 68.57
+            },
+            "estimated_visible_area_m2": 1513.87,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658478,33.4567573,17,0,0,0,dh&panoid=moIS3g5_-m8s-ua3drIcrg",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/16_moIS3g5_-m8s-ua3drIcrg_corner_rear_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 194256
+          }
+        },
+        {
+          "rank": 17,
+          "panorama_id": "U_5to9TE1ZB90MXGc2Hf8A",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_front_left",
+          "capture_date": "2025-04-04 12:15:03.0",
+          "gps": {
+            "latitude": 33.457443,
+            "longitude": 126.565059
+          },
+          "distance_to_facade_m": 31.995,
+          "distance_to_centroid_m": 57.056,
+          "viewing_angle": {
+            "heading_deg": 90.39,
+            "bearing_to_target_centroid_deg": 130.848,
+            "relative_target_angle_deg": 40.458,
+            "building_angular_span_deg": 96.57
+          },
+          "visibility_score": {
+            "overall_evidence_score": 84.44,
+            "orientation_score": null,
+            "corner_score": 79.97,
+            "selected_visibility_score": 79.97,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "front": 71.59,
+              "left": 69.82
+            },
+            "estimated_visible_area_m2": 1495.9,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.565059,33.457443,17,0,0,0,dh&panoid=U_5to9TE1ZB90MXGc2Hf8A",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/17_U_5to9TE1ZB90MXGc2Hf8A_corner_front_left_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 376284
+          }
+        },
+        {
+          "rank": 18,
+          "panorama_id": "dIUWFclvwZtX2JEDUAK-9A",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_right",
+          "capture_date": "2017-01-01 12:35:14.0",
+          "gps": {
+            "latitude": 33.4567554,
+            "longitude": 126.5658966
+          },
+          "distance_to_facade_m": 27.123,
+          "distance_to_centroid_m": 51.984,
+          "viewing_angle": {
+            "heading_deg": 118.34,
+            "bearing_to_target_centroid_deg": 319.341,
+            "relative_target_angle_deg": 201.001,
+            "building_angular_span_deg": 111.85
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.14,
+            "orientation_score": null,
+            "corner_score": 79.97,
+            "selected_visibility_score": 79.97,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 68.5,
+              "right": 72.85
+            },
+            "estimated_visible_area_m2": 1448.95,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5658966,33.4567554,17,0,0,0,dh&panoid=dIUWFclvwZtX2JEDUAK-9A",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/18_dIUWFclvwZtX2JEDUAK-9A_corner_rear_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 173447
+          }
+        },
+        {
+          "rank": 19,
+          "panorama_id": "0yqIUkIa0kt6Ywot4oencQ",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_front_left",
+          "capture_date": "2019-03-26 10:54:17.0",
+          "gps": {
+            "latitude": 33.4574463,
+            "longitude": 126.5650546
+          },
+          "distance_to_facade_m": 32.365,
+          "distance_to_centroid_m": 57.603,
+          "viewing_angle": {
+            "heading_deg": 89.6,
+            "bearing_to_target_centroid_deg": 130.857,
+            "relative_target_angle_deg": 41.257,
+            "building_angular_span_deg": 95.76
+          },
+          "visibility_score": {
+            "overall_evidence_score": 82.0,
+            "orientation_score": null,
+            "corner_score": 79.95,
+            "selected_visibility_score": 79.95,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "front": 71.55,
+              "left": 69.86
+            },
+            "estimated_visible_area_m2": 1495.24,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5650546,33.4574463,17,0,0,0,dh&panoid=0yqIUkIa0kt6Ywot4oencQ",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/19_0yqIUkIa0kt6Ywot4oencQ_corner_front_left_f_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "f",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 325928
+          }
+        },
+        {
+          "rank": 20,
+          "panorama_id": "rpK645dCpVe9dAWgYZ1kpw",
+          "provider": "naver",
+          "facade_orientation": "corner",
+          "source_facade_label": "corner_rear_right",
+          "capture_date": "2013-04-10 14:20:27.0",
+          "gps": {
+            "latitude": 33.4566948,
+            "longitude": 126.5659367
+          },
+          "distance_to_facade_m": 33.894,
+          "distance_to_centroid_m": 59.357,
+          "viewing_angle": {
+            "heading_deg": 129.89,
+            "bearing_to_target_centroid_deg": 320.974,
+            "relative_target_angle_deg": 191.084,
+            "building_angular_span_deg": 98.18
+          },
+          "visibility_score": {
+            "overall_evidence_score": 79.41,
+            "orientation_score": null,
+            "corner_score": 79.91,
+            "selected_visibility_score": 79.91,
+            "estimated_visible_percent": null,
+            "estimated_visible_percent_pair": {
+              "rear": 71.35,
+              "right": 70.07
+            },
+            "estimated_visible_area_m2": 1492.16,
+            "estimated_occlusion_percent": 0.0
+          },
+          "naver_permalink": "https://map.naver.com/p?c=126.5659367,33.4566948,17,0,0,0,dh&panoid=rpK645dCpVe9dAWgYZ1kpw",
+          "crop": {
+            "status": "exported",
+            "path": "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/corner/20_rpK645dCpVe9dAWgYZ1kpw_corner_rear_right_b_M.jpg",
+            "source": "naver_512M_cubemap_face",
+            "cubemap_face": "b",
+            "resolution": [
+              1024,
+              1024
+            ],
+            "size_bytes": 199395
+          }
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "front_contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_front_contact_sheet.png",
+    "rear_contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_rear_contact_sheet.png",
+    "left_contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_left_contact_sheet.png",
+    "right_contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_right_contact_sheet.png",
+    "corner_contact_sheet": "data/processed/target_engineering_building_1/engineering_building_1_corner_contact_sheet.png",
+    "visual_evidence_package": "data/processed/target_engineering_building_1/engineering_building_1_visual_evidence_package.json"
+  }
+}

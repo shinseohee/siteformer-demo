@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SiteFormer Investor Demo Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%23080b10%27/%3E%3Cpath d=%27M8 22V9h16v4H12v2h10v4H12v3z%27 fill=%27%2360d4ff%27/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="app-header">
+      <a class="brand" href="#address" aria-label="SiteFormer">
+        <span class="brand-mark">SF</span>
+        <span>
+          <span class="brand-eyebrow">Investor demo</span>
+          <strong>SiteFormer</strong>
+        </span>
+      </a>
+      <nav class="app-nav" aria-label="Presentation sections">
+        <button type="button" data-scroll-target="pipeline">Pipeline</button>
+        <button type="button" data-scroll-target="campus-context">Campus Context</button>
+        <button type="button" data-scroll-target="context">Site Context</button>
+        <button type="button" data-scroll-target="evidence">Evidence</button>
+        <button type="button" data-scroll-target="comparison">Compare</button>
+        <button type="button" data-scroll-target="mass-reconstruction">Massing</button>
+        <button type="button" data-scroll-target="architectural-reasoning">Reasoning</button>
+        <button type="button" data-scroll-target="assets">3D Assets</button>
+        <button type="button" data-scroll-target="exports">Export</button>
+        <button type="button" data-scroll-target="why">Why it matters</button>
+      </nav>
+      <div class="read-only-pill">Read-only demo</div>
+    </header>
+
+    <main>
+      <section class="search-stage" id="address" aria-labelledby="address-title">
+        <div class="search-copy">
+          <p class="eyebrow">Address to 3D reconstruction</p>
+          <h1 id="address-title">AI site intelligence from one address.</h1>
+          <p class="lead">
+            SiteFormer turns a location into a GIS-grounded, visual-evidence-backed 3D
+            reconstruction package for architecture, real estate, construction, and digital twins.
+          </p>
+          <form class="search-card" id="search-form">
+            <label for="site-query">Site address or building name</label>
+            <div class="search-row">
+              <input
+                id="site-query"
+                name="site-query"
+                type="search"
+                value="Jeju National University Engineering Building 1"
+                autocomplete="off"
+              />
+              <button type="submit" id="analyze-button">Analyze Site</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="search-visual" aria-label="Generated result preview">
+          <div class="empty-result-panel" id="empty-result-panel">
+            <span class="empty-state-orbit" aria-hidden="true"></span>
+            <p class="eyebrow">Result panel</p>
+            <h2>Waiting for address input</h2>
+            <p>No GIS, imagery, blueprint, reconstruction, or export result is shown before analysis starts.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="analysis-panel" id="analysis-panel" aria-labelledby="analysis-title" hidden>
+        <div class="analysis-copy">
+          <p class="eyebrow">AI analysis running</p>
+          <h2 id="analysis-title">Building the reconstruction package.</h2>
+          <p>
+            SiteFormer is analyzing the address, searching source layers, and assembling the generated site
+            intelligence package.
+          </p>
+        </div>
+        <div class="analysis-progress" aria-live="polite">
+          <div class="analysis-meter"><span id="analysis-meter-fill"></span></div>
+          <ol class="analysis-steps" id="analysis-steps"></ol>
+        </div>
+      </section>
+
+      <div class="results" id="results" hidden>
+        <section class="result-complete" id="result-complete" aria-labelledby="result-complete-title" hidden>
+          <div>
+            <p class="eyebrow">Analysis complete</p>
+            <h2 id="result-complete-title">Analysis complete</h2>
+            <p>
+              SiteFormer generated a GIS-grounded, visual-evidence-backed reconstruction package for
+              Jeju National University Engineering Building 1.
+            </p>
+          </div>
+          <button type="button" id="reset-demo">Run again</button>
+        </section>
+
+        <section class="section-block target-summary" id="target-summary" aria-labelledby="target-summary-title" hidden>
+          <div class="section-heading compact">
+            <p class="eyebrow">Target site located</p>
+            <h2 id="target-summary-title">Jeju National University Engineering Building 1 is ready for analysis.</h2>
+          </div>
+          <div class="target-summary-grid" id="target-summary-grid"></div>
+        </section>
+        <section class="section-block campus-context-section" id="campus-context" aria-labelledby="campus-context-title" hidden>
+          <div class="section-heading">
+            <p class="eyebrow">Campus-scale context reconstruction</p>
+            <h2 id="campus-context-title">Campus-scale context reconstruction</h2>
+            <p>SiteFormer reconstructs the full site context first, then focuses detailed AI reconstruction on the selected target building.</p>
+          </div>
+          <div id="campus-context-viewer"></div>
+        </section>
+
+        <section class="section-block" id="pipeline" aria-labelledby="pipeline-title">
+          <div class="section-heading">
+            <p class="eyebrow">Pipeline overview</p>
+            <h2 id="pipeline-title">From address input to exportable 3D assets.</h2>
+          </div>
+          <div class="pipeline-rail" id="pipeline-rail"></div>
+        </section>
+
+        <section class="section-block metrics-band" id="metrics" aria-labelledby="metrics-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">Technology metrics</p>
+            <h2 id="metrics-title">Actual SiteFormer outputs behind the demo.</h2>
+          </div>
+          <div class="metric-grid" id="metric-grid"></div>
+        </section>
+
+        <section class="section-block" id="context" aria-labelledby="context-title">
+          <div class="section-heading">
+            <p class="eyebrow">Site Context Reconstruction</p>
+            <h2 id="context-title">The system reconstructs the full site context, not only a facade.</h2>
+          </div>
+          <div class="context-grid" id="context-gallery"></div>
+        </section>
+
+        <section class="section-block" id="evidence" aria-labelledby="evidence-title">
+          <div class="section-heading">
+            <p class="eyebrow">Visual evidence gallery</p>
+            <h2 id="evidence-title">Five facade orientations backed by real panorama evidence.</h2>
+          </div>
+          <div class="viewer-card">
+            <div class="tab-strip" id="facade-tabs" aria-label="Facade orientations"></div>
+            <figure class="evidence-viewer">
+              <button class="image-action" type="button" data-open-current="facade">Zoom</button>
+              <img id="facade-image" src="" alt="" />
+              <figcaption id="facade-caption"></figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section-block" id="understanding" aria-labelledby="understanding-title">
+          <div class="section-heading">
+            <p class="eyebrow">Before to AI understanding</p>
+            <h2 id="understanding-title">Raw visual evidence becomes architectural structure.</h2>
+          </div>
+          <div class="understanding-grid">
+            <article class="panel before-panel">
+              <div class="panel-header">
+                <p class="eyebrow">Before</p>
+                <h3>Original panorama evidence</h3>
+              </div>
+              <div class="tab-strip small" id="before-tabs" aria-label="Before evidence views"></div>
+              <figure class="before-image-frame">
+                <button class="image-action" type="button" data-open-current="before">Zoom</button>
+                <img id="before-image" src="" alt="" />
+                <figcaption id="before-caption"></figcaption>
+              </figure>
+            </article>
+
+            <article class="panel ai-panel">
+              <div class="panel-header">
+                <p class="eyebrow">AI extracted understanding</p>
+                <h3 id="ai-panel-title">Architectural rhythm</h3>
+              </div>
+              <div class="ai-summary-grid" id="ai-summary-grid"></div>
+              <div class="facade-diagram" id="facade-diagram" aria-label="AI facade structure diagram"></div>
+              <div class="zone-list" id="zone-list"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block" id="blueprint" aria-labelledby="blueprint-title">
+          <div class="section-heading">
+            <p class="eyebrow">Facade blueprint</p>
+            <h2 id="blueprint-title">Blueprint viewer for calibration, rhythm, wireframe, and overlay outputs.</h2>
+          </div>
+          <div class="blueprint-grid">
+            <article class="blueprint-card">
+              <div class="viewer-toolbar">
+                <div class="tab-strip small" id="blueprint-tabs" aria-label="Blueprint views"></div>
+                <button class="ghost-button" type="button" data-open-current="blueprint">Zoom</button>
+              </div>
+              <figure class="blueprint-viewer">
+                <img id="blueprint-image" src="" alt="" />
+                <figcaption id="blueprint-caption"></figcaption>
+              </figure>
+            </article>
+            <aside class="blueprint-notes" id="blueprint-notes"></aside>
+          </div>
+        </section>
+
+        <section class="section-block" id="comparison" aria-labelledby="comparison-title">
+          <div class="section-heading">
+            <p class="eyebrow">Side-by-side comparison</p>
+            <h2 id="comparison-title">Real panorama evidence compared with generated facade reconstruction.</h2>
+          </div>
+          <div class="tab-strip small" id="comparison-tabs" aria-label="Comparison views"></div>
+          <div class="comparison-grid" id="comparison-grid"></div>
+        </section>
+
+        <section class="section-block mass-section" id="mass-reconstruction" aria-labelledby="mass-reconstruction-title">
+          <div class="section-heading">
+            <p class="eyebrow">Architectural Mass Reconstruction</p>
+            <h2 id="mass-reconstruction-title">Architectural Mass Reconstruction</h2>
+            <p class="investor-statement">SiteFormer now reconstructs architectural massing, not only facade geometry.</p>
+          </div>
+          <div class="mass-reconstruction-layout">
+            <div id="mass-reconstruction-viewer"></div>
+            <aside class="mass-metric-panel" id="mass-metric-panel"></aside>
+          </div>
+          <div class="phase-timeline" id="phase-timeline"></div>
+        </section>
+
+        <section class="section-block reasoning-section" id="architectural-reasoning" aria-labelledby="architectural-reasoning-title">
+          <div class="section-heading">
+            <p class="eyebrow">Before vs After Architectural Reasoning</p>
+            <h2 id="architectural-reasoning-title">Phase 7B full building becomes Phase 8B mass reconstruction.</h2>
+          </div>
+          <div id="architectural-reasoning-grid"></div>
+        </section>
+
+        <section class="section-block" id="assets" aria-labelledby="assets-title">
+          <div class="section-heading">
+            <p class="eyebrow">Generated 3D Assets</p>
+            <h2 id="assets-title">Facade, full-building, mass reconstruction, and context assets generated from existing outputs.</h2>
+          </div>
+          <div class="asset-gallery" id="asset-gallery"></div>
+        </section>
+
+        <section class="section-block" id="reconstruction" aria-labelledby="reconstruction-title">
+          <div class="section-heading">
+            <p class="eyebrow">Reconstruction quality</p>
+            <h2 id="reconstruction-title">Current status and next fidelity upgrades.</h2>
+          </div>
+          <div class="reconstruction-layout">
+            <div class="preview-grid" id="reconstruction-previews"></div>
+            <aside class="quality-card" id="quality-card"></aside>
+          </div>
+        </section>
+
+        <section class="section-block export-moment" id="exports" aria-labelledby="exports-title">
+          <div class="section-heading">
+            <p class="eyebrow">Export moment</p>
+            <h2 id="exports-title">SketchUp-ready files generated</h2>
+            <p>These files are generated from existing GIS, panorama, facade, and architectural mass evidence outputs.</p>
+          </div>
+          <div class="export-grid" id="export-grid"></div>
+        </section>
+
+        <section class="section-block why-section" id="why" aria-labelledby="why-title">
+          <div class="section-heading">
+            <p class="eyebrow">Why this matters</p>
+            <h2 id="why-title">Days of manual site modeling compressed into minutes.</h2>
+          </div>
+          <div class="why-grid">
+            <article class="workflow-card traditional">
+              <p class="eyebrow">Current workflow</p>
+              <strong>Days</strong>
+              <ul>
+                <li>Site survey</li>
+                <li>Photo collection</li>
+                <li>CAD cleanup</li>
+                <li>Manual modeling</li>
+              </ul>
+            </article>
+            <article class="workflow-card siteformer">
+              <p class="eyebrow">SiteFormer workflow</p>
+              <strong>Minutes</strong>
+              <ul>
+                <li>Address input</li>
+                <li>AI evidence collection</li>
+                <li>Automatic understanding</li>
+                <li>3D export</li>
+              </ul>
+            </article>
+            <article class="market-card">
+              <p class="eyebrow">Target markets</p>
+              <div id="market-list"></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div class="image-modal" id="image-modal" hidden>
+      <div class="modal-toolbar">
+        <button type="button" data-modal-zoom="out">-</button>
+        <button type="button" data-modal-zoom="reset">100%</button>
+        <button type="button" data-modal-zoom="in">+</button>
+        <button type="button" data-modal-close>Close</button>
+      </div>
+      <figure>
+        <img id="modal-image" src="" alt="" />
+        <figcaption id="modal-caption"></figcaption>
+      </figure>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

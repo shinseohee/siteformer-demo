@@ -1,0 +1,227 @@
+{
+  "sourceDae": "siteformer_demo/public/assets/campus_v1_orientation_fixed.dae",
+  "outputs": {
+    "dae": "siteformer_demo/public/assets/campus_terrain_smooth.dae",
+    "fbx": "siteformer_demo/public/assets/campus_terrain_smooth.fbx",
+    "previewPng": "siteformer_demo/public/assets/campus_terrain_smooth_preview.png",
+    "reportJson": "siteformer_demo/public/assets/campus_terrain_smooth_report.json"
+  },
+  "constraints": {
+    "terrainRegenerated": false,
+    "gisCollectionRerun": false,
+    "elevationsChanged": false,
+    "coordinatesChanged": false,
+    "roadsChanged": false,
+    "buildingsChanged": false
+  },
+  "terrainVisualizationChanges": {
+    "softGreenTerrainMaterial": true,
+    "smoothTerrainVertexNormalsAdded": true,
+    "terrainNormalCount": 14650,
+    "terrainPolygonCount": 3640,
+    "terrainPolylistInputsExpandedForNormals": 1,
+    "daeExplicitLinePrimitiveCounts": {
+      "lines": 0,
+      "linestrips": 0
+    },
+    "previewTerrainInternalEdgesDrawn": false,
+    "previewOuterTerrainBoundaryDrawn": true,
+    "fbxTerrainSmoothingLayerAdded": true,
+    "fbxTerrainSmoothingPolygonCount": 3640
+  },
+  "geometryIdentity": {
+    "Terrain-geometry": {
+      "vertexPositionsIdentical": true,
+      "polygonGeometryIdentical": true,
+      "sourceVertexCount": 14650,
+      "smoothVertexCount": 14650,
+      "sourcePolygonCount": 3640,
+      "smoothPolygonCount": 3640,
+      "sourceExtents": {
+        "x": [
+          -799.999998,
+          799.999998
+        ],
+        "y": [
+          255.0,
+          295.0
+        ],
+        "z": [
+          -800.0,
+          800.0
+        ],
+        "widthX": 1599.999996,
+        "heightY": 40.0,
+        "depthZ": 1600.0
+      },
+      "smoothExtents": {
+        "x": [
+          -799.999998,
+          799.999998
+        ],
+        "y": [
+          255.0,
+          295.0
+        ],
+        "z": [
+          -800.0,
+          800.0
+        ],
+        "widthX": 1599.999996,
+        "heightY": 40.0,
+        "depthZ": 1600.0
+      }
+    },
+    "Roads-geometry": {
+      "vertexPositionsIdentical": true,
+      "polygonGeometryIdentical": true,
+      "sourceVertexCount": 5083,
+      "smoothVertexCount": 5083,
+      "sourcePolygonCount": 5061,
+      "smoothPolygonCount": 5061,
+      "sourceExtents": {
+        "x": [
+          -793.570881,
+          854.687308
+        ],
+        "y": [
+          260.035,
+          295.035
+        ],
+        "z": [
+          -776.565369,
+          800.072264
+        ],
+        "widthX": 1648.2581890000001,
+        "heightY": 35.0,
+        "depthZ": 1576.637633
+      },
+      "smoothExtents": {
+        "x": [
+          -793.570881,
+          854.687308
+        ],
+        "y": [
+          260.035,
+          295.035
+        ],
+        "z": [
+          -776.565369,
+          800.072264
+        ],
+        "widthX": 1648.2581890000001,
+        "heightY": 35.0,
+        "depthZ": 1576.637633
+      }
+    },
+    "Walkways-geometry": {
+      "vertexPositionsIdentical": true,
+      "polygonGeometryIdentical": true,
+      "sourceVertexCount": 9844,
+      "smoothVertexCount": 9844,
+      "sourcePolygonCount": 2461,
+      "smoothPolygonCount": 2461,
+      "sourceExtents": {
+        "x": [
+          -793.74975,
+          854.908474
+        ],
+        "y": [
+          260.055,
+          295.055
+        ],
+        "z": [
+          -777.950897,
+          800.932031
+        ],
+        "widthX": 1648.6582239999998,
+        "heightY": 35.0,
+        "depthZ": 1578.882928
+      },
+      "smoothExtents": {
+        "x": [
+          -793.74975,
+          854.908474
+        ],
+        "y": [
+          260.055,
+          295.055
+        ],
+        "z": [
+          -777.950897,
+          800.932031
+        ],
+        "widthX": 1648.6582239999998,
+        "heightY": 35.0,
+        "depthZ": 1578.882928
+      }
+    },
+    "Buildings-geometry": {
+      "vertexPositionsIdentical": true,
+      "polygonGeometryIdentical": true,
+      "sourceVertexCount": 28426,
+      "smoothVertexCount": 28426,
+      "sourcePolygonCount": 8377,
+      "smoothPolygonCount": 8377,
+      "sourceExtents": {
+        "x": [
+          -787.874891,
+          797.417208
+        ],
+        "y": [
+          260.0,
+          306.75
+        ],
+        "z": [
+          -799.409129,
+          695.124005
+        ],
+        "widthX": 1585.292099,
+        "heightY": 46.75,
+        "depthZ": 1494.533134
+      },
+      "smoothExtents": {
+        "x": [
+          -787.874891,
+          797.417208
+        ],
+        "y": [
+          260.0,
+          306.75
+        ],
+        "z": [
+          -799.409129,
+          695.124005
+        ],
+        "widthX": 1585.292099,
+        "heightY": 46.75,
+        "depthZ": 1494.533134
+      }
+    }
+  },
+  "validation": {
+    "terrainGeometryIdentical": true,
+    "roadsGeometryIdentical": true,
+    "walkwaysGeometryIdentical": true,
+    "buildingsGeometryIdentical": true,
+    "terrainGridLinesRemovedFromPreview": true,
+    "daeContainsNoExplicitLineGeometry": true
+  },
+  "fileSizes": {
+    "sourceDaeBytes": 1945574,
+    "smoothDaeBytes": 2307556,
+    "smoothFbxBytes": 2216386,
+    "previewPngBytes": 430528
+  },
+  "hashes": {
+    "sourceDaeSha256": "538935b4d9161356c2ccfde2d8ae82e915f567d1b45da2f8fb6920d348479783",
+    "smoothDaeSha256": "d89ec42bcbfcef9e922e0597be4f8327ed0de932dcd1b72e4e6dfded36a5e9ea",
+    "smoothFbxSha256": "c70f5a1eb0362b62f772f5f00d84bbbdd5cab4e00a4ffe1ae4e55b43e6eb9467",
+    "previewPngSha256": "428ae917ae05ec3838af0d85db40ecf538946fa393cc2ab36126b4b9122dd3fa"
+  },
+  "activeDemoPaths": {
+    "downloadDaeHref": "./public/assets/campus_terrain_smooth.dae",
+    "downloadFbxHref": "./public/assets/campus_terrain_smooth.fbx",
+    "previewViewerSource": "./public/assets/campus_terrain_smooth.dae"
+  }
+}

@@ -1,0 +1,1817 @@
+{
+  "schema_version": "1.0",
+  "phase": "5C",
+  "target_area_id": "engineering_building_1",
+  "status": "complete",
+  "purpose": "Clean low-detail MVP facade model prioritizing architectural believability over raw detection count.",
+  "input_files_used": {
+    "metric_calibration": "data/processed/target_engineering_building_1/engineering_building_1_metric_calibration.json",
+    "calibrated_facade_grid": "data/processed/target_engineering_building_1/engineering_building_1_calibrated_facade_grid.json",
+    "facade_structure_summary": "data/processed/target_engineering_building_1/engineering_building_1_facade_structure_summary.json",
+    "source_reconstruction_dae": "data/processed/target_engineering_building_1/engineering_building_1_50m_reconstruction.dae",
+    "facade_reconstruction_plan": "data/processed/target_engineering_building_1/engineering_building_1_facade_reconstruction_plan.json"
+  },
+  "policy": {
+    "campus_wide_processing": false,
+    "detection_rerun": false,
+    "individual_window_detections_generated": false,
+    "raw_window_detection_count": 157,
+    "low_detail_window_strategy": "Few large horizontal window strips aligned by equal floor heights and facade strip groups.",
+    "floor_count": 5,
+    "equal_floor_heights": true,
+    "facade_bands": "Only between floors; no bands placed through window strips.",
+    "columns": "Only facade_column evidence with confidence >= 0.60.",
+    "roof_elements_added": false,
+    "entrance_canopy_note": "A low entrance canopy is generated as part of the entrance assembly; no roof profile or roof equipment was added."
+  },
+  "calibrated_dimensions": {
+    "true_building_width_m": {
+      "value_m": 96.65,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis long extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "true_building_depth_m": {
+      "value_m": 20.566,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis short extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "true_building_height_m": {
+      "value_m": 15.45,
+      "confidence": 0.88,
+      "derived_from": "GIS_HEIGHT_ATTRIBUTE",
+      "method": "GIS A16 height attribute where available; not derived from footprint geometry.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "calibrated_floor_height_m": {
+      "value_m": 3.09,
+      "confidence": 0.628,
+      "derived_from": "GIS_HEIGHT_ATTRIBUTE_AND_PANORAMA_FLOOR_COUNT",
+      "method": "GIS height divided by panorama-derived consolidated floor count.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ]
+    }
+  },
+  "source_summary": {
+    "phase3b_global_estimates": {
+      "estimated_window_count": {
+        "value": 155,
+        "confidence": 0.653
+      },
+      "estimated_column_count": {
+        "value": 38,
+        "confidence": 0.529
+      },
+      "estimated_floor_count": {
+        "value": 5,
+        "confidence": 0.561
+      },
+      "estimated_entrance_count": {
+        "value": 8,
+        "confidence": 0.391
+      }
+    },
+    "main_entrance_selection": {
+      "element_id": "front_entrance_01",
+      "facade_orientation": "front",
+      "normalized_x": 0.0576,
+      "confidence": 0.438,
+      "selection_policy": "best front entrance candidate promoted for clean MVP readability",
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.entrance_door.front_entrance_door_001"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg"
+      ],
+      "source_panoramas": [
+        "CyUrLg9zUqMf96h1IQjiVA"
+      ]
+    }
+  },
+  "facades": {
+    "front": {
+      "facade_length_m": 96.65,
+      "floor_count": 5,
+      "floor_height_m": 3.09,
+      "strip_groups_per_floor": 3,
+      "window_strip_segments_generated": 20,
+      "high_confidence_columns_generated": 3,
+      "raw_window_grid_prior": {
+        "columns": 9,
+        "rows": 5
+      },
+      "raw_column_candidates_above_0_5": 7,
+      "column_confidence_threshold_used": 0.6
+    },
+    "rear": {
+      "facade_length_m": 96.65,
+      "floor_count": 5,
+      "floor_height_m": 3.09,
+      "strip_groups_per_floor": 3,
+      "window_strip_segments_generated": 20,
+      "high_confidence_columns_generated": 3,
+      "raw_window_grid_prior": {
+        "columns": 8,
+        "rows": 5
+      },
+      "raw_column_candidates_above_0_5": 6,
+      "column_confidence_threshold_used": 0.6
+    },
+    "left": {
+      "facade_length_m": 20.566,
+      "floor_count": 5,
+      "floor_height_m": 3.09,
+      "strip_groups_per_floor": 1,
+      "window_strip_segments_generated": 5,
+      "high_confidence_columns_generated": 2,
+      "raw_window_grid_prior": {
+        "columns": 9,
+        "rows": 3
+      },
+      "raw_column_candidates_above_0_5": 4,
+      "column_confidence_threshold_used": 0.6
+    },
+    "right": {
+      "facade_length_m": 20.566,
+      "floor_count": 5,
+      "floor_height_m": 3.09,
+      "strip_groups_per_floor": 1,
+      "window_strip_segments_generated": 5,
+      "high_confidence_columns_generated": 2,
+      "raw_window_grid_prior": {
+        "columns": 9,
+        "rows": 5
+      },
+      "raw_column_candidates_above_0_5": 6,
+      "column_confidence_threshold_used": 0.6
+    }
+  },
+  "module_counts": {
+    "high_confidence_facade_column": 10,
+    "horizontal_window_strip": 50,
+    "interfloor_band": 16,
+    "main_entrance_with_canopy": 1
+  },
+  "modules": [
+    {
+      "element_id": "front_column_03",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "front",
+      "confidence": 0.644,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.facade_column.front_facade_column_005"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/04_CZ6uKqjeWpeRWow48QJLNw_front_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/21_hoFdSyxLm9nNTYxnJBWd0w_corner_front_right_b_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/24_rveuweU8ibwA3H1G4sH-pQ_corner_front_right_b_M.jpg"
+      ],
+      "source_panoramas": [
+        "CZ6uKqjeWpeRWow48QJLNw",
+        "hoFdSyxLm9nNTYxnJBWd0w",
+        "lj3pxC8axl3sFwG7Y2hdIw",
+        "rveuweU8ibwA3H1G4sH-pQ"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 21.601,
+        "width": 0.48,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "front_column_04",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "front",
+      "confidence": 0.644,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.facade_column.front_facade_column_008"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/04_CZ6uKqjeWpeRWow48QJLNw_front_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/21_hoFdSyxLm9nNTYxnJBWd0w_corner_front_right_b_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/24_rveuweU8ibwA3H1G4sH-pQ_corner_front_right_b_M.jpg"
+      ],
+      "source_panoramas": [
+        "CZ6uKqjeWpeRWow48QJLNw",
+        "hoFdSyxLm9nNTYxnJBWd0w",
+        "lj3pxC8axl3sFwG7Y2hdIw",
+        "rveuweU8ibwA3H1G4sH-pQ"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 30.106,
+        "width": 0.48,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "front_column_11",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "front",
+      "confidence": 0.658,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.facade_column.front_facade_column_004"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/04_CZ6uKqjeWpeRWow48QJLNw_front_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/24_rveuweU8ibwA3H1G4sH-pQ_corner_front_right_b_M.jpg"
+      ],
+      "source_panoramas": [
+        "CZ6uKqjeWpeRWow48QJLNw",
+        "CyUrLg9zUqMf96h1IQjiVA",
+        "VYGx4NogsBqdGsrkA8-6uA",
+        "rveuweU8ibwA3H1G4sH-pQ"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 89.769,
+        "width": 0.48,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "front_floor_01_window_strip_01",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 10.0,
+        "x_end": 21.081,
+        "width": 11.081,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_01_window_strip_02",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 22.121,
+        "x_end": 29.586,
+        "width": 7.465,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_01_window_strip_03",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 37.55,
+        "x_end": 59.1,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_01_window_strip_04",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.1,
+        "x_end": 86.65,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_02_window_strip_05",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 10.0,
+        "x_end": 21.081,
+        "width": 11.081,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_02_window_strip_06",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 22.121,
+        "x_end": 29.586,
+        "width": 7.465,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_02_window_strip_07",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 37.55,
+        "x_end": 59.1,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_02_window_strip_08",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.1,
+        "x_end": 86.65,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_03_window_strip_09",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 10.0,
+        "x_end": 21.081,
+        "width": 11.081,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_03_window_strip_10",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 22.121,
+        "x_end": 29.586,
+        "width": 7.465,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_03_window_strip_11",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 37.55,
+        "x_end": 59.1,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_03_window_strip_12",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.1,
+        "x_end": 86.65,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_04_window_strip_13",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 10.0,
+        "x_end": 21.081,
+        "width": 11.081,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_04_window_strip_14",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 22.121,
+        "x_end": 29.586,
+        "width": 7.465,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_04_window_strip_15",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 37.55,
+        "x_end": 59.1,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_04_window_strip_16",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.1,
+        "x_end": 86.65,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_05_window_strip_17",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 10.0,
+        "x_end": 21.081,
+        "width": 11.081,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_05_window_strip_18",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 22.121,
+        "x_end": 29.586,
+        "width": 7.465,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_05_window_strip_19",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 37.55,
+        "x_end": 59.1,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_floor_05_window_strip_20",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "front",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.1,
+        "x_end": 86.65,
+        "width": 21.55,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "front_interfloor_band_01",
+      "element_type": "interfloor_band",
+      "facade_orientation": "front",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 3.09
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "front_interfloor_band_02",
+      "element_type": "interfloor_band",
+      "facade_orientation": "front",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 6.18
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "front_interfloor_band_03",
+      "element_type": "interfloor_band",
+      "facade_orientation": "front",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 9.27
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "front_interfloor_band_04",
+      "element_type": "interfloor_band",
+      "facade_orientation": "front",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 12.36
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "clean_main_entrance",
+      "element_type": "main_entrance_with_canopy",
+      "facade_orientation": "front",
+      "confidence": 0.438,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.front.entrance_door.front_entrance_door_001"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg"
+      ],
+      "source_panoramas": [
+        "CyUrLg9zUqMf96h1IQjiVA"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 5.567,
+        "door_width": 4.6,
+        "door_height": 2.65,
+        "canopy_depth": 1.85
+      },
+      "note": "best front entrance candidate promoted for clean MVP readability"
+    },
+    {
+      "element_id": "rear_column_05",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "rear",
+      "confidence": 0.658,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.facade_column.rear_facade_column_007"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/07_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/09_ianVIBLgE5RJ45UgQ6ckMQ_rear_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/10_U6J1IHRtDVDMKsS7TL5qwg_rear_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/25_1mrcz2AMIpxqpSdUqplnvw_corner_rear_left_b_M.jpg"
+      ],
+      "source_panoramas": [
+        "1mrcz2AMIpxqpSdUqplnvw",
+        "BqniVTHOxnrhfXubSLpWYw",
+        "U6J1IHRtDVDMKsS7TL5qwg",
+        "ianVIBLgE5RJ45UgQ6ckMQ"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 8.583,
+        "width": 0.48,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "rear_column_02",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "rear",
+      "confidence": 0.663,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.facade_column.rear_facade_column_002"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/06_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/08_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/09_ianVIBLgE5RJ45UgQ6ckMQ_rear_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/22_SHikSfqaoRn3EjobAEN03Q_corner_rear_left_r_M.jpg"
+      ],
+      "source_panoramas": [
+        "LkUXLzlHRdt4GUdDy-lbUg",
+        "SHikSfqaoRn3EjobAEN03Q",
+        "ianVIBLgE5RJ45UgQ6ckMQ",
+        "ulzlhPD7YHWrqTP701_a3A"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 34.291,
+        "width": 0.48,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "rear_column_03",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "rear",
+      "confidence": 0.661,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.facade_column.rear_facade_column_003"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/06_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/08_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/09_ianVIBLgE5RJ45UgQ6ckMQ_rear_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/22_SHikSfqaoRn3EjobAEN03Q_corner_rear_left_r_M.jpg"
+      ],
+      "source_panoramas": [
+        "LkUXLzlHRdt4GUdDy-lbUg",
+        "SHikSfqaoRn3EjobAEN03Q",
+        "ianVIBLgE5RJ45UgQ6ckMQ",
+        "ulzlhPD7YHWrqTP701_a3A"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 50.625,
+        "width": 0.48,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "rear_floor_01_window_strip_01",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 9.103,
+        "x_end": 30.883,
+        "width": 21.781,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_01_window_strip_02",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 36.883,
+        "x_end": 50.105,
+        "width": 13.222,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_01_window_strip_03",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 51.145,
+        "x_end": 59.767,
+        "width": 8.621,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_01_window_strip_04",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.767,
+        "x_end": 88.65,
+        "width": 22.883,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_02_window_strip_05",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 9.103,
+        "x_end": 30.883,
+        "width": 21.781,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_02_window_strip_06",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 36.883,
+        "x_end": 50.105,
+        "width": 13.222,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_02_window_strip_07",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 51.145,
+        "x_end": 59.767,
+        "width": 8.621,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_02_window_strip_08",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.767,
+        "x_end": 88.65,
+        "width": 22.883,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_03_window_strip_09",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 9.103,
+        "x_end": 30.883,
+        "width": 21.781,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_03_window_strip_10",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 36.883,
+        "x_end": 50.105,
+        "width": 13.222,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_03_window_strip_11",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 51.145,
+        "x_end": 59.767,
+        "width": 8.621,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_03_window_strip_12",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.767,
+        "x_end": 88.65,
+        "width": 22.883,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_04_window_strip_13",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 9.103,
+        "x_end": 30.883,
+        "width": 21.781,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_04_window_strip_14",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 36.883,
+        "x_end": 50.105,
+        "width": 13.222,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_04_window_strip_15",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 51.145,
+        "x_end": 59.767,
+        "width": 8.621,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_04_window_strip_16",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.767,
+        "x_end": 88.65,
+        "width": 22.883,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_05_window_strip_17",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 9.103,
+        "x_end": 30.883,
+        "width": 21.781,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_05_window_strip_18",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 36.883,
+        "x_end": 50.105,
+        "width": 13.222,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_05_window_strip_19",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 51.145,
+        "x_end": 59.767,
+        "width": 8.621,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_floor_05_window_strip_20",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "rear",
+      "confidence": 0.625,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 65.767,
+        "x_end": 88.65,
+        "width": 22.883,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "rear_interfloor_band_01",
+      "element_type": "interfloor_band",
+      "facade_orientation": "rear",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 3.09
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "rear_interfloor_band_02",
+      "element_type": "interfloor_band",
+      "facade_orientation": "rear",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 6.18
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "rear_interfloor_band_03",
+      "element_type": "interfloor_band",
+      "facade_orientation": "rear",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 9.27
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "rear_interfloor_band_04",
+      "element_type": "interfloor_band",
+      "facade_orientation": "rear",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 96.65,
+        "height": 0.14,
+        "height_above_base": 12.36
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "left_column_03",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "left",
+      "confidence": 0.72,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.facade_column.left_facade_column_008"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/11_6MQC1UOssZjQETDFBJHZ_Q_left_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/12_X8S1mLkr6FNhuGYTIAsatA_left_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/14_TbtmY_kPlF7kK49X92mfgg_left_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/25_1mrcz2AMIpxqpSdUqplnvw_corner_rear_left_b_M.jpg"
+      ],
+      "source_panoramas": [
+        "1mrcz2AMIpxqpSdUqplnvw",
+        "6MQC1UOssZjQETDFBJHZ_Q",
+        "TbtmY_kPlF7kK49X92mfgg",
+        "X8S1mLkr6FNhuGYTIAsatA"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 3.574,
+        "width": 0.34,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "left_column_05",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "left",
+      "confidence": 0.677,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.facade_column.left_facade_column_005"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/11_6MQC1UOssZjQETDFBJHZ_Q_left_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/12_X8S1mLkr6FNhuGYTIAsatA_left_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/15_1n5TACo5i7bibwEHxqZ-Lw_left_l_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/22_SHikSfqaoRn3EjobAEN03Q_corner_rear_left_r_M.jpg"
+      ],
+      "source_panoramas": [
+        "1n5TACo5i7bibwEHxqZ-Lw",
+        "6MQC1UOssZjQETDFBJHZ_Q",
+        "SHikSfqaoRn3EjobAEN03Q",
+        "X8S1mLkr6FNhuGYTIAsatA"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 7.428,
+        "width": 0.34,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "left_floor_01_window_strip_01",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "left",
+      "confidence": 0.632,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 7.948,
+        "x_end": 17.366,
+        "width": 9.418,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "left_floor_02_window_strip_02",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "left",
+      "confidence": 0.632,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 7.948,
+        "x_end": 17.366,
+        "width": 9.418,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "left_floor_03_window_strip_03",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "left",
+      "confidence": 0.632,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 7.948,
+        "x_end": 17.366,
+        "width": 9.418,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "left_floor_04_window_strip_04",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "left",
+      "confidence": 0.632,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 7.948,
+        "x_end": 17.366,
+        "width": 9.418,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "left_floor_05_window_strip_05",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "left",
+      "confidence": 0.632,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 7.948,
+        "x_end": 17.366,
+        "width": 9.418,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "left_interfloor_band_01",
+      "element_type": "interfloor_band",
+      "facade_orientation": "left",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 3.09
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "left_interfloor_band_02",
+      "element_type": "interfloor_band",
+      "facade_orientation": "left",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 6.18
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "left_interfloor_band_03",
+      "element_type": "interfloor_band",
+      "facade_orientation": "left",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 9.27
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "left_interfloor_band_04",
+      "element_type": "interfloor_band",
+      "facade_orientation": "left",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 12.36
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "right_column_01",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "right",
+      "confidence": 0.647,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.facade_column.right_facade_column_009"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/16_jfWbN2_nftztQAeOLhmRVw_right_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/17_pvtSNtXEQb3tUEXXK6hFFg_right_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/19_cFS3iJQB67dWHGZj8l32hw_right_b_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/23_cFS3iJQB67dWHGZj8l32hw_corner_front_right_b_M.jpg"
+      ],
+      "source_panoramas": [
+        "cFS3iJQB67dWHGZj8l32hw",
+        "jfWbN2_nftztQAeOLhmRVw",
+        "pvtSNtXEQb3tUEXXK6hFFg"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 0.847,
+        "width": 0.34,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "right_column_07",
+      "element_type": "high_confidence_facade_column",
+      "facade_orientation": "right",
+      "confidence": 0.71,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.facade_column.right_facade_column_001"
+      ],
+      "source_image_references": [
+        "data/processed/target_engineering_building_1/phase3a_facade_images/17_pvtSNtXEQb3tUEXXK6hFFg_right_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/18_hoFdSyxLm9nNTYxnJBWd0w_right_b_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/19_cFS3iJQB67dWHGZj8l32hw_right_b_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/20_9RI-oOk1MnvFMZfodZyT0A_right_f_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/21_hoFdSyxLm9nNTYxnJBWd0w_corner_front_right_b_M.jpg",
+        "data/processed/target_engineering_building_1/phase3a_facade_images/23_cFS3iJQB67dWHGZj8l32hw_corner_front_right_b_M.jpg"
+      ],
+      "source_panoramas": [
+        "9RI-oOk1MnvFMZfodZyT0A",
+        "cFS3iJQB67dWHGZj8l32hw",
+        "hoFdSyxLm9nNTYxnJBWd0w",
+        "pvtSNtXEQb3tUEXXK6hFFg"
+      ],
+      "dimensions_m": {
+        "x_along_facade": 14.254,
+        "width": 0.34,
+        "height": 15.45,
+        "depth": 0.26
+      },
+      "note": "kept because facade column confidence >= 0.60"
+    },
+    {
+      "element_id": "right_floor_01_window_strip_01",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "right",
+      "confidence": 0.613,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 3.2,
+        "x_end": 13.734,
+        "width": 10.534,
+        "height": 1.06,
+        "height_above_base": 1.792
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "right_floor_02_window_strip_02",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "right",
+      "confidence": 0.613,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 3.2,
+        "x_end": 13.734,
+        "width": 10.534,
+        "height": 1.06,
+        "height_above_base": 4.882
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "right_floor_03_window_strip_03",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "right",
+      "confidence": 0.613,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 3.2,
+        "x_end": 13.734,
+        "width": 10.534,
+        "height": 1.06,
+        "height_above_base": 7.972
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "right_floor_04_window_strip_04",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "right",
+      "confidence": 0.613,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 3.2,
+        "x_end": 13.734,
+        "width": 10.534,
+        "height": 1.06,
+        "height_above_base": 11.062
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "right_floor_05_window_strip_05",
+      "element_type": "horizontal_window_strip",
+      "facade_orientation": "right",
+      "confidence": 0.613,
+      "source_evidence_refs": [
+        "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+        "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "x_start": 3.2,
+        "x_end": 13.734,
+        "width": 10.534,
+        "height": 1.06,
+        "height_above_base": 14.152
+      },
+      "note": "clean strip module derived from calibrated facade grid, not individual window detections"
+    },
+    {
+      "element_id": "right_interfloor_band_01",
+      "element_type": "interfloor_band",
+      "facade_orientation": "right",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 3.09
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "right_interfloor_band_02",
+      "element_type": "interfloor_band",
+      "facade_orientation": "right",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 6.18
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "right_interfloor_band_03",
+      "element_type": "interfloor_band",
+      "facade_orientation": "right",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 9.27
+      },
+      "note": "band placed only between equal-height floors"
+    },
+    {
+      "element_id": "right_interfloor_band_04",
+      "element_type": "interfloor_band",
+      "facade_orientation": "right",
+      "confidence": 0.628,
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ],
+      "source_image_references": [],
+      "source_panoramas": [],
+      "dimensions_m": {
+        "width": 20.566,
+        "height": 0.14,
+        "height_above_base": 12.36
+      },
+      "note": "band placed only between equal-height floors"
+    }
+  ],
+  "output_meshes": {
+    "CLEAN_FACADE_MATERIAL_PANELS": {
+      "material": "clean_facade_panel",
+      "vertices": 16,
+      "triangles": 8
+    },
+    "CLEAN_HORIZONTAL_WINDOW_STRIPS": {
+      "material": "clean_window_strip",
+      "vertices": 200,
+      "triangles": 100
+    },
+    "CLEAN_WINDOW_STRIP_FRAMES": {
+      "material": "clean_window_frame",
+      "vertices": 800,
+      "triangles": 400
+    },
+    "CLEAN_INTERFLOOR_BANDS": {
+      "material": "clean_floor_band",
+      "vertices": 64,
+      "triangles": 32
+    },
+    "CLEAN_HIGH_CONFIDENCE_COLUMNS": {
+      "material": "clean_high_conf_column",
+      "vertices": 200,
+      "triangles": 100
+    },
+    "CLEAN_MAIN_ENTRANCE": {
+      "material": "clean_entrance_glass",
+      "vertices": 4,
+      "triangles": 2
+    },
+    "CLEAN_MAIN_ENTRANCE_FRAME": {
+      "material": "clean_entrance_frame",
+      "vertices": 56,
+      "triangles": 28
+    },
+    "CLEAN_MAIN_ENTRANCE_CANOPY": {
+      "material": "clean_entrance_canopy",
+      "vertices": 20,
+      "triangles": 10
+    }
+  },
+  "outputs": {
+    "dae": {
+      "path": "data/processed/target_engineering_building_1/engineering_building_1_facade_clean_lowdetail.dae",
+      "size_bytes": 106972,
+      "geometry_count": 19
+    },
+    "fbx": {
+      "path": "data/processed/target_engineering_building_1/engineering_building_1_facade_clean_lowdetail.fbx",
+      "size_bytes": 89802,
+      "geometry_count": 19
+    },
+    "preview": {
+      "path": "data/processed/target_engineering_building_1/engineering_building_1_facade_clean_lowdetail_preview.png",
+      "size_bytes": 385662
+    }
+  }
+}

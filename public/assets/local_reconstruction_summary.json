@@ -1,0 +1,43 @@
+{
+  "target_area_id": "target_engineering_building_1",
+  "target_scope": "engineering_building_1_50m_validation_zone",
+  "target_center_wgs84": {
+    "latitude": 33.457238,
+    "longitude": 126.5655647,
+    "crs": "EPSG:4326"
+  },
+  "radius_m": 50.0,
+  "validation_zone_policy": "All roads, buildings, trees, entrances, and street lights are clipped or filtered to the 50m validation circle. Campus geometry outside this radius is excluded from local outputs.",
+  "road_source": "combined_verified_roads",
+  "local_feature_counts": {
+    "buildings": 2,
+    "roads": 7,
+    "parcels": 1,
+    "terrain": 0,
+    "object_evidence": 5,
+    "trees": 1,
+    "entrances": 3,
+    "street_lights": 1
+  },
+  "outputs": {
+    "target_object_manifest": "data/raw/visual/target_engineering_building_1/metadata/target_object_manifest.json",
+    "visual_evidence_checklist": "data/raw/visual/target_engineering_building_1/metadata/visual_evidence_checklist.json",
+    "small_area_reconstruction_test_plan": "data/raw/visual/target_engineering_building_1/metadata/small_area_reconstruction_test_plan.md",
+    "validation_zone_geojson": "data/processed/target_engineering_building_1/engineering_building_1_50m_validation_zone.geojson",
+    "buildings_50m_geojson": "data/processed/target_engineering_building_1/buildings_50m.geojson",
+    "roads_50m_geojson": "data/processed/target_engineering_building_1/roads_50m.geojson",
+    "parcels_50m_geojson": "data/processed/target_engineering_building_1/parcels_50m.geojson",
+    "terrain_50m_geojson": "data/processed/target_engineering_building_1/terrain_50m.geojson",
+    "object_evidence_50m_json": "data/processed/target_engineering_building_1/object_evidence_50m.json",
+    "engineering_building_1_50m_reconstruction_dae": "data/processed/target_engineering_building_1/engineering_building_1_50m_reconstruction.dae",
+    "engineering_building_1_50m_reconstruction_fbx": "data/processed/target_engineering_building_1/engineering_building_1_50m_reconstruction.fbx",
+    "target_engineering_building_1_validation_dae": "data/processed/target_engineering_building_1/target_engineering_building_1_validation.dae",
+    "target_engineering_building_1_validation_fbx": "data/processed/target_engineering_building_1/target_engineering_building_1_validation.fbx"
+  },
+  "sketchup_validation": {
+    "dae_geometry_count": 11,
+    "fbx_geometry_count": 11,
+    "dae_size_bytes": 44150,
+    "fbx_size_bytes": 34205
+  }
+}

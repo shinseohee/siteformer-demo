@@ -1,0 +1,328 @@
+{
+  "site": "SiteFormer Investor Demo Dashboard",
+  "publicUrl": "https://demo.epoae.com",
+  "assetRoot": "./public/assets/",
+  "activeCampusModel": {
+    "dae": "campus_terrain_smooth.dae",
+    "daeUrl": "./public/assets/campus_terrain_smooth.dae",
+    "fbx": "campus_terrain_smooth.fbx",
+    "fbxUrl": "./public/assets/campus_terrain_smooth.fbx",
+    "preview": "campus_terrain_smooth_preview.png",
+    "previewUrl": "./public/assets/campus_terrain_smooth_preview.png",
+    "report": "campus_terrain_smooth_report.json",
+    "reportUrl": "./public/assets/campus_terrain_smooth_report.json"
+  },
+  "generatedAt": "2026-06-30T12:45:45Z",
+  "assetCount": 50,
+  "assets": [
+    {
+      "path": "campus_terrain_smooth.dae",
+      "url": "./public/assets/campus_terrain_smooth.dae",
+      "bytes": 2307556,
+      "type": "dae"
+    },
+    {
+      "path": "campus_terrain_smooth.fbx",
+      "url": "./public/assets/campus_terrain_smooth.fbx",
+      "bytes": 2216386,
+      "type": "fbx"
+    },
+    {
+      "path": "campus_terrain_smooth_preview.png",
+      "url": "./public/assets/campus_terrain_smooth_preview.png",
+      "bytes": 430528,
+      "type": "png"
+    },
+    {
+      "path": "campus_terrain_smooth_report.json",
+      "url": "./public/assets/campus_terrain_smooth_report.json",
+      "bytes": 5748,
+      "type": "json"
+    },
+    {
+      "path": "deployment_asset_manifest.json",
+      "url": "./public/assets/deployment_asset_manifest.json",
+      "bytes": 11192,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_actual_geometry_vs_real_comparison.png",
+      "url": "./public/assets/engineering_building_1_actual_geometry_vs_real_comparison.png",
+      "bytes": 2314913,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_assets_preview.png",
+      "url": "./public/assets/engineering_building_1_assets_preview.png",
+      "bytes": 164859,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_bay_analysis.json",
+      "url": "./public/assets/engineering_building_1_bay_analysis.json",
+      "bytes": 26530,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_calibrated_overlay.png",
+      "url": "./public/assets/engineering_building_1_calibrated_overlay.png",
+      "bytes": 69800,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_core_detection.json",
+      "url": "./public/assets/engineering_building_1_core_detection.json",
+      "bytes": 11396,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_corner_contact_sheet.png",
+      "url": "./public/assets/engineering_building_1_corner_contact_sheet.png",
+      "bytes": 2494153,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_facade_clean_lowdetail.dae",
+      "url": "./public/assets/engineering_building_1_facade_clean_lowdetail.dae",
+      "bytes": 106972,
+      "type": "dae"
+    },
+    {
+      "path": "engineering_building_1_facade_clean_lowdetail.fbx",
+      "url": "./public/assets/engineering_building_1_facade_clean_lowdetail.fbx",
+      "bytes": 89802,
+      "type": "fbx"
+    },
+    {
+      "path": "engineering_building_1_facade_clean_lowdetail_preview.png",
+      "url": "./public/assets/engineering_building_1_facade_clean_lowdetail_preview.png",
+      "bytes": 385662,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_facade_clean_lowdetail_report.json",
+      "url": "./public/assets/engineering_building_1_facade_clean_lowdetail_report.json",
+      "bytes": 69880,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_facade_preview_corner.png",
+      "url": "./public/assets/engineering_building_1_facade_preview_corner.png",
+      "bytes": 398730,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_facade_preview_front.png",
+      "url": "./public/assets/engineering_building_1_facade_preview_front.png",
+      "bytes": 277930,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_facade_reconstruction_overlay.png",
+      "url": "./public/assets/engineering_building_1_facade_reconstruction_overlay.png",
+      "bytes": 92118,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_facade_regularized.dae",
+      "url": "./public/assets/engineering_building_1_facade_regularized.dae",
+      "bytes": 217207,
+      "type": "dae"
+    },
+    {
+      "path": "engineering_building_1_facade_regularized.fbx",
+      "url": "./public/assets/engineering_building_1_facade_regularized.fbx",
+      "bytes": 201820,
+      "type": "fbx"
+    },
+    {
+      "path": "engineering_building_1_facade_structure_summary.json",
+      "url": "./public/assets/engineering_building_1_facade_structure_summary.json",
+      "bytes": 22457,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_facade_validation_report.json",
+      "url": "./public/assets/engineering_building_1_facade_validation_report.json",
+      "bytes": 385720,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_facade_wireframe.png",
+      "url": "./public/assets/engineering_building_1_facade_wireframe.png",
+      "bytes": 47923,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_front_contact_sheet.png",
+      "url": "./public/assets/engineering_building_1_front_contact_sheet.png",
+      "bytes": 2577439,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_full_building_isometric.png",
+      "url": "./public/assets/engineering_building_1_full_building_isometric.png",
+      "bytes": 535396,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_full_building_perspective.png",
+      "url": "./public/assets/engineering_building_1_full_building_perspective.png",
+      "bytes": 506629,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_high_fidelity_facade_front.png",
+      "url": "./public/assets/engineering_building_1_high_fidelity_facade_front.png",
+      "bytes": 266917,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_left_contact_sheet.png",
+      "url": "./public/assets/engineering_building_1_left_contact_sheet.png",
+      "bytes": 3097771,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_mass_reconstruction.dae",
+      "url": "./public/assets/engineering_building_1_mass_reconstruction.dae",
+      "bytes": 281234,
+      "type": "dae"
+    },
+    {
+      "path": "engineering_building_1_mass_reconstruction.fbx",
+      "url": "./public/assets/engineering_building_1_mass_reconstruction.fbx",
+      "bytes": 264882,
+      "type": "fbx"
+    },
+    {
+      "path": "engineering_building_1_mass_reconstruction_aerial.png",
+      "url": "./public/assets/engineering_building_1_mass_reconstruction_aerial.png",
+      "bytes": 159247,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_mass_reconstruction_front.png",
+      "url": "./public/assets/engineering_building_1_mass_reconstruction_front.png",
+      "bytes": 260632,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_mass_report.json",
+      "url": "./public/assets/engineering_building_1_mass_report.json",
+      "bytes": 24806,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_mass_vs_evidence_sheet.png",
+      "url": "./public/assets/engineering_building_1_mass_vs_evidence_sheet.png",
+      "bytes": 3005320,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_metric_calibration.json",
+      "url": "./public/assets/engineering_building_1_metric_calibration.json",
+      "bytes": 57613,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_rear_contact_sheet.png",
+      "url": "./public/assets/engineering_building_1_rear_contact_sheet.png",
+      "bytes": 2347412,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_right_contact_sheet.png",
+      "url": "./public/assets/engineering_building_1_right_contact_sheet.png",
+      "bytes": 2391156,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_structural_grid.json",
+      "url": "./public/assets/engineering_building_1_structural_grid.json",
+      "bytes": 21753,
+      "type": "json"
+    },
+    {
+      "path": "engineering_building_1_structural_rhythm_overlay.png",
+      "url": "./public/assets/engineering_building_1_structural_rhythm_overlay.png",
+      "bytes": 173193,
+      "type": "png"
+    },
+    {
+      "path": "engineering_building_1_visual_evidence_package.json",
+      "url": "./public/assets/engineering_building_1_visual_evidence_package.json",
+      "bytes": 173681,
+      "type": "json"
+    },
+    {
+      "path": "jeju_national_university_combined_road_validation/combined_road_validation.png",
+      "url": "./public/assets/jeju_national_university_combined_road_validation/combined_road_validation.png",
+      "bytes": 361032,
+      "type": "png"
+    },
+    {
+      "path": "jeju_national_university_combined_road_validation/validation_scene_3d_view.png",
+      "url": "./public/assets/jeju_national_university_combined_road_validation/validation_scene_3d_view.png",
+      "bytes": 1192768,
+      "type": "png"
+    },
+    {
+      "path": "jeju_national_university_spatial_validation/validation_scene_preview.png",
+      "url": "./public/assets/jeju_national_university_spatial_validation/validation_scene_preview.png",
+      "bytes": 264806,
+      "type": "png"
+    },
+    {
+      "path": "local_reconstruction_summary.json",
+      "url": "./public/assets/local_reconstruction_summary.json",
+      "bytes": 2441,
+      "type": "json"
+    },
+    {
+      "path": "phase3a_facade_images/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+      "url": "./public/assets/phase3a_facade_images/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+      "bytes": 175010,
+      "type": "jpg"
+    },
+    {
+      "path": "phase3a_facade_images/06_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+      "url": "./public/assets/phase3a_facade_images/06_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+      "bytes": 167847,
+      "type": "jpg"
+    },
+    {
+      "path": "phase3a_facade_images/11_6MQC1UOssZjQETDFBJHZ_Q_left_l_M.jpg",
+      "url": "./public/assets/phase3a_facade_images/11_6MQC1UOssZjQETDFBJHZ_Q_left_l_M.jpg",
+      "bytes": 302646,
+      "type": "jpg"
+    },
+    {
+      "path": "phase3a_facade_images/16_jfWbN2_nftztQAeOLhmRVw_right_f_M.jpg",
+      "url": "./public/assets/phase3a_facade_images/16_jfWbN2_nftztQAeOLhmRVw_right_f_M.jpg",
+      "bytes": 163102,
+      "type": "jpg"
+    },
+    {
+      "path": "phase3a_facade_images/21_hoFdSyxLm9nNTYxnJBWd0w_corner_front_right_b_M.jpg",
+      "url": "./public/assets/phase3a_facade_images/21_hoFdSyxLm9nNTYxnJBWd0w_corner_front_right_b_M.jpg",
+      "bytes": 218434,
+      "type": "jpg"
+    },
+    {
+      "path": "renders/engineering_building_1_assets_perspective.png",
+      "url": "./public/assets/renders/engineering_building_1_assets_perspective.png",
+      "bytes": 653938,
+      "type": "png"
+    }
+  ],
+  "missingAssets": [],
+  "deploymentAudit": {
+    "allAssetsUsePublicAssetRoot": true,
+    "missingFiles": 0,
+    "activeCampusAssetFamilies": [
+      "campus_terrain_smooth"
+    ],
+    "obsoleteCampusOrSiteReferences": 0
+  }
+}

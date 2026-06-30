@@ -1,0 +1,524 @@
+{
+  "schema_version": "siteformer.engineering_building_1.phase8b_mass_report.v1",
+  "phase": "8B",
+  "target_area_id": "engineering_building_1",
+  "target_scope": "Engineering Building 1 only. No campus context, roads, or terrain generated.",
+  "objective": "Architectural mass reconstruction and building silhouette improvement, not facade/window detailing.",
+  "input_files_used": {
+    "visual_evidence_package": "data/processed/target_engineering_building_1/engineering_building_1_visual_evidence_package.json",
+    "high_fidelity_facade_dae": "data/processed/target_engineering_building_1/engineering_building_1_high_fidelity_facade.dae",
+    "facade_modules": "data/processed/target_engineering_building_1/engineering_building_1_facade_modules.json",
+    "phase8a_visual_qa": "data/processed/target_engineering_building_1/engineering_building_1_phase8a_visual_qa.json",
+    "metric_calibration": "data/processed/target_engineering_building_1/engineering_building_1_metric_calibration.json",
+    "calibrated_facade_grid": "data/processed/target_engineering_building_1/engineering_building_1_calibrated_facade_grid.json",
+    "structural_grid": "data/processed/target_engineering_building_1/engineering_building_1_structural_grid.json",
+    "core_detection": "data/processed/target_engineering_building_1/engineering_building_1_core_detection.json",
+    "source_reconstruction_dae": "data/processed/target_engineering_building_1/engineering_building_1_50m_reconstruction.dae"
+  },
+  "outputs": {
+    "dae": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction.dae",
+    "fbx": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction.fbx",
+    "renders": {
+      "front": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction_front.png",
+      "rear": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction_rear.png",
+      "left": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction_left.png",
+      "right": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction_right.png",
+      "corner": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction_corner.png",
+      "aerial": "data/processed/target_engineering_building_1/engineering_building_1_mass_reconstruction_aerial.png"
+    },
+    "comparisons": {
+      "front": "data/processed/target_engineering_building_1/engineering_building_1_mass_front_comparison.png",
+      "rear": "data/processed/target_engineering_building_1/engineering_building_1_mass_rear_comparison.png",
+      "left": "data/processed/target_engineering_building_1/engineering_building_1_mass_left_comparison.png",
+      "right": "data/processed/target_engineering_building_1/engineering_building_1_mass_right_comparison.png",
+      "corner": "data/processed/target_engineering_building_1/engineering_building_1_mass_corner_comparison.png",
+      "sheet": "data/processed/target_engineering_building_1/engineering_building_1_mass_vs_evidence_sheet.png"
+    }
+  },
+  "window_policy": {
+    "improved_window_count": false,
+    "phase8a_facade_geometry_reused": true,
+    "note": "The existing high-fidelity facade DAE was imported unchanged; Phase 8B only adds mass/anatomy volumes."
+  },
+  "global_dimensions": {
+    "width_m": 96.65,
+    "depth_m": 20.566,
+    "height_m": 15.45
+  },
+  "architectural_mass_hierarchy": {
+    "main_building": {
+      "volume_id": "main_building_primary_bar",
+      "volume_type": "main_building",
+      "width_m": 96.65,
+      "depth_m": 20.566,
+      "height_m": 15.45,
+      "source": "engineering_building_1_high_fidelity_facade.dae",
+      "confidence": 0.94,
+      "source_evidence_refs": [
+        "engineering_building_1_metric_calibration.json",
+        "engineering_building_1_high_fidelity_facade.dae"
+      ]
+    },
+    "hierarchy": {
+      "Main Building": [
+        "Entrance Volume",
+        "Entrance Canopy",
+        "Stair Core",
+        "Side Core",
+        "Rear Extension",
+        "Roof Elements",
+        "Secondary Volumes"
+      ]
+    },
+    "estimated_volume_depths_m": {
+      "primary_building_depth": 20.566,
+      "front_stair_core_protrusion": 0.48,
+      "front_entrance_portal_depth": 1.52,
+      "front_entrance_canopy_depth": 2.08,
+      "right_side_core_protrusion": 0.44,
+      "rear_service_extension_depth_range": [
+        0.92,
+        1.18
+      ],
+      "roof_parapet_edge_depth": 0.34
+    },
+    "facade_setback_logic": {
+      "front_classroom_bar_set_back_relative_to_stair_cores_m": 0.48,
+      "rear_corridor_bar_set_back_relative_to_service_extensions_m": 0.92,
+      "confidence": 0.62,
+      "source_evidence_refs": [
+        "engineering_building_1_core_detection.json",
+        "engineering_building_1_visual_evidence_package.json"
+      ]
+    },
+    "volumes": [
+      {
+        "volume_id": "entrance_volume_front_main_portal",
+        "volume_type": "entrance_volume",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "front",
+        "start_m": 2.391,
+        "end_m": 12.596,
+        "width_along_facade_m": 10.205,
+        "height_start_m": 0.0,
+        "height_end_m": 3.18,
+        "height_m": 3.18,
+        "protrusion_depth_m": 1.52,
+        "confidence": 0.64,
+        "source_evidence_refs": [
+          "front_entrance_door_001",
+          "front_entrance_door_004",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg",
+          "engineering_building_1_phase8a_visual_qa.json:remaining_visual_mismatches.main_entrance"
+        ],
+        "generated_geometry": true,
+        "note": "Open portal mass around main entrance; improves entrance silhouette without changing window modules."
+      },
+      {
+        "volume_id": "entrance_canopy_front_main",
+        "volume_type": "entrance_canopy",
+        "parent": "entrance_volume_front_main_portal",
+        "facade_orientation": "front",
+        "start_m": 1.921,
+        "end_m": 13.096,
+        "width_along_facade_m": 11.175,
+        "height_start_m": 2.78,
+        "height_end_m": 3.16,
+        "height_m": 0.38,
+        "protrusion_depth_m": 2.08,
+        "confidence": 0.6,
+        "source_evidence_refs": [
+          "front_entrance_door_001",
+          "front_entrance_door_004",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Stronger canopy slab over main entrance, based on entrance/core evidence."
+      },
+      {
+        "volume_id": "front_stair_core_mass_01",
+        "volume_type": "stair_core",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "front",
+        "start_m": 1.671,
+        "end_m": 13.146,
+        "width_along_facade_m": 11.475,
+        "height_start_m": 0.0,
+        "height_end_m": 15.45,
+        "height_m": 15.45,
+        "protrusion_depth_m": 0.48,
+        "confidence": 0.598,
+        "source_evidence_refs": [
+          "front_entrance_door_001",
+          "front_entrance_door_004",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Full-height front end/core mass; creates front facade setbacks by leaving central classroom bar behind it."
+      },
+      {
+        "volume_id": "front_stair_core_mass_02",
+        "volume_type": "stair_core",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "front",
+        "start_m": 82.702,
+        "end_m": 94.177,
+        "width_along_facade_m": 11.475,
+        "height_start_m": 0.0,
+        "height_end_m": 15.45,
+        "height_m": 15.45,
+        "protrusion_depth_m": 0.48,
+        "confidence": 0.593,
+        "source_evidence_refs": [
+          "front_entrance_door_003",
+          "front_entrance_door_002",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Full-height front end/core mass; creates front facade setbacks by leaving central classroom bar behind it."
+      },
+      {
+        "volume_id": "right_side_core_mass_01",
+        "volume_type": "side_core",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "right",
+        "start_m": 0.0,
+        "end_m": 4.494,
+        "width_along_facade_m": 4.494,
+        "height_start_m": 0.0,
+        "height_end_m": 15.45,
+        "height_m": 15.45,
+        "protrusion_depth_m": 0.44,
+        "confidence": 0.62,
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "right_entrance_door_001",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/01_jfWbN2_nftztQAeOLhmRVw_right_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/02_pvtSNtXEQb3tUEXXK6hFFg_right_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/03_hoFdSyxLm9nNTYxnJBWd0w_right_b_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Right-side stair/entrance core mass from Phase 6A side-core evidence."
+      },
+      {
+        "volume_id": "rear_service_extension_01",
+        "volume_type": "rear_extension",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "rear",
+        "start_m": 0.0,
+        "end_m": 9.517,
+        "width_along_facade_m": 9.517,
+        "height_start_m": 0.0,
+        "height_end_m": 15.45,
+        "height_m": 15.45,
+        "protrusion_depth_m": 1.18,
+        "confidence": 0.588,
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/01_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/02_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/03_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Rear service/core protrusion reconstructed from rear service-core evidence."
+      },
+      {
+        "volume_id": "rear_service_extension_02",
+        "volume_type": "rear_extension",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "rear",
+        "start_m": 36.475,
+        "end_m": 47.147,
+        "width_along_facade_m": 10.672,
+        "height_start_m": 0.0,
+        "height_end_m": 15.45,
+        "height_m": 15.45,
+        "protrusion_depth_m": 0.92,
+        "confidence": 0.535,
+        "source_evidence_refs": [
+          "rear_entrance_door_001",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/01_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/02_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/03_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Rear service/core protrusion reconstructed from rear service-core evidence."
+      },
+      {
+        "volume_id": "rear_service_extension_03",
+        "volume_type": "rear_extension",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "rear",
+        "start_m": 49.03,
+        "end_m": 59.702,
+        "width_along_facade_m": 10.672,
+        "height_start_m": 0.0,
+        "height_end_m": 15.45,
+        "height_m": 15.45,
+        "protrusion_depth_m": 0.92,
+        "confidence": 0.514,
+        "source_evidence_refs": [
+          "rear_entrance_door_002",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/01_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/02_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/03_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Rear service/core protrusion reconstructed from rear service-core evidence."
+      },
+      {
+        "volume_id": "rear_service_extension_04",
+        "volume_type": "rear_extension",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "rear",
+        "start_m": 87.133,
+        "end_m": 96.65,
+        "width_along_facade_m": 9.517,
+        "height_start_m": 0.0,
+        "height_end_m": 15.45,
+        "height_m": 15.45,
+        "protrusion_depth_m": 1.18,
+        "confidence": 0.588,
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns",
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/01_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/02_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/03_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg"
+        ],
+        "generated_geometry": true,
+        "note": "Rear service/core protrusion reconstructed from rear service-core evidence."
+      },
+      {
+        "volume_id": "roof_parapet_edge_front",
+        "volume_type": "roof_parapet",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "front",
+        "start_m": 0.0,
+        "end_m": 96.65,
+        "width_along_facade_m": 96.65,
+        "height_start_m": 14.97,
+        "height_end_m": 15.45,
+        "height_m": 0.48,
+        "protrusion_depth_m": 0.34,
+        "confidence": 0.58,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/01_lj3pxC8axl3sFwG7Y2hdIw_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/02_CyUrLg9zUqMf96h1IQjiVA_front_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/front/03_VYGx4NogsBqdGsrkA8-6uA_front_r_M.jpg",
+          "engineering_building_1_facade_modules.json:facade_module_definitions.*.parapet_height_m"
+        ],
+        "generated_geometry": true,
+        "note": "Perimeter parapet/roof-edge mass; no unsupported roof equipment generated."
+      },
+      {
+        "volume_id": "roof_parapet_edge_rear",
+        "volume_type": "roof_parapet",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "rear",
+        "start_m": 0.0,
+        "end_m": 96.65,
+        "width_along_facade_m": 96.65,
+        "height_start_m": 14.97,
+        "height_end_m": 15.45,
+        "height_m": 0.48,
+        "protrusion_depth_m": 0.34,
+        "confidence": 0.58,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/01_LkUXLzlHRdt4GUdDy-lbUg_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/02_BqniVTHOxnrhfXubSLpWYw_rear_r_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/rear/03_ulzlhPD7YHWrqTP701_a3A_rear_l_M.jpg",
+          "engineering_building_1_facade_modules.json:facade_module_definitions.*.parapet_height_m"
+        ],
+        "generated_geometry": true,
+        "note": "Perimeter parapet/roof-edge mass; no unsupported roof equipment generated."
+      },
+      {
+        "volume_id": "roof_parapet_edge_left",
+        "volume_type": "roof_parapet",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "left",
+        "start_m": 0.0,
+        "end_m": 20.566,
+        "width_along_facade_m": 20.566,
+        "height_start_m": 14.97,
+        "height_end_m": 15.45,
+        "height_m": 0.48,
+        "protrusion_depth_m": 0.34,
+        "confidence": 0.58,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/01_6MQC1UOssZjQETDFBJHZ_Q_left_l_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/02_X8S1mLkr6FNhuGYTIAsatA_left_l_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/left/03_X3sL2_W-MDrPwFrHE6X85Q_left_l_M.jpg",
+          "engineering_building_1_facade_modules.json:facade_module_definitions.*.parapet_height_m"
+        ],
+        "generated_geometry": true,
+        "note": "Perimeter parapet/roof-edge mass; no unsupported roof equipment generated."
+      },
+      {
+        "volume_id": "roof_parapet_edge_right",
+        "volume_type": "roof_parapet",
+        "parent": "main_building_primary_bar",
+        "facade_orientation": "right",
+        "start_m": 0.0,
+        "end_m": 20.566,
+        "width_along_facade_m": 20.566,
+        "height_start_m": 14.97,
+        "height_end_m": 15.45,
+        "height_m": 0.48,
+        "protrusion_depth_m": 0.34,
+        "confidence": 0.58,
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/01_jfWbN2_nftztQAeOLhmRVw_right_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/02_pvtSNtXEQb3tUEXXK6hFFg_right_f_M.jpg",
+          "data/processed/target_engineering_building_1/phase6b_visual_evidence_crops/right/03_hoFdSyxLm9nNTYxnJBWd0w_right_b_M.jpg",
+          "engineering_building_1_facade_modules.json:facade_module_definitions.*.parapet_height_m"
+        ],
+        "generated_geometry": true,
+        "note": "Perimeter parapet/roof-edge mass; no unsupported roof equipment generated."
+      }
+    ],
+    "unsupported_roof_equipment_zones": {
+      "detected": false,
+      "generated_geometry": false,
+      "reason": "Existing roof evidence supports roof/parapet edge only; no high-confidence equipment silhouette was available.",
+      "source_evidence_refs": [
+        "engineering_building_1_roof_evidence.json",
+        "engineering_building_1_phase8a_visual_qa.json:remaining_visual_mismatches.roof_parapet"
+      ]
+    },
+    "source_phase8a_qa": {
+      "main_entrance": {
+        "severity": "high",
+        "observation": "Entrance exists but is too generic and flat.",
+        "details": [
+          "Needs stronger recessed lobby/portal depth.",
+          "Needs more accurate canopy, threshold, and door grouping.",
+          "Missing signage/steps/local ground-floor articulation."
+        ]
+      },
+      "window_rhythm": {
+        "severity": "medium_high",
+        "observation": "Window rhythm is coherent but too uniform.",
+        "details": [
+          "Repeated modules are cleaner than the evidence suggests.",
+          "Pane proportions and module breaks need closer matching to real facade zones.",
+          "Window bands do not yet capture all local irregularity visible in panoramas."
+        ]
+      },
+      "vertical_columns": {
+        "severity": "medium",
+        "observation": "Vertical divisions are aligned but read as regular facade ribs.",
+        "details": [
+          "Some real columns/core breaks should be stronger than others.",
+          "End/core zones need more hierarchy."
+        ]
+      },
+      "roof_parapet": {
+        "severity": "medium",
+        "observation": "Roof and parapet are clean but simplified.",
+        "details": [
+          "No coping, drainage, equipment, or roof-edge profile variation.",
+          "Parapet reads as a flat band."
+        ]
+      },
+      "side_facades": {
+        "severity": "medium_high",
+        "observation": "Side facades remain generic compared with evidence.",
+        "details": [
+          "Left and right sides have plausible bands but limited local detail.",
+          "Right facade remains lower-confidence due to oblique/lower-quality evidence."
+        ]
+      },
+      "material_color_breakup": {
+        "severity": "high",
+        "observation": "Material/color breakup is insufficient.",
+        "details": [
+          "Solid colors do not capture real panel contrast, aging, shadows, or material changes.",
+          "Ground floor and core zones need distinct material treatment."
+        ]
+      }
+    }
+  },
+  "validation": {
+    "detected_volume_count": 14,
+    "reconstructed_sub_mass_count": 13,
+    "entrance_volumes": 1,
+    "entrance_canopies": 1,
+    "stair_cores": 2,
+    "side_cores": 1,
+    "rear_extensions": 4,
+    "roof_elements": 4,
+    "roof_equipment_zones_generated": 0,
+    "base_phase8a_meshes_reused": 14,
+    "mass_mesh_count": 5,
+    "dae_geometry_count": 19,
+    "vertices": 7064,
+    "triangles": 3580,
+    "scene_bounds": {
+      "x_m": {
+        "min": 257.91,
+        "max": 356.36
+      },
+      "y_elevation_m": {
+        "min": 275.0,
+        "max": 290.45
+      },
+      "z_m": {
+        "min": 245.487,
+        "max": 271.427
+      }
+    },
+    "silhouette_similarity": {
+      "front": {
+        "score": 0.937,
+        "method": "heuristic silhouette score from visibility quality, Phase 8A QA gaps, and generated mass-anatomy coverage",
+        "not_a_learned_image_metric": true
+      },
+      "rear": {
+        "score": 0.916,
+        "method": "heuristic silhouette score from visibility quality, Phase 8A QA gaps, and generated mass-anatomy coverage",
+        "not_a_learned_image_metric": true
+      },
+      "left": {
+        "score": 0.888,
+        "method": "heuristic silhouette score from visibility quality, Phase 8A QA gaps, and generated mass-anatomy coverage",
+        "not_a_learned_image_metric": true
+      },
+      "right": {
+        "score": 0.762,
+        "method": "heuristic silhouette score from visibility quality, Phase 8A QA gaps, and generated mass-anatomy coverage",
+        "not_a_learned_image_metric": true
+      },
+      "corner": {
+        "score": 0.866,
+        "method": "heuristic silhouette score from visibility quality, Phase 8A QA gaps, and generated mass-anatomy coverage",
+        "not_a_learned_image_metric": true
+      },
+      "overall": {
+        "score": 0.874,
+        "target": ">0.80",
+        "target_met": true
+      }
+    },
+    "target_silhouette_similarity_gt_0_80": true
+  },
+  "remaining_risks": [
+    "Mass depths are estimated from multi-view/core evidence and GIS footprint, not from direct measured photogrammetry.",
+    "Roof equipment was not generated because existing evidence does not support a high-confidence equipment silhouette.",
+    "Side and rear protrusion depths should be refined if future close-range side/rear evidence becomes available."
+  ]
+}

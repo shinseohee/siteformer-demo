@@ -1,0 +1,1466 @@
+{
+  "schema_version": "siteformer.engineering_building_1_metric_calibration.v1",
+  "phase": "4B",
+  "target_area_id": "target_engineering_building_1",
+  "target": "Jeju National University Engineering Building 1",
+  "purpose": "Metric calibration of facade blueprint dimensions against Engineering Building 1 GIS footprint.",
+  "no_geometry_generated": true,
+  "no_dae_generated": true,
+  "no_fbx_generated": true,
+  "input_files_used": {
+    "facade_reconstruction_plan": "data/processed/target_engineering_building_1/engineering_building_1_facade_reconstruction_plan.json",
+    "facade_structure_summary": "data/processed/target_engineering_building_1/engineering_building_1_facade_structure_summary.json",
+    "facade_layout_report": "data/processed/target_engineering_building_1/engineering_building_1_facade_layout_report.json",
+    "best_front_views": "data/processed/target_engineering_building_1/engineering_building_1_best_front_views.json",
+    "best_side_views": "data/processed/target_engineering_building_1/engineering_building_1_best_side_views.json",
+    "gis_footprint": "data/processed/target_engineering_building_1/buildings_50m.geojson"
+  },
+  "calibration_policy": {
+    "primary_scale_reference": "GIS footprint principal-axis dimensions",
+    "layout_reference": "Panorama-derived consolidated facade grid from Phase 3B/4A",
+    "dimension_source_labels": {
+      "GIS_FOOTPRINT": "metric scale from Engineering Building 1 footprint geometry",
+      "GIS_HEIGHT_ATTRIBUTE": "height attribute from GIS building record",
+      "PANORAMA_LAYOUT": "layout count/position from panorama evidence",
+      "GIS_SCALE_AND_PANORAMA_LAYOUT": "panorama normalized layout scaled into meters by GIS footprint dimensions",
+      "PANORAMA_BLUEPRINT_PRIOR": "Phase 4A prior, not directly calibrated by footprint scale"
+    }
+  },
+  "gis_footprint_metrics": {
+    "source_file": "data/processed/target_engineering_building_1/buildings_50m.geojson",
+    "building_name": "공과대학1호관(8-1호)",
+    "height_attribute_A16_m": 15.45,
+    "floor_count_attribute_A26": 3,
+    "footprint_area_m2": 1657.061,
+    "centroid_local_m": {
+      "x": 306.813033,
+      "y": 257.999886,
+      "crs": "SITE_LOCAL_M"
+    },
+    "axis_aligned_bounds_m": {
+      "min_x": 257.827337,
+      "min_y": 248.454476,
+      "max_x": 354.357845,
+      "max_y": 267.125916
+    },
+    "principal_axes": {
+      "long_axis_unit_xy": {
+        "x": 0.999774,
+        "y": -0.02126
+      },
+      "short_axis_unit_xy": {
+        "x": 0.02126,
+        "y": 0.999774
+      },
+      "long_axis_extent_m": 96.65,
+      "short_axis_extent_m": 20.566
+    },
+    "true_building_width_m": {
+      "value_m": 96.65,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis long extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "true_building_depth_m": {
+      "value_m": 20.566,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis short extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    }
+  },
+  "global_calibration": {
+    "true_building_width_m": {
+      "value_m": 96.65,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis long extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "true_building_depth_m": {
+      "value_m": 20.566,
+      "confidence": 0.94,
+      "derived_from": "GIS_FOOTPRINT",
+      "method": "Principal-axis short extent of Engineering Building 1 GIS footprint.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "true_building_height_m": {
+      "value_m": 15.45,
+      "confidence": 0.88,
+      "derived_from": "GIS_HEIGHT_ATTRIBUTE",
+      "method": "GIS A16 height attribute where available; not derived from footprint geometry.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson"
+      ]
+    },
+    "calibrated_floor_height_m": {
+      "value_m": 3.09,
+      "confidence": 0.628,
+      "derived_from": "GIS_HEIGHT_ATTRIBUTE_AND_PANORAMA_FLOOR_COUNT",
+      "method": "GIS height divided by panorama-derived consolidated floor count.",
+      "source_evidence_refs": [
+        "data/processed/target_engineering_building_1/buildings_50m.geojson",
+        "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+      ]
+    },
+    "phase4a_width_prior_m": 90.4,
+    "phase4a_depth_prior_m": 18.6,
+    "width_adjustment_m": 6.25,
+    "depth_adjustment_m": 1.966,
+    "best_view_summary": {
+      "front_best_count": 353,
+      "rear_best_count": 800,
+      "left_best_count": 512,
+      "right_best_count": 405,
+      "top_front_panorama": "lj3pxC8axl3sFwG7Y2hdIw",
+      "top_rear_panorama": "LkUXLzlHRdt4GUdDy-lbUg",
+      "top_left_panorama": "6MQC1UOssZjQETDFBJHZ_Q",
+      "top_right_panorama": "jfWbN2_nftztQAeOLhmRVw"
+    }
+  },
+  "facade_calibrations": {
+    "front": {
+      "facade_orientation": "front",
+      "facade_length_m": {
+        "value_m": 96.65,
+        "confidence": 0.94,
+        "derived_from": "GIS_FOOTPRINT",
+        "method": "front facade length assigned from GIS long footprint extent.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "building_height_m": {
+        "value_m": 15.45,
+        "confidence": 0.88,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE",
+        "method": "GIS A16 height attribute used where available; otherwise Phase 4A blueprint height.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "floor_count": {
+        "value": 5,
+        "confidence": 0.561,
+        "derived_from": "PANORAMA_LAYOUT",
+        "method": "Consolidated Phase 3B facade grid floor count carried through Phase 4A.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:global_estimates.estimated_floor_count",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_floor_count"
+        ],
+        "gis_floor_count_attribute_A26": 3
+      },
+      "floor_height_m": {
+        "value_m": 3.09,
+        "confidence": 0.628,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE_AND_PANORAMA_FLOOR_COUNT",
+        "method": "GIS height divided by panorama-derived consolidated floor count.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "window_spacing_m": {
+        "value_m": 10.432,
+        "confidence": 0.644,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "window spacing from normalized panorama-evidence cluster positions scaled by GIS front facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.front.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_columns"
+        ],
+        "spacing_samples_m": [
+          11.917,
+          9.307,
+          13.067,
+          9.133,
+          13.56,
+          10.67,
+          8.679,
+          7.123
+        ],
+        "position_cluster_ids": [
+          "front_window_column_006",
+          "front_window_column_008",
+          "front_window_column_005",
+          "front_window_column_007",
+          "front_window_column_004",
+          "front_window_column_003",
+          "front_window_column_001",
+          "front_window_column_009",
+          "front_window_column_002"
+        ]
+      },
+      "column_spacing_m": {
+        "value_m": 8.525,
+        "confidence": 0.435,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "column spacing from normalized panorama-evidence cluster positions scaled by GIS front facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.front.facade_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions"
+        ],
+        "spacing_samples_m": [
+          7.539,
+          12.468,
+          8.505,
+          4.601,
+          13.463,
+          5.896,
+          10.796,
+          3.518,
+          4.871,
+          16.517,
+          5.606
+        ],
+        "position_cluster_ids": [
+          "front_facade_column_001",
+          "front_facade_column_010",
+          "front_facade_column_005",
+          "front_facade_column_008",
+          "front_facade_column_006",
+          "front_facade_column_009",
+          "front_facade_column_003",
+          "front_facade_column_015",
+          "front_facade_column_013",
+          "front_facade_column_012",
+          "front_facade_column_004",
+          "front_facade_column_002"
+        ]
+      },
+      "entrance_spacing_m": {
+        "value_m": 28.505,
+        "confidence": 0.354,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "entrance spacing from normalized panorama-evidence cluster positions scaled by GIS front facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.front.entrance_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_entrance_positions"
+        ],
+        "spacing_samples_m": [
+          3.682,
+          76.547,
+          5.287
+        ],
+        "position_cluster_ids": [
+          "front_entrance_door_001",
+          "front_entrance_door_004",
+          "front_entrance_door_003",
+          "front_entrance_door_002"
+        ]
+      },
+      "window_width_m": {
+        "value_m": 1.6,
+        "confidence": 0.394,
+        "basis": "Nominal width prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window width is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "window_height_m": {
+        "value_m": 1.25,
+        "confidence": 0.394,
+        "basis": "Nominal height prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window height is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "calibrated_window_columns": 9,
+      "calibrated_window_rows": 5,
+      "calibrated_entrance_positions": [
+        {
+          "id": "entrance_01",
+          "normalized_x": 0.0576,
+          "x_along_facade_m": {
+            "value_m": 5.567,
+            "confidence": 0.377,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.438,
+          "source_cluster_id": null
+        },
+        {
+          "id": "entrance_02",
+          "normalized_x": 0.9424,
+          "x_along_facade_m": {
+            "value_m": 91.083,
+            "confidence": 0.372,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.433,
+          "source_cluster_id": null
+        },
+        {
+          "id": "entrance_03",
+          "normalized_x": 0.0957,
+          "x_along_facade_m": {
+            "value_m": 9.249,
+            "confidence": 0.367,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.427,
+          "source_cluster_id": null
+        },
+        {
+          "id": "entrance_04",
+          "normalized_x": 0.8877,
+          "x_along_facade_m": {
+            "value_m": 85.796,
+            "confidence": 0.368,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.428,
+          "source_cluster_id": null
+        }
+      ],
+      "calibrated_column_positions": [
+        {
+          "id": "column_01",
+          "normalized_x": 0.0165,
+          "x_along_facade_m": {
+            "value_m": 1.595,
+            "confidence": 0.485,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.564,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_02",
+          "normalized_x": 0.0945,
+          "x_along_facade_m": {
+            "value_m": 9.133,
+            "confidence": 0.503,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.585,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_03",
+          "normalized_x": 0.2235,
+          "x_along_facade_m": {
+            "value_m": 21.601,
+            "confidence": 0.554,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.644,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_04",
+          "normalized_x": 0.3115,
+          "x_along_facade_m": {
+            "value_m": 30.106,
+            "confidence": 0.554,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.644,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_05",
+          "normalized_x": 0.3591,
+          "x_along_facade_m": {
+            "value_m": 34.707,
+            "confidence": 0.353,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.41,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_06",
+          "normalized_x": 0.4984,
+          "x_along_facade_m": {
+            "value_m": 48.17,
+            "confidence": 0.484,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.563,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_07",
+          "normalized_x": 0.5594,
+          "x_along_facade_m": {
+            "value_m": 54.066,
+            "confidence": 0.486,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.565,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_08",
+          "normalized_x": 0.6711,
+          "x_along_facade_m": {
+            "value_m": 64.862,
+            "confidence": 0.347,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.404,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_09",
+          "normalized_x": 0.7075,
+          "x_along_facade_m": {
+            "value_m": 68.38,
+            "confidence": 0.348,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.405,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_10",
+          "normalized_x": 0.7579,
+          "x_along_facade_m": {
+            "value_m": 73.251,
+            "confidence": 0.348,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.405,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_11",
+          "normalized_x": 0.9288,
+          "x_along_facade_m": {
+            "value_m": 89.769,
+            "confidence": 0.566,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.658,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_12",
+          "normalized_x": 0.9868,
+          "x_along_facade_m": {
+            "value_m": 95.374,
+            "confidence": 0.414,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.front.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.481,
+          "source_cluster_id": null
+        }
+      ],
+      "layout_source": "PANORAMA_EVIDENCE",
+      "scale_source": "GIS_FOOTPRINT"
+    },
+    "rear": {
+      "facade_orientation": "rear",
+      "facade_length_m": {
+        "value_m": 96.65,
+        "confidence": 0.94,
+        "derived_from": "GIS_FOOTPRINT",
+        "method": "rear facade length assigned from GIS long footprint extent.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "building_height_m": {
+        "value_m": 15.45,
+        "confidence": 0.88,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE",
+        "method": "GIS A16 height attribute used where available; otherwise Phase 4A blueprint height.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "floor_count": {
+        "value": 5,
+        "confidence": 0.561,
+        "derived_from": "PANORAMA_LAYOUT",
+        "method": "Consolidated Phase 3B facade grid floor count carried through Phase 4A.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:global_estimates.estimated_floor_count",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_floor_count"
+        ],
+        "gis_floor_count_attribute_A26": 3
+      },
+      "floor_height_m": {
+        "value_m": 3.09,
+        "confidence": 0.628,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE_AND_PANORAMA_FLOOR_COUNT",
+        "method": "GIS height divided by panorama-derived consolidated floor count.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "window_spacing_m": {
+        "value_m": 9.702,
+        "confidence": 0.659,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "window spacing from normalized panorama-evidence cluster positions scaled by GIS rear facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_columns"
+        ],
+        "spacing_samples_m": [
+          11.956,
+          9.974,
+          10.255,
+          9.974,
+          8.215,
+          9.182,
+          8.36
+        ],
+        "position_cluster_ids": [
+          "rear_window_column_004",
+          "rear_window_column_006",
+          "rear_window_column_001",
+          "rear_window_column_002",
+          "rear_window_column_003",
+          "rear_window_column_005",
+          "rear_window_column_007",
+          "rear_window_column_008"
+        ]
+      },
+      "column_spacing_m": {
+        "value_m": 8.44,
+        "confidence": 0.478,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "column spacing from normalized panorama-evidence cluster positions scaled by GIS rear facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.facade_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions"
+        ],
+        "spacing_samples_m": [
+          7.036,
+          13.879,
+          5.76,
+          6.07,
+          7.133,
+          9.201,
+          10.003
+        ],
+        "position_cluster_ids": [
+          "rear_facade_column_006",
+          "rear_facade_column_007",
+          "rear_facade_column_004",
+          "rear_facade_column_008",
+          "rear_facade_column_002",
+          "rear_facade_column_005",
+          "rear_facade_column_003",
+          "rear_facade_column_001"
+        ]
+      },
+      "entrance_spacing_m": {
+        "value_m": 11.844,
+        "confidence": 0.592,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "entrance spacing from normalized panorama-evidence cluster positions scaled by GIS rear facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.rear.entrance_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_entrance_positions"
+        ],
+        "spacing_samples_m": [
+          12.555,
+          11.134
+        ],
+        "position_cluster_ids": [
+          "rear_entrance_door_001",
+          "rear_entrance_door_002",
+          "rear_entrance_door_003"
+        ]
+      },
+      "window_width_m": {
+        "value_m": 1.6,
+        "confidence": 0.372,
+        "basis": "Nominal width prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window width is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "window_height_m": {
+        "value_m": 1.25,
+        "confidence": 0.372,
+        "basis": "Nominal height prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window height is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "calibrated_window_columns": 8,
+      "calibrated_window_rows": 5,
+      "calibrated_entrance_positions": [
+        {
+          "id": "entrance_01",
+          "normalized_x": 0.6777,
+          "x_along_facade_m": {
+            "value_m": 65.5,
+            "confidence": 0.36,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.419,
+          "source_cluster_id": null
+        },
+        {
+          "id": "entrance_02",
+          "normalized_x": 0.4326,
+          "x_along_facade_m": {
+            "value_m": 41.811,
+            "confidence": 0.391,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.455,
+          "source_cluster_id": null
+        },
+        {
+          "id": "entrance_03",
+          "normalized_x": 0.5625,
+          "x_along_facade_m": {
+            "value_m": 54.366,
+            "confidence": 0.373,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.434,
+          "source_cluster_id": null
+        }
+      ],
+      "calibrated_column_positions": [
+        {
+          "id": "column_01",
+          "normalized_x": 0.016,
+          "x_along_facade_m": {
+            "value_m": 1.546,
+            "confidence": 0.487,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.566,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_02",
+          "normalized_x": 0.3548,
+          "x_along_facade_m": {
+            "value_m": 34.291,
+            "confidence": 0.57,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.663,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_03",
+          "normalized_x": 0.5238,
+          "x_along_facade_m": {
+            "value_m": 50.625,
+            "confidence": 0.568,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.661,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_04",
+          "normalized_x": 0.6273,
+          "x_along_facade_m": {
+            "value_m": 60.629,
+            "confidence": 0.419,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.487,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_05",
+          "normalized_x": 0.0888,
+          "x_along_facade_m": {
+            "value_m": 8.583,
+            "confidence": 0.566,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.658,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_06",
+          "normalized_x": 0.4286,
+          "x_along_facade_m": {
+            "value_m": 41.424,
+            "confidence": 0.498,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.579,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_07",
+          "normalized_x": 0.2324,
+          "x_along_facade_m": {
+            "value_m": 22.461,
+            "confidence": 0.488,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.568,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_08",
+          "normalized_x": 0.292,
+          "x_along_facade_m": {
+            "value_m": 28.222,
+            "confidence": 0.412,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.rear.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.479,
+          "source_cluster_id": null
+        }
+      ],
+      "layout_source": "PANORAMA_EVIDENCE",
+      "scale_source": "GIS_FOOTPRINT"
+    },
+    "left": {
+      "facade_orientation": "left",
+      "facade_length_m": {
+        "value_m": 20.566,
+        "confidence": 0.94,
+        "derived_from": "GIS_FOOTPRINT",
+        "method": "left facade length assigned from GIS short footprint extent.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "building_height_m": {
+        "value_m": 15.45,
+        "confidence": 0.88,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE",
+        "method": "GIS A16 height attribute used where available; otherwise Phase 4A blueprint height.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "floor_count": {
+        "value": 5,
+        "confidence": 0.561,
+        "derived_from": "PANORAMA_LAYOUT",
+        "method": "Consolidated Phase 3B facade grid floor count carried through Phase 4A.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:global_estimates.estimated_floor_count",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_floor_count"
+        ],
+        "gis_floor_count_attribute_A26": 3
+      },
+      "floor_height_m": {
+        "value_m": 3.09,
+        "confidence": 0.628,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE_AND_PANORAMA_FLOOR_COUNT",
+        "method": "GIS height divided by panorama-derived consolidated floor count.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "window_spacing_m": {
+        "value_m": 2.191,
+        "confidence": 0.631,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "window spacing from normalized panorama-evidence cluster positions scaled by GIS left facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.left.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_columns"
+        ],
+        "spacing_samples_m": [
+          2.316,
+          1.495,
+          1.442,
+          2.608,
+          2.437,
+          2.785,
+          1.76,
+          2.684
+        ],
+        "position_cluster_ids": [
+          "left_window_column_005",
+          "left_window_column_009",
+          "left_window_column_006",
+          "left_window_column_002",
+          "left_window_column_008",
+          "left_window_column_003",
+          "left_window_column_007",
+          "left_window_column_004",
+          "left_window_column_001"
+        ]
+      },
+      "column_spacing_m": {
+        "value_m": 1.78,
+        "confidence": 0.412,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "column spacing from normalized panorama-evidence cluster positions scaled by GIS left facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.left.facade_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions"
+        ],
+        "spacing_samples_m": [
+          1.491,
+          1.682,
+          2.499,
+          1.355,
+          1.388,
+          3.276,
+          1.384,
+          1.164
+        ],
+        "position_cluster_ids": [
+          "left_facade_column_012",
+          "left_facade_column_007",
+          "left_facade_column_008",
+          "left_facade_column_006",
+          "left_facade_column_005",
+          "left_facade_column_004",
+          "left_facade_column_001",
+          "left_facade_column_002",
+          "left_facade_column_003"
+        ]
+      },
+      "entrance_spacing_m": {
+        "value_m": null,
+        "confidence": 0.16,
+        "derived_from": "PANORAMA_LAYOUT_INSUFFICIENT",
+        "method": "Insufficient entrance clusters for a spacing estimate on this facade.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.left.entrance_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_entrance_positions"
+        ],
+        "spacing_samples_m": [],
+        "position_cluster_ids": []
+      },
+      "window_width_m": {
+        "value_m": 1.6,
+        "confidence": 0.386,
+        "basis": "Nominal width prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window width is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "window_height_m": {
+        "value_m": 1.25,
+        "confidence": 0.386,
+        "basis": "Nominal height prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window height is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "calibrated_window_columns": 9,
+      "calibrated_window_rows": 3,
+      "calibrated_entrance_positions": [],
+      "calibrated_column_positions": [
+        {
+          "id": "column_01",
+          "normalized_x": 0.0195,
+          "x_along_facade_m": {
+            "value_m": 0.401,
+            "confidence": 0.357,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.415,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_02",
+          "normalized_x": 0.092,
+          "x_along_facade_m": {
+            "value_m": 1.892,
+            "confidence": 0.496,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.577,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_03",
+          "normalized_x": 0.1738,
+          "x_along_facade_m": {
+            "value_m": 3.574,
+            "confidence": 0.619,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.72,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_04",
+          "normalized_x": 0.2953,
+          "x_along_facade_m": {
+            "value_m": 6.073,
+            "confidence": 0.433,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.504,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_05",
+          "normalized_x": 0.3612,
+          "x_along_facade_m": {
+            "value_m": 7.428,
+            "confidence": 0.582,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.677,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_06",
+          "normalized_x": 0.4287,
+          "x_along_facade_m": {
+            "value_m": 8.817,
+            "confidence": 0.302,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.351,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_07",
+          "normalized_x": 0.588,
+          "x_along_facade_m": {
+            "value_m": 12.093,
+            "confidence": 0.365,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.425,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_08",
+          "normalized_x": 0.6553,
+          "x_along_facade_m": {
+            "value_m": 13.477,
+            "confidence": 0.304,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.353,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_09",
+          "normalized_x": 0.7119,
+          "x_along_facade_m": {
+            "value_m": 14.641,
+            "confidence": 0.302,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.left.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.351,
+          "source_cluster_id": null
+        }
+      ],
+      "layout_source": "PANORAMA_EVIDENCE",
+      "scale_source": "GIS_FOOTPRINT"
+    },
+    "right": {
+      "facade_orientation": "right",
+      "facade_length_m": {
+        "value_m": 20.566,
+        "confidence": 0.94,
+        "derived_from": "GIS_FOOTPRINT",
+        "method": "right facade length assigned from GIS short footprint extent.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "building_height_m": {
+        "value_m": 15.45,
+        "confidence": 0.88,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE",
+        "method": "GIS A16 height attribute used where available; otherwise Phase 4A blueprint height.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson"
+        ]
+      },
+      "floor_count": {
+        "value": 5,
+        "confidence": 0.561,
+        "derived_from": "PANORAMA_LAYOUT",
+        "method": "Consolidated Phase 3B facade grid floor count carried through Phase 4A.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:global_estimates.estimated_floor_count",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_floor_count"
+        ],
+        "gis_floor_count_attribute_A26": 3
+      },
+      "floor_height_m": {
+        "value_m": 3.09,
+        "confidence": 0.628,
+        "derived_from": "GIS_HEIGHT_ATTRIBUTE_AND_PANORAMA_FLOOR_COUNT",
+        "method": "GIS height divided by panorama-derived consolidated floor count.",
+        "source_evidence_refs": [
+          "data/processed/target_engineering_building_1/buildings_50m.geojson",
+          "engineering_building_1_facade_reconstruction_plan.json:facade_blueprints.*.floor_count"
+        ]
+      },
+      "window_spacing_m": {
+        "value_m": 2.226,
+        "confidence": 0.54,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "window spacing from normalized panorama-evidence cluster positions scaled by GIS right facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.right.window_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_columns"
+        ],
+        "spacing_samples_m": [
+          2.509,
+          1.933,
+          2.009,
+          1.485,
+          1.466,
+          2.9,
+          2.402,
+          3.105
+        ],
+        "position_cluster_ids": [
+          "right_window_column_007",
+          "right_window_column_001",
+          "right_window_column_002",
+          "right_window_column_006",
+          "right_window_column_004",
+          "right_window_column_008",
+          "right_window_column_005",
+          "right_window_column_003",
+          "right_window_column_009"
+        ]
+      },
+      "column_spacing_m": {
+        "value_m": 2.305,
+        "confidence": 0.432,
+        "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+        "method": "column spacing from normalized panorama-evidence cluster positions scaled by GIS right facade length.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.right.facade_column_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions"
+        ],
+        "spacing_samples_m": [
+          1.853,
+          1.252,
+          1.462,
+          1.81,
+          4.204,
+          2.826,
+          1.168,
+          3.866
+        ],
+        "position_cluster_ids": [
+          "right_facade_column_009",
+          "right_facade_column_005",
+          "right_facade_column_007",
+          "right_facade_column_008",
+          "right_facade_column_004",
+          "right_facade_column_006",
+          "right_facade_column_001",
+          "right_facade_column_003",
+          "right_facade_column_011"
+        ]
+      },
+      "entrance_spacing_m": {
+        "value_m": null,
+        "confidence": 0.16,
+        "derived_from": "PANORAMA_LAYOUT_INSUFFICIENT",
+        "method": "Insufficient entrance clusters for a spacing estimate on this facade.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_layout_report.json:clustered_evidence.right.entrance_clusters",
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_entrance_positions"
+        ],
+        "spacing_samples_m": [],
+        "position_cluster_ids": []
+      },
+      "window_width_m": {
+        "value_m": 1.6,
+        "confidence": 0.361,
+        "basis": "Nominal width prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window width is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "window_height_m": {
+        "value_m": 1.25,
+        "confidence": 0.361,
+        "basis": "Nominal height prior constrained by consolidated window clusters.",
+        "source_evidence_refs": [
+          "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_window_count"
+        ],
+        "derived_from": "PANORAMA_BLUEPRINT_PRIOR",
+        "calibration_note": "Window height is not directly metric-calibrated by footprint scale; kept from Phase 4A prior."
+      },
+      "calibrated_window_columns": 9,
+      "calibrated_window_rows": 5,
+      "calibrated_entrance_positions": [
+        {
+          "id": "entrance_01",
+          "normalized_x": 0.0629,
+          "x_along_facade_m": {
+            "value_m": 1.294,
+            "confidence": 0.445,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "entrance position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_entrance_positions",
+              null
+            ]
+          },
+          "confidence": 0.518,
+          "source_cluster_id": null
+        }
+      ],
+      "calibrated_column_positions": [
+        {
+          "id": "column_01",
+          "normalized_x": 0.0412,
+          "x_along_facade_m": {
+            "value_m": 0.847,
+            "confidence": 0.556,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.647,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_02",
+          "normalized_x": 0.1313,
+          "x_along_facade_m": {
+            "value_m": 2.7,
+            "confidence": 0.433,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.504,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_03",
+          "normalized_x": 0.1922,
+          "x_along_facade_m": {
+            "value_m": 3.953,
+            "confidence": 0.432,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.502,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_04",
+          "normalized_x": 0.2633,
+          "x_along_facade_m": {
+            "value_m": 5.415,
+            "confidence": 0.503,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.585,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_05",
+          "normalized_x": 0.3513,
+          "x_along_facade_m": {
+            "value_m": 7.225,
+            "confidence": 0.371,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.431,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_06",
+          "normalized_x": 0.5557,
+          "x_along_facade_m": {
+            "value_m": 11.429,
+            "confidence": 0.299,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.348,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_07",
+          "normalized_x": 0.6931,
+          "x_along_facade_m": {
+            "value_m": 14.254,
+            "confidence": 0.611,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.71,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_08",
+          "normalized_x": 0.7499,
+          "x_along_facade_m": {
+            "value_m": 15.422,
+            "confidence": 0.486,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.565,
+          "source_cluster_id": null
+        },
+        {
+          "id": "column_09",
+          "normalized_x": 0.9379,
+          "x_along_facade_m": {
+            "value_m": 19.289,
+            "confidence": 0.347,
+            "derived_from": "GIS_SCALE_AND_PANORAMA_LAYOUT",
+            "method": "column position from normalized panorama layout scaled by GIS facade length.",
+            "source_evidence_refs": [
+              "engineering_building_1_facade_structure_summary.json:facade_grid_model.right.estimated_column_positions",
+              null
+            ]
+          },
+          "confidence": 0.404,
+          "source_cluster_id": null
+        }
+      ],
+      "layout_source": "PANORAMA_EVIDENCE",
+      "scale_source": "GIS_FOOTPRINT"
+    }
+  },
+  "outputs": {
+    "metric_calibration_json": "data/processed/target_engineering_building_1/engineering_building_1_metric_calibration.json",
+    "calibrated_facade_grid_json": "data/processed/target_engineering_building_1/engineering_building_1_calibrated_facade_grid.json",
+    "calibrated_overlay_png": "data/processed/target_engineering_building_1/engineering_building_1_calibrated_overlay.png"
+  }
+}
